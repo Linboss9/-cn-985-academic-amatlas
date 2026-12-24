@@ -12,12 +12,12 @@ try{
  const r=await fetch('records.json',{cache:'no-store'});if(!r.ok)throw Error('行政数据暂不可用');data=await r.json();
  if(data.schema_version!==1||!Array.isArray(data.records))throw Error('行政数据格式不匹配');
  const records=data.records,covered=new Set(records.map(r=>r.school_id)).size;
- $('#overview').innerHTML=`<span><strong>39</strong>所目标高校</span><span><strong>${covered}</strong>所有行政资料</span><span><strong>${records.length}</strong>份岗位档案</span><span><strong>${records.filter(withEducation).length}</strong>份有公开学历</span>`;
+ $('#overview').innerHTML=`<span><strong>39</strong>所目标高校</span><span><strong>${covered}</strong>所已收录行政资料</span><span><strong>${records.length}</strong>份岗位档案</span><span><strong>${records.filter(withEducation).length}</strong>份有公开学历</span>`;
  $('#school').innerHTML=opt('','全部学校')+UNIVERSITIES.map(u=>opt(u.id,u.name)).join('');
  $('#category').innerHTML=opt('','全部部门类型')+Object.entries(CATEGORIES).map(([k,v])=>opt(k,v)).join('');
  $('#school-nav').innerHTML=UNIVERSITIES.filter(u=>records.some(r=>r.school_id===u.id)).map(u=>`<a class="org-link" href="?school=${esc(u.id)}">${esc(u.name)} · ${records.filter(r=>r.school_id===u.id).length}</a>`).join('');
  const params=new URLSearchParams(location.search);if(UNIVERSITIES.some(u=>u.id===params.get('school')))$('#school').value=params.get('school');
- $('#filters').addEventListener('submit',e=>e.preventDefault());$('#filters').addEventListener('input',draw);$('#reset').onclick=()=>{$('#filters').reset();draw()};
+ $('#filters').addEventListener('submit',e=>e.preventDefault());$('#filters').addEventListener('input',draw);$('#reset').onclick=()=>{for(const id of ['school','category','coverage','search'])$('#'+id).value='';draw()};
  $('#export').onclick=()=>{let head=['姓名','学校','校区','部门','职务','来源日期','日期口径','职务来源','教育背景','教育来源','职业履历','职业来源','说明'];let values=rows.map(r=>[r.name,name(r.school_id),r.campus,r.department,r.role,r.role_date,r.role_date_type,r.role_source.url,r.education.map(e=>[e.date,e.stage,e.institution,e.field,e.note].filter(Boolean).join(' ')).join('；'),r.education_source?.url,r.career.map(e=>[e.date,e.text].filter(Boolean).join(' ')).join('；'),r.career_source?.url,r.notes]);const url=URL.createObjectURL(new Blob(['\ufeff'+[head,...values].map(row=>row.map(csvValue).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='行政人员筛选结果.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
  draw();
 }catch(e){$('#overview').textContent='行政资料暂未加载，请稍后刷新。';$('#results').textContent=e.message;$('#export').disabled=true;}
