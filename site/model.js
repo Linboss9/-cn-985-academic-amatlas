@@ -1,4 +1,4 @@
-import {matchesHonor} from './honors.js?v=honor-filters-20261224';
+import {matchesHonor} from './honors.js?v=admin-20261225';
 export const CAMPUS_LABELS={harbin:'哈尔滨',weihai:'威海',shenzhen:'深圳',unknown:'校区待核实'};
 export const REGION_LABELS={mainland:'中国内地',hmt:'港澳台',overseas:'其他国家或地区',unknown:'未核实',not_recorded:'未记录来源明确记载的学位'};
 export const CONTINENT_LABELS={asia:'亚洲',europe:'欧洲',north_america:'北美洲',south_america:'南美洲',africa:'非洲',oceania:'大洋洲',antarctica:'南极洲',unknown:'未核实',not_recorded:'未记录来源明确记载的学位'};

@@ -1,0 +1,645 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-25",
+  "records": [
+    {
+      "id": "thu-qiu-yong",
+      "school_id": "thu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校党委",
+      "name": "邱勇",
+      "role": "党委书记",
+      "role_date": "2022-02",
+      "role_date_type": "任命月份",
+      "role_source": {
+        "title": "清华大学现任领导：邱勇",
+        "url": "https://www.tsinghua.edu.cn/info/3178/118205.htm"
+      },
+      "education": [
+        {
+          "stage": "本科",
+          "institution": "清华大学",
+          "field": "化学系",
+          "date": "1988-07",
+          "note": "本科毕业"
+        },
+        {
+          "stage": "博士",
+          "institution": "清华大学",
+          "field": "化学系",
+          "date": "1994-07",
+          "note": "博士毕业"
+        }
+      ],
+      "education_source": {
+        "title": "清华大学2015年校长任命报道",
+        "url": "https://www.tsinghua.edu.cn/info/1173/18267.htm"
+      },
+      "career": [
+        {
+          "date": "2015-03",
+          "text": "清华大学校长"
+        },
+        {
+          "date": "2022-02",
+          "text": "清华大学党委书记"
+        }
+      ],
+      "career_source": {
+        "title": "清华大学现任领导：邱勇",
+        "url": "https://www.tsinghua.edu.cn/info/3178/118205.htm"
+      },
+      "notes": "硕士独立授位信息未披露；任命月份不是任职结束日期。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "thu-li-luming",
+      "school_id": "thu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校行政",
+      "name": "李路明",
+      "role": "校长、党委副书记",
+      "role_date": "2023-12",
+      "role_date_type": "任命月份",
+      "role_source": {
+        "title": "清华大学现任领导：李路明",
+        "url": "https://www.tsinghua.edu.cn/info/1326/108940.htm"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "清华大学",
+          "field": "机械工程系",
+          "date": "1991"
+        },
+        {
+          "stage": "博士",
+          "institution": "清华大学",
+          "field": "机械工程系",
+          "date": "1996"
+        }
+      ],
+      "education_source": {
+        "title": "清华报刊：2023年院士增选报道",
+        "url": "https://qhbk.tsinghua.edu.cn/xqh/2023-11/24/content_99123414.html"
+      },
+      "career": [
+        {
+          "date": null,
+          "text": "曾任航天航空学院党委副书记、常务副院长、院长"
+        },
+        {
+          "date": "2022-09",
+          "text": "党委常委、副校长"
+        },
+        {
+          "date": "2023-12",
+          "text": "校长、党委副书记"
+        }
+      ],
+      "career_source": {
+        "title": "清华大学现任领导：李路明",
+        "url": "https://www.tsinghua.edu.cn/info/1326/108940.htm"
+      },
+      "notes": "独立硕士授位未披露。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "thu-liu-taoxiong",
+      "school_id": "thu",
+      "campus": "校级",
+      "category": "general",
+      "department": "党政办公室",
+      "name": "刘涛雄",
+      "role": "主任、校副秘书长",
+      "role_date": null,
+      "role_date_type": "2026年官方报道",
+      "role_source": {
+        "title": "清华大学2026年表彰报道",
+        "url": "https://www.tsinghua.edu.cn/info/1176/127028.htm"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "清华大学",
+          "field": "汽车工程系",
+          "date": null
+        },
+        {
+          "stage": "硕士",
+          "institution": "清华大学",
+          "field": "经济管理学院",
+          "date": null
+        },
+        {
+          "stage": "博士",
+          "institution": "清华大学",
+          "field": "公共管理学院",
+          "date": null
+        }
+      ],
+      "education_source": {
+        "title": "清华大学社会科学学院教师简介",
+        "url": "https://www.sss.tsinghua.edu.cn/info/1471/8054.htm"
+      },
+      "career": [
+        {
+          "date": null,
+          "text": "曾任院系党委副书记、书记，党委宣传部常务副部长、新闻中心主任"
+        }
+      ],
+      "career_source": {
+        "title": "清华大学2026年表彰报道",
+        "url": "https://www.tsinghua.edu.cn/info/1176/127028.htm"
+      },
+      "notes": "授位年份及任命生效日未核实。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "thu-liu-yi",
+      "school_id": "thu",
+      "campus": "校级",
+      "category": "teaching",
+      "department": "教务处",
+      "name": "刘毅",
+      "role": "处长",
+      "role_date": "2026-12-16",
+      "role_date_type": "公开会议日期",
+      "role_source": {
+        "title": "清华大学教学委员会2026年第四次全体会议",
+        "url": "https://www.tsinghua.edu.cn/info/1177/130030.htm"
+      },
+      "education": [
+        {
+          "stage": "工学学士",
+          "institution": "清华大学",
+          "field": "环境工程",
+          "date": "1999-07"
+        },
+        {
+          "stage": "工学博士",
+          "institution": "清华大学",
+          "field": "环境科学与工程",
+          "date": "2004-07"
+        },
+        {
+          "stage": "博士",
+          "institution": "瓦赫宁根大学",
+          "field": "环境政策",
+          "date": "2005-05"
+        }
+      ],
+      "education_source": {
+        "title": "清华大学环境学院：刘毅",
+        "url": "https://www.env.tsinghua.edu.cn/info/1271/5866.htm"
+      },
+      "career": [
+        {
+          "date": "2006-07",
+          "text": "清华大学环境科学与工程系讲师"
+        },
+        {
+          "date": "2008-12",
+          "text": "环境学院副研究员"
+        },
+        {
+          "date": "2013-12",
+          "text": "环境学院教授"
+        }
+      ],
+      "career_source": {
+        "title": "清华大学环境学院：刘毅",
+        "url": "https://www.env.tsinghua.edu.cn/info/1271/5866.htm"
+      },
+      "notes": "环境学院教师简介另列副教务长；两个博士学位独立记载，不推定录取方式。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "thu-yu-xinjie",
+      "school_id": "thu",
+      "campus": "校级",
+      "category": "personnel",
+      "department": "人事处",
+      "name": "于歆杰",
+      "role": "处长",
+      "role_date": "2026-08",
+      "role_date_type": "公开报道月份",
+      "role_source": {
+        "title": "清华大学2026年干部培训报道",
+        "url": "https://www.tsinghua.edu.cn/info/1177/127841.htm"
+      },
+      "education": [
+        {
+          "stage": "本科",
+          "institution": "清华大学",
+          "field": "电机系",
+          "date": "1996",
+          "note": "本科毕业，具体授位名称未披露"
+        },
+        {
+          "stage": "博士",
+          "institution": "清华大学",
+          "field": null,
+          "date": "2001",
+          "note": "博士毕业"
+        }
+      ],
+      "education_source": {
+        "title": "清华大学电机工程与应用电子技术系：于歆杰",
+        "url": "https://eea.tsinghua.edu.cn/faculties/yuxj.htm"
+      },
+      "career": [
+        {
+          "date": "2001",
+          "text": "清华大学留校任教"
+        },
+        {
+          "date": "2017",
+          "text": "教研系列教授"
+        }
+      ],
+      "career_source": {
+        "title": "清华大学电机系教师简介",
+        "url": "https://eea.tsinghua.edu.cn/faculties/yuxj.htm"
+      },
+      "notes": "仅确认来源标示职务；任命起始日未知。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "thu-liu-yiqun",
+      "school_id": "thu",
+      "campus": "校级",
+      "category": "research",
+      "department": "科研院",
+      "name": "刘奕群",
+      "role": "院长",
+      "role_date": "2022-04",
+      "role_date_type": "履历所载起始月份",
+      "role_source": {
+        "title": "清华大学计算机科学与技术系：刘奕群",
+        "url": "https://www.cs.tsinghua.edu.cn/info/1121/3557.htm"
+      },
+      "education": [
+        {
+          "stage": "工学学士",
+          "institution": "清华大学",
+          "field": "计算机科学与技术",
+          "date": "2003"
+        },
+        {
+          "stage": "工学博士",
+          "institution": "清华大学",
+          "field": "计算机科学与技术",
+          "date": "2007"
+        }
+      ],
+      "education_source": {
+        "title": "清华大学计算机系教师简介",
+        "url": "https://www.cs.tsinghua.edu.cn/info/1121/3557.htm"
+      },
+      "career": [
+        {
+          "date": "2007-07",
+          "text": "计算机系助理研究员"
+        },
+        {
+          "date": "2018-01",
+          "text": "计算机系党委书记（至2022-06）"
+        },
+        {
+          "date": "2019-06",
+          "text": "计算机系长聘教授"
+        },
+        {
+          "date": "2022-04",
+          "text": "科研院院长"
+        }
+      ],
+      "career_source": {
+        "title": "清华大学计算机系教师简介",
+        "url": "https://www.cs.tsinghua.edu.cn/info/1121/3557.htm"
+      },
+      "notes": "2026年8月校内报道亦列科研院院长；独立硕士授位未披露。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "pku-he-guangcai",
+      "school_id": "pku",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校党委",
+      "name": "何光彩",
+      "role": "党委书记",
+      "role_date": null,
+      "role_date_type": "官网现任名录",
+      "role_source": {
+        "title": "北京大学现任领导：何光彩",
+        "url": "https://www.pku.edu.cn/detail/3233.html"
+      },
+      "education": [
+        {
+          "stage": "教育学硕士",
+          "institution": null,
+          "field": null,
+          "date": null
+        },
+        {
+          "stage": "文学硕士",
+          "institution": null,
+          "field": null,
+          "date": null
+        }
+      ],
+      "education_source": {
+        "title": "北京大学现任领导简介",
+        "url": "https://www.pku.edu.cn/detail/3233.html"
+      },
+      "career": [
+        {
+          "date": null,
+          "text": "曾任教育部财务司处长、民族教育司副司长、中国地质大学（武汉）党委书记、教育部人事司司长及副部长"
+        }
+      ],
+      "career_source": {
+        "title": "北京大学现任领导简介",
+        "url": "https://www.pku.edu.cn/detail/3233.html"
+      },
+      "notes": "授位院校和年份未披露。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "pku-gao-song",
+      "school_id": "pku",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校行政",
+      "name": "高松",
+      "role": "校长、党委副书记",
+      "role_date": "2026-05-23",
+      "role_date_type": "任命宣布日期",
+      "role_source": {
+        "title": "高松同志任北京大学校长",
+        "url": "https://news.pku.edu.cn/info/2861/2603301.htm"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "北京大学",
+          "field": "化学系",
+          "date": "1985"
+        },
+        {
+          "stage": "硕士",
+          "institution": "北京大学",
+          "field": "化学",
+          "date": "1988"
+        },
+        {
+          "stage": "博士",
+          "institution": "北京大学",
+          "field": "化学",
+          "date": "1991"
+        }
+      ],
+      "education_source": {
+        "title": "北京大学新闻网：高松院长访谈",
+        "url": "https://news.pku.edu.cn/info/7021/802571.htm"
+      },
+      "career": [
+        {
+          "date": null,
+          "text": "曾任北京大学副校长及常务副校长、华南理工大学校长、中山大学校长"
+        },
+        {
+          "date": "2026-05-23",
+          "text": "获宣布任北京大学校长"
+        }
+      ],
+      "career_source": {
+        "title": "北京大学2026年任命公告",
+        "url": "https://news.pku.edu.cn/info/2861/2603301.htm"
+      },
+      "notes": "此前岗位日期未在本批逐项核实。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "hit-zhao-yan",
+      "school_id": "hit",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校党委",
+      "name": "赵岩",
+      "role": "党委书记",
+      "role_date": "2026-09-11",
+      "role_date_type": "任命宣布日期",
+      "role_source": {
+        "title": "赵岩同志任哈尔滨工业大学党委书记",
+        "url": "https://news.hit.edu.cn/2026/0911/c1510a243396/page.htm"
+      },
+      "education": [
+        {
+          "stage": "工商管理硕士",
+          "institution": null,
+          "field": "工商管理",
+          "date": null
+        }
+      ],
+      "education_source": {
+        "title": "哈尔滨工业大学任命报道所附简历",
+        "url": "https://news.hit.edu.cn/2026/0911/c1510a243396/page.htm"
+      },
+      "career": [
+        {
+          "date": null,
+          "text": "曾任江苏省副省长"
+        },
+        {
+          "date": "2026-09-11",
+          "text": "获宣布任哈尔滨工业大学党委书记"
+        }
+      ],
+      "career_source": {
+        "title": "哈尔滨工业大学任命报道",
+        "url": "https://news.hit.edu.cn/2026/0911/c1510a243396/page.htm"
+      },
+      "notes": "院校、授位时间与本科具体信息未披露。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "hit-han-jiecai",
+      "school_id": "hit",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校行政",
+      "name": "韩杰才",
+      "role": "校长",
+      "role_date": "2021-07-15",
+      "role_date_type": "任命宣布日期",
+      "role_source": {
+        "title": "韩杰才同志任哈尔滨工业大学校长",
+        "url": "https://news.hit.edu.cn/2021/0716/c1510a221760/page.psp"
+      },
+      "education": [
+        {
+          "stage": "本科",
+          "institution": "哈尔滨科学技术大学",
+          "field": null,
+          "date": "1985",
+          "note": "毕业，未披露授位名称"
+        },
+        {
+          "stage": "硕士",
+          "institution": "哈尔滨工业大学",
+          "field": null,
+          "date": "1988"
+        },
+        {
+          "stage": "博士",
+          "institution": "哈尔滨工业大学",
+          "field": null,
+          "date": "1992"
+        }
+      ],
+      "education_source": {
+        "title": "中国科学院院士简介：韩杰才",
+        "url": "https://casad.cas.cn/ysxx2022/ysmd/jskx/201512/t20151224_4502696.html"
+      },
+      "career": [
+        {
+          "date": "2021-07-15",
+          "text": "获宣布任哈尔滨工业大学校长"
+        },
+        {
+          "date": "2026-03",
+          "text": "学校领导页列为校长"
+        }
+      ],
+      "career_source": {
+        "title": "哈尔滨工业大学现任领导：韩杰才",
+        "url": "https://www.hit.edu.cn/2026/0309/c12284a241389/page.htm"
+      },
+      "notes": "旧校名按来源保留；不推断历史院校身份。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "hit-sz-huang-yudong",
+      "school_id": "hit",
+      "campus": "深圳校区",
+      "category": "leadership",
+      "department": "校区行政",
+      "name": "黄玉东",
+      "role": "校区校长、哈工大副校长",
+      "role_date": "2026-06-05",
+      "role_date_type": "名录更新日期",
+      "role_source": {
+        "title": "哈尔滨工业大学（深圳）现任领导",
+        "url": "https://www.hitsz.edu.cn/29/list.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [
+        {
+          "date": null,
+          "text": "曾任化工与化学学院院长、党委副书记，人事处处长、校长助理"
+        },
+        {
+          "date": "2026-03",
+          "text": "学校官网列为哈工大副校长、深圳校区校长"
+        }
+      ],
+      "career_source": {
+        "title": "哈尔滨工业大学现任领导：黄玉东",
+        "url": "https://www.hit.edu.cn/2026/0309/c12282a241429/page.htm"
+      },
+      "notes": "学位履历待原始官方来源核对；暂不将媒体转载作为确认授位。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "hit-sz-huang-zhong",
+      "school_id": "hit",
+      "campus": "深圳校区",
+      "category": "leadership",
+      "department": "校区党委",
+      "name": "黄中",
+      "role": "党委书记",
+      "role_date": "2025-04",
+      "role_date_type": "任命月份",
+      "role_source": {
+        "title": "黄中同志任哈尔滨工业大学（深圳）党委书记",
+        "url": "https://www.hitsz.edu.cn/news/2025/0411/c6a11018/page.htm"
+      },
+      "education": [
+        {
+          "stage": "经济学硕士",
+          "institution": null,
+          "field": null,
+          "date": null
+        }
+      ],
+      "education_source": {
+        "title": "哈工大深圳任命公告所附简历",
+        "url": "https://www.hitsz.edu.cn/news/2025/0411/c6a11018/page.htm"
+      },
+      "career": [
+        {
+          "date": null,
+          "text": "曾任深圳市委督查室副主任、市委办公厅副主任、市委副秘书长"
+        },
+        {
+          "date": "2025-04",
+          "text": "任深圳校区党委书记"
+        }
+      ],
+      "career_source": {
+        "title": "哈工大深圳任命公告",
+        "url": "https://www.hitsz.edu.cn/news/2025/0411/c6a11018/page.htm"
+      },
+      "notes": "院校及具体授位日期未披露。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "hit-sz-miao-boran",
+      "school_id": "hit",
+      "campus": "深圳校区",
+      "category": "research",
+      "department": "科学技术处",
+      "name": "苗勃然",
+      "role": "处长",
+      "role_date": null,
+      "role_date_type": "官网人员名录",
+      "role_source": {
+        "title": "哈工大深圳科学技术处：人员介绍",
+        "url": "https://kjc.hitsz.edu.cn/bmgk/ryjs.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "现仅核公开部门职务；没有独立核实的大学学历和此前职业履历。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "hit-sz-xu-huanhuan",
+      "school_id": "hit",
+      "campus": "深圳校区",
+      "category": "personnel",
+      "department": "人力资源处",
+      "name": "徐欢欢",
+      "role": "副处长",
+      "role_date": "2026-03-08",
+      "role_date_type": "公开活动日期",
+      "role_source": {
+        "title": "哈工大深圳未来学部与人力资源处活动报道",
+        "url": "https://future.hitsz.edu.cn/info/1041/1761.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅为该日公开报道的职务，不代表实时任职已复核。",
+      "retrieved_at": "2026-12-25"
+    }
+  ]
+}

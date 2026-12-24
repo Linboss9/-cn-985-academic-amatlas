@@ -1,0 +1,14 @@
+.admin-filter-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 16px}
+.admin-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.admin-card{min-width:0;border:1px solid var(--line);border-radius:var(--radius);padding:16px;background:white}
+.admin-card h3{font-size:20px;margin:4px 0}.admin-card .meta{margin:0;color:var(--muted)}
+.admin-card .role{font-size:15px;font-weight:650;color:var(--ink);margin:8px 0 4px}
+.admin-card .source{font-size:12px;overflow-wrap:anywhere}
+.admin-card details{border-top:1px solid var(--line);margin:14px 0 0;padding-top:10px}
+.admin-card summary{cursor:pointer;color:#007e91;font-weight:650}
+.admin-card h4{font-size:14px;margin:12px 0 5px}
+.admin-card ul{padding-left:20px;margin:5px 0 9px}
+.admin-card .admin-note{font-size:12px;color:var(--muted)}
+.admin-card .label-row{display:flex;flex-wrap:wrap;gap:5px;align-items:center}
+.admin-card .tag{white-space:normal}
+@media(max-width:760px){.admin-cards{grid-template-columns:1fr}.admin-filter-grid{grid-template-columns:1fr}}
