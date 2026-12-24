@@ -640,6 +640,175 @@
       "career_source": null,
       "notes": "仅为该日公开报道的职务，不代表实时任职已复核。",
       "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "nju-tan-tieniu",
+      "school_id": "nju",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校党委",
+      "name": "谭铁牛",
+      "role": "党委书记",
+      "role_date": null,
+      "role_date_type": "官网现任名录（任命日期未披露）",
+      "role_source": {
+        "title": "南京大学现任领导：谭铁牛",
+        "url": "https://www.nju.edu.cn/info/1035/1266.htm"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "西安交通大学",
+          "field": null,
+          "date": "1984",
+          "note": "官网明确获学位"
+        },
+        {
+          "stage": "硕士",
+          "institution": "帝国理工学院",
+          "field": null,
+          "date": "1986",
+          "note": "官网明确获学位"
+        },
+        {
+          "stage": "博士",
+          "institution": "帝国理工学院",
+          "field": null,
+          "date": "1989",
+          "note": "官网明确获学位"
+        }
+      ],
+      "education_source": {
+        "title": "南京大学现任领导：谭铁牛",
+        "url": "https://www.nju.edu.cn/info/1035/1266.htm"
+      },
+      "career": [
+        {
+          "date": "1989–1997",
+          "text": "英国雷丁大学工作"
+        },
+        {
+          "date": "1998",
+          "text": "回国工作"
+        }
+      ],
+      "career_source": {
+        "title": "南京大学现任领导：谭铁牛",
+        "url": "https://www.nju.edu.cn/info/1035/1266.htm"
+      },
+      "notes": "官网列出此前中科院相关任职，具体起止未披露。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "nju-tan-zhemin",
+      "school_id": "nju",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校行政",
+      "name": "谈哲敏",
+      "role": "校长、党委副书记",
+      "role_date": null,
+      "role_date_type": "官网现任名录（任命日期未披露）",
+      "role_source": {
+        "title": "南京大学现任领导：谈哲敏",
+        "url": "https://www.nju.edu.cn/info/1036/309361.htm"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "南京大学",
+          "field": null,
+          "date": "1986",
+          "note": "官网明确获学位"
+        },
+        {
+          "stage": "硕士",
+          "institution": "南京大学",
+          "field": null,
+          "date": "1989",
+          "note": "官网明确获学位"
+        },
+        {
+          "stage": "博士",
+          "institution": "南京大学",
+          "field": null,
+          "date": "2000",
+          "note": "官网明确获学位"
+        }
+      ],
+      "education_source": {
+        "title": "南京大学现任领导：谈哲敏",
+        "url": "https://www.nju.edu.cn/info/1036/309361.htm"
+      },
+      "career": [
+        {
+          "date": "1989",
+          "text": "留校任教"
+        },
+        {
+          "date": "1999",
+          "text": "晋升教授"
+        }
+      ],
+      "career_source": {
+        "title": "南京大学现任领导：谈哲敏",
+        "url": "https://www.nju.edu.cn/info/1036/309361.htm"
+      },
+      "notes": "现任名录；不从毕业年份推断任命日期。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "nju-zheng-hairong",
+      "school_id": "nju",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校行政",
+      "name": "郑海荣",
+      "role": "常务副校长",
+      "role_date": null,
+      "role_date_type": "官网现任名录（任命日期未披露）",
+      "role_source": {
+        "title": "南京大学现任领导：郑海荣",
+        "url": "https://www.nju.edu.cn/info/1038/458481.htm"
+      },
+      "education": [
+        {
+          "stage": "博士",
+          "institution": "科罗拉多大学",
+          "field": null,
+          "date": "2006",
+          "note": "官网明确获学位"
+        }
+      ],
+      "education_source": {
+        "title": "南京大学现任领导：郑海荣",
+        "url": "https://www.nju.edu.cn/info/1038/458481.htm"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "本科和硕士来源未核；官网显示负责人才、人事、科研等。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "nju-zhou-zhihua",
+      "school_id": "nju",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校行政",
+      "name": "周志华",
+      "role": "副校长",
+      "role_date": null,
+      "role_date_type": "官网现任名录（任命日期未披露）",
+      "role_source": {
+        "title": "南京大学现任领导：周志华",
+        "url": "https://www.nju.edu.cn/info/1040/372961.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "教育履历见教师档案，行政记录本轮仅录现职；官网记有博士学历，授位机构未在此页明示。",
+      "retrieved_at": "2026-12-25"
     }
   ]
 }
