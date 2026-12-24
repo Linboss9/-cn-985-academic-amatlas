@@ -97,3 +97,10 @@ python -m http.server 8000 --directory site
 ## 如何获得署名
 
 合并后可按 [CONTRIBUTORS.md](CONTRIBUTORS.md) 的规则记录公开 GitHub 身份、贡献类型和已合并 PR 链接。资料核验、纠错、代码、测试、文档、可访问性都值得记录，不按人数、提交数或行数排名。AI 工具可在 PR 中披露，不作为独立的人类贡献者添加。
+
+### 人才荣誉快捷筛选
+网站首页的两院院士、国家杰青（含青年科学基金项目 A 类）、长江学者快捷入口仅统计已收录且有正面公开证据的档案。新采集可在人物记录的 `academic_honors` 数组中添加结构化记录，例如：
+```json
+{"kind":"changjiang","label":"长江学者特聘教授","year":"2015","source_id":"对应人物 sources 内的 ID","source_url":"对应官方来源 URL","verification_status":"verified_award"}
+```
+类别 `cas` / `cae` 分别用“中国科学院院士”/“中国工程院院士”；`nsfc_a` 用能够证明国家杰青或青年科学基金项目（A类）的确切项目名称；`changjiang` 保留特聘教授、讲座教授或青年学者具体类别。年份必须来自原文，未披露则为 null。来源须明确是该人物的获选/获资助事实，并在该人物的 sources 中绑定同一 ID 与 URL。候选、提名、导师荣誉、省级杰青、优青及一般青年基金不计入。历史荣誉不代表现职；缺项不等于没有该荣誉。既有明确项目/荣誉记录由 `site/honors.js` 按严格白名单识别。

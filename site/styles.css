@@ -10,3 +10,23 @@
 .person-link{display:inline-block;white-space:nowrap;min-width:3em;min-height:28px;line-height:28px}
 
 .source-unavailable{white-space:normal;overflow-wrap:anywhere;max-width:100%}
+
+/* Verified distinctions: a compact entry point, not a ranking. */
+.honor-quick{margin:24px 0 10px;padding:16px 18px;border:1px solid var(--line);border-radius:var(--radius);background:#f6faf9}
+.honor-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.honor-heading h2{font-size:17px;margin:0}
+.honor-heading>a{font-size:13px}
+.honor-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
+.honor-card{display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:13px 15px;border:1px solid #ccdfdb;border-radius:6px;background:#fff;color:var(--ink);min-width:0}
+.honor-card:hover{border-color:var(--teal);text-decoration:none;background:var(--teal-light)}
+.honor-card span{font-size:14px;font-weight:650}
+.honor-card strong{font-size:27px;line-height:1.3;color:#087f89}
+.honor-card small,.honor-filter small{color:var(--muted);font-size:12px}
+.honor-quick .footnote{margin:12px 0 0}
+.honor-filter{margin:12px 0}
+.honor-filter select{max-width:400px}
+.honor-badges:empty{display:none}
+.honor-badges{display:flex;gap:4px;flex-wrap:wrap;margin:4px 0}
+.honor-tag{background:#e4f4f3;color:#206965}
+.honor-section{margin-bottom:20px}
+@media(max-width:600px){.honor-grid{gap:6px}.honor-quick{padding:12px}.honor-card{padding:9px 7px}.honor-card span{font-size:12px}.honor-card strong{font-size:21px}.honor-card small{font-size:10px}}

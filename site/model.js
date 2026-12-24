@@ -1,3 +1,4 @@
+import {matchesHonor} from './honors.js?v=honor-filters-20261224';
 export const CAMPUS_LABELS={harbin:'哈尔滨',weihai:'威海',shenzhen:'深圳',unknown:'校区待核实'};
 export const REGION_LABELS={mainland:'中国内地',hmt:'港澳台',overseas:'其他国家或地区',unknown:'未核实',not_recorded:'未记录来源明确记载的学位'};
 export const CONTINENT_LABELS={asia:'亚洲',europe:'欧洲',north_america:'北美洲',south_america:'南美洲',africa:'非洲',oceania:'大洋洲',antarctica:'南极洲',unknown:'未核实',not_recorded:'未记录来源明确记载的学位'};
@@ -36,7 +37,7 @@ export function researchInterestsText(value){
  if(!Array.isArray(value))return '';
  return value.map(item=>typeof item==='string'?item:(item&&typeof item==='object'&&!Array.isArray(item)&&Object.hasOwn(item,'text')&&typeof item.text==='string'?item.text:'')).filter(text=>text.trim()).join('、');
 }
-export function matches(p,f,orgUnits=[]){if(f.school&&p.school_id!==f.school)return false;if(f.campus&&!(p.campus_ids||[]).includes(f.campus))return false;if(f.org){const org=orgUnits.find(o=>o.id===f.org);if(!org||(org.school_id&&org.school_id!==p.school_id)||!orgContains(orgUnits,f.org,p.department_id))return false;}if(f.q){const hay=[p.name,p.department,researchInterestsText(p.research_interests),...(p.education||[]).map(e=>e.institution)].join(' ').toLowerCase();if(!hay.includes(f.q.toLowerCase().trim()))return false}return matchEducation(p,'bachelor','institution_985',f.ug)&&matchStageFilters(p,'master',f.master,f.master_continent)&&matchStageFilters(p,'doctor',f.doctor,f.continent)}
+export function matches(p,f,orgUnits=[]){if(f.honor&&!matchesHonor(p,f.honor))return false;if(f.school&&p.school_id!==f.school)return false;if(f.campus&&!(p.campus_ids||[]).includes(f.campus))return false;if(f.org){const org=orgUnits.find(o=>o.id===f.org);if(!org||(org.school_id&&org.school_id!==p.school_id)||!orgContains(orgUnits,f.org,p.department_id))return false;}if(f.q){const hay=[p.name,p.department,researchInterestsText(p.research_interests),...(p.education||[]).map(e=>e.institution)].join(' ').toLowerCase();if(!hay.includes(f.q.toLowerCase().trim()))return false}return matchEducation(p,'bachelor','institution_985',f.ug)&&matchStageFilters(p,'master',f.master,f.master_continent)&&matchStageFilters(p,'doctor',f.doctor,f.continent)}
 export function safeUrl(v){try{const u=new URL(v);return ['https:','http:'].includes(u.protocol)?u.href:''}catch{return ''}}
 export function escapeHtml(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 

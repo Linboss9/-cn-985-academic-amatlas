@@ -6,7 +6,7 @@ import {spawnSync} from 'node:child_process';
 const site=new URL('../site/',import.meta.url);
 const origin=new URL('https://academic-atlas.invalid/');
 const previousRelease='rotation-20261023-w3';
-const moduleNames=['app.js','model.js','rosters.js','universities.js','atlas-loader.js'];
+const moduleNames=['app.js','model.js','rosters.js','universities.js','atlas-loader.js','honors.js'];
 const read=name=>fs.readFileSync(new URL(name,site),'utf8');
 
 function attributes(tag){
