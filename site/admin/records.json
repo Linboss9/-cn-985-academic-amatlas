@@ -993,6 +993,232 @@
       },
       "notes": "硕士保留来源所载培养机构，法定授位机构未明示。",
       "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "hust-liu-bo",
+      "school_id": "hust",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校党委",
+      "name": "刘波",
+      "role": "党委书记",
+      "role_date": "2025-10",
+      "role_date_type": "官网明示任职开始日期",
+      "role_source": {
+        "title": "华中科技大学官方领导或履历：刘波",
+        "url": "https://www.hust.edu.cn/info/1005/17070.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "官网明确哲学博士，授位机构未披露；2025年10月任现职。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "hust-you-zheng",
+      "school_id": "hust",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校行政",
+      "name": "尤政",
+      "role": "校长、党委副书记",
+      "role_date": "2021-10",
+      "role_date_type": "官网明示任职开始日期",
+      "role_source": {
+        "title": "华中科技大学官方领导或履历：尤政",
+        "url": "https://www.hust.edu.cn/info/1134/9451.htm"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "华中工学院",
+          "field": "机械工程",
+          "date": "1985-07",
+          "note": "官方学位来源明确；未知留空"
+        },
+        {
+          "stage": "硕士",
+          "institution": "华中理工大学",
+          "field": "机械工程",
+          "date": "1987-06",
+          "note": "官方学位来源明确；未知留空"
+        },
+        {
+          "stage": "博士",
+          "institution": "华中理工大学",
+          "field": "机械工程",
+          "date": "1990-06",
+          "note": "官方学位来源明确；未知留空"
+        }
+      ],
+      "education_source": {
+        "title": "华中科技大学公开学位履历：尤政",
+        "url": "https://www.hust.edu.cn/info/1134/9451.htm"
+      },
+      "career": [
+        {
+          "date": "2015-08",
+          "text": "清华大学副校长"
+        },
+        {
+          "date": "2021-10",
+          "text": "华中科技大学校长、党委副书记"
+        }
+      ],
+      "career_source": {
+        "title": "华中科技大学公开任职履历：尤政",
+        "url": "https://www.hust.edu.cn/info/1134/9451.htm"
+      },
+      "notes": "源校名保留，现华中科技大学。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "hust-gao-liang",
+      "school_id": "hust",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校行政",
+      "name": "高亮",
+      "role": "党委常委、副校长",
+      "role_date": null,
+      "role_date_type": "官网现任名录（任命日期未披露）",
+      "role_source": {
+        "title": "华中科技大学官方领导或履历：高亮",
+        "url": "https://www.hust.edu.cn/info/1005/10766.htm"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "西安电子科技大学",
+          "field": null,
+          "date": "1996",
+          "note": "官方学位来源明确；未知留空"
+        },
+        {
+          "stage": "博士",
+          "institution": "华中科技大学",
+          "field": null,
+          "date": "2002",
+          "note": "官方学位来源明确；未知留空"
+        }
+      ],
+      "education_source": {
+        "title": "华中科技大学公开学位履历：高亮",
+        "url": "https://iirmas.hust.edu.cn/info/1022/1070.htm"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "现任领导名录和机械学院履历一致，非同校光电高亮。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "hust-feng-dan",
+      "school_id": "hust",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校行政",
+      "name": "冯丹",
+      "role": "副校长",
+      "role_date": null,
+      "role_date_type": "官网现任名录（任命日期未披露）",
+      "role_source": {
+        "title": "华中科技大学官方领导或履历：冯丹",
+        "url": "https://www.hust.edu.cn/info/1005/14643.htm"
+      },
+      "education": [
+        {
+          "stage": "博士",
+          "institution": "华中科技大学",
+          "field": null,
+          "date": "1997-12",
+          "note": "官方学位来源明确；未知留空"
+        }
+      ],
+      "education_source": {
+        "title": "华中科技大学公开学位履历：冯丹",
+        "url": "https://en-cs.hust.edu.cn/info/1473/1567.htm"
+      },
+      "career": [
+        {
+          "date": "2001-06",
+          "text": "计算机学院教授"
+        }
+      ],
+      "career_source": {
+        "title": "华中科技大学公开任职履历：冯丹",
+        "url": "https://en-cs.hust.edu.cn/info/1473/1567.htm"
+      },
+      "notes": "英文官方学位栏使用现校名，原华中理工大学。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "hust-yin-zhouping",
+      "school_id": "hust",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校行政",
+      "name": "尹周平",
+      "role": "党委常委、副校长",
+      "role_date": null,
+      "role_date_type": "官网现任名录（任命日期未披露）",
+      "role_source": {
+        "title": "华中科技大学官方领导或履历：尹周平",
+        "url": "https://www.hust.edu.cn/info/1005/18978.htm"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "华中理工大学",
+          "field": null,
+          "date": "1994",
+          "note": "官方学位来源明确；未知留空"
+        },
+        {
+          "stage": "博士",
+          "institution": "华中科技大学",
+          "field": null,
+          "date": "2000",
+          "note": "官方学位来源明确；未知留空"
+        }
+      ],
+      "education_source": {
+        "title": "华中科技大学公开学位履历：尹周平",
+        "url": "https://www.hust.edu.cn/info/1133/17360.htm"
+      },
+      "career": [
+        {
+          "date": "2004",
+          "text": "晋升教授"
+        }
+      ],
+      "career_source": {
+        "title": "华中科技大学公开任职履历：尹周平",
+        "url": "https://www.hust.edu.cn/info/1133/17360.htm"
+      },
+      "notes": "2026年8月职责页不等于任命日期。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "hust-wen-jinyu",
+      "school_id": "hust",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校行政",
+      "name": "文劲宇",
+      "role": "党委常委、副校长",
+      "role_date": null,
+      "role_date_type": "官网现任名录（任命日期未披露）",
+      "role_source": {
+        "title": "华中科技大学官方领导或履历：文劲宇",
+        "url": "https://www.hust.edu.cn/info/1005/16561.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "官网2008报道确认1998获博士学位但未明示授位机构；本轮仅录现职。",
+      "retrieved_at": "2026-12-25"
     }
   ]
 }
