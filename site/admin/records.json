@@ -3712,6 +3712,388 @@
       "career_source": null,
       "notes": "仅公开职业资料，未核字段留空。",
       "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "seu-wu-xiaocheng",
+      "school_id": "seu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "邬小撑",
+      "role": "党委书记",
+      "role_date": null,
+      "role_date_type": "官网现任名录；具体任命时间未核",
+      "role_source": {
+        "title": "东南大学现任领导",
+        "url": "https://www.seu.edu.cn/28446/list.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "职业履历按官网；未核字段留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "seu-sun-youhong",
+      "school_id": "seu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "孙友宏",
+      "role": "校长、党委副书记",
+      "role_date": "2025-02",
+      "role_date_type": "任职起始月份",
+      "role_source": {
+        "title": "东南大学现任领导",
+        "url": "https://www.seu.edu.cn/28446/list.htm"
+      },
+      "education": [
+        {
+          "stage": "毕业（阶段未注明）",
+          "institution": "长春地质学院",
+          "field": null,
+          "date": "1990-06",
+          "note": "未核具体学位"
+        }
+      ],
+      "education_source": {
+        "title": "孙友宏｜东南大学现任领导",
+        "url": "https://www.seu.edu.cn/2025/0224/c28449a519266/page.htm"
+      },
+      "career": [
+        {
+          "date": "2015-08",
+          "text": "吉林大学副校长"
+        },
+        {
+          "date": "2019-03",
+          "text": "中国地质大学（北京）校长、党委副书记"
+        }
+      ],
+      "career_source": {
+        "title": "孙友宏｜东南大学现任领导",
+        "url": "https://www.seu.edu.cn/2025/0224/c28449a519266/page.htm"
+      },
+      "notes": "职业履历按官网；未核字段留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "seu-gao-liguo",
+      "school_id": "seu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "高立国",
+      "role": "党委副书记、纪委书记、国家监委驻校监察专员",
+      "role_date": null,
+      "role_date_type": "官网现任名录；具体任命时间未核",
+      "role_source": {
+        "title": "东南大学现任领导",
+        "url": "https://www.seu.edu.cn/28446/list.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "职业履历按官网；未核字段留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "seu-xing-jihong",
+      "school_id": "seu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "邢纪红",
+      "role": "党委副书记",
+      "role_date": null,
+      "role_date_type": "官网现任名录；具体任命时间未核",
+      "role_source": {
+        "title": "东南大学现任领导",
+        "url": "https://www.seu.edu.cn/28446/list.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "职业履历按官网；未核字段留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "seu-zhong-wenqi",
+      "school_id": "seu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "钟文琪",
+      "role": "副校长",
+      "role_date": "2021-06",
+      "role_date_type": "任职起始月份",
+      "role_source": {
+        "title": "东南大学现任领导",
+        "url": "https://www.seu.edu.cn/28446/list.htm"
+      },
+      "education": [
+        {
+          "stage": "本科就读",
+          "institution": "东南大学",
+          "field": "电厂热能动力及其自动化",
+          "date": "1997",
+          "note": "入学年份"
+        },
+        {
+          "stage": "博士",
+          "institution": "东南大学",
+          "field": "热能工程",
+          "date": "2007-03",
+          "note": null
+        }
+      ],
+      "education_source": {
+        "title": "钟文琪｜东南大学现任领导",
+        "url": "https://www.seu.edu.cn/2021/0714/c28449a378112/page.htm"
+      },
+      "career": [
+        {
+          "date": "2012-09",
+          "text": "能源与环境学院院长"
+        },
+        {
+          "date": "2019-04",
+          "text": "校长助理"
+        }
+      ],
+      "career_source": {
+        "title": "钟文琪｜东南大学现任领导",
+        "url": "https://www.seu.edu.cn/2021/0714/c28449a378112/page.htm"
+      },
+      "notes": "职业履历按官网；未核字段留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "seu-qiu-haibo",
+      "school_id": "seu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "邱海波",
+      "role": "副校长",
+      "role_date": null,
+      "role_date_type": "官网现任名录；具体任命时间未核",
+      "role_source": {
+        "title": "东南大学现任领导",
+        "url": "https://www.seu.edu.cn/28446/list.htm"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "南京铁道医学院",
+          "field": "医学",
+          "date": "1988",
+          "note": null
+        },
+        {
+          "stage": "硕士",
+          "institution": "中国协和医科大学",
+          "field": "急诊医学",
+          "date": "1994",
+          "note": null
+        },
+        {
+          "stage": "博士",
+          "institution": "中国协和医科大学",
+          "field": "外科学",
+          "date": "1997",
+          "note": null
+        }
+      ],
+      "education_source": {
+        "title": "邱海波｜东南大学现任领导",
+        "url": "https://www.seu.edu.cn/2021/0714/c28449a378111/page.htm"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "职业履历按官网；未核字段留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "seu-sun-litao",
+      "school_id": "seu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "孙立涛",
+      "role": "副校长",
+      "role_date": "2021-06",
+      "role_date_type": "任职起始月份",
+      "role_source": {
+        "title": "东南大学现任领导",
+        "url": "https://www.seu.edu.cn/28446/list.htm"
+      },
+      "education": [
+        {
+          "stage": "博士",
+          "institution": "中国科学院上海应用物理研究所",
+          "field": "物理",
+          "date": "2005-03",
+          "note": null
+        }
+      ],
+      "education_source": {
+        "title": "孙立涛｜东南大学现任领导",
+        "url": "https://www.seu.edu.cn/2021/0714/c28449a378110/page.htm"
+      },
+      "career": [
+        {
+          "date": "2018-02",
+          "text": "电子科学与工程学院、微电子学院院长"
+        }
+      ],
+      "career_source": {
+        "title": "孙立涛｜东南大学现任领导",
+        "url": "https://www.seu.edu.cn/2021/0714/c28449a378110/page.htm"
+      },
+      "notes": "职业履历按官网；未核字段留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "seu-jin-shi",
+      "school_id": "seu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "金石",
+      "role": "副校长",
+      "role_date": "2021-07",
+      "role_date_type": "任职起始月份",
+      "role_source": {
+        "title": "东南大学现任领导",
+        "url": "https://www.seu.edu.cn/28446/list.htm"
+      },
+      "education": [
+        {
+          "stage": "博士",
+          "institution": "东南大学",
+          "field": "通信与信息系统",
+          "date": "2007-06",
+          "note": null
+        }
+      ],
+      "education_source": {
+        "title": "金石｜东南大学现任领导",
+        "url": "https://www.seu.edu.cn/2021/0714/c28449a378109/page.htm"
+      },
+      "career": [
+        {
+          "date": "2019-03",
+          "text": "研究生院常务副院长"
+        }
+      ],
+      "career_source": {
+        "title": "金石｜东南大学现任领导",
+        "url": "https://www.seu.edu.cn/2021/0714/c28449a378109/page.htm"
+      },
+      "notes": "职业履历按官网；未核字段留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "seu-wang-chengxiang",
+      "school_id": "seu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "王承祥",
+      "role": "副校长",
+      "role_date": null,
+      "role_date_type": "官网现任名录；具体任命时间未核",
+      "role_source": {
+        "title": "东南大学现任领导",
+        "url": "https://www.seu.edu.cn/28446/list.htm"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "山东大学",
+          "field": "电子与信息系统",
+          "date": "1997",
+          "note": null
+        },
+        {
+          "stage": "硕士",
+          "institution": "山东大学",
+          "field": "通信与信息系统",
+          "date": "2000",
+          "note": null
+        },
+        {
+          "stage": "博士",
+          "institution": "丹麦奥尔堡大学",
+          "field": "无线通信",
+          "date": "2004",
+          "note": null
+        }
+      ],
+      "education_source": {
+        "title": "王承祥｜东南大学现任领导",
+        "url": "https://www.seu.edu.cn/2026/0420/c28449a564275/page.htm"
+      },
+      "career": [
+        {
+          "date": "2020-12",
+          "text": "信息科学与工程学院执行院长"
+        },
+        {
+          "date": "2025-04",
+          "text": "信息科学与工程学院院长"
+        }
+      ],
+      "career_source": {
+        "title": "王承祥｜东南大学现任领导",
+        "url": "https://www.seu.edu.cn/2026/0420/c28449a564275/page.htm"
+      },
+      "notes": "职业履历按官网；未核字段留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "seu-shi-chang",
+      "school_id": "seu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "施畅",
+      "role": "副校长",
+      "role_date": "2026-09",
+      "role_date_type": "任职起始月份",
+      "role_source": {
+        "title": "东南大学现任领导",
+        "url": "https://www.seu.edu.cn/28446/list.htm"
+      },
+      "education": [
+        {
+          "stage": "本科毕业",
+          "institution": "东南大学",
+          "field": "马克思主义基础",
+          "date": "1997-07",
+          "note": "未核授位"
+        }
+      ],
+      "education_source": {
+        "title": "施畅｜东南大学现任领导",
+        "url": "https://www.seu.edu.cn/2026/1011/c28449a585636/page.htm"
+      },
+      "career": [
+        {
+          "date": "2023-02",
+          "text": "总务处处长"
+        }
+      ],
+      "career_source": {
+        "title": "施畅｜东南大学现任领导",
+        "url": "https://www.seu.edu.cn/2026/1011/c28449a585636/page.htm"
+      },
+      "notes": "职业履历按官网；未核字段留空。",
+      "retrieved_at": "2026-12-25"
     }
   ]
 }
