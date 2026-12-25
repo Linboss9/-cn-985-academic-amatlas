@@ -1,0 +1,1337 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-fdu-20261226-pr2-9",
+  "school_id": "fdu",
+  "retrieved_at": "2026-12-26",
+  "base_commit": "bd31098e79687138e976d204dab146fefd6331eb",
+  "selection": "迁移 PR #2：复旦大学9位院士及杰青学者档案（已转为 canonical schema 并修正1981年前及在职研究生授位口径）",
+  "metrics": {
+    "minutes": 30,
+    "discovered": 9,
+    "reviewed": 9,
+    "pending": 0
+  },
+  "org_units": [
+    {
+      "id": "fdu-life",
+      "name": "生命科学学院",
+      "type": "school",
+      "school_id": "fdu",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://life.fudan.edu.cn/91/5f/c28176a299359/page.htm"
+    },
+    {
+      "id": "fdu-physics",
+      "name": "物理学系",
+      "type": "department",
+      "school_id": "fdu",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://phys.fudan.edu.cn/f7/51/c7605a63313/page.htm"
+    }
+  ],
+  "people": [
+    {
+      "person_id": "fdu-mashengming",
+      "name": "麻生明",
+      "school_id": "fdu",
+      "department_id": "fdu-chemistry",
+      "organization_id": "fdu-chemistry",
+      "department": "化学系",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://chemistry.fudan.edu.cn/64/17/c45148a680983/page.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "fdu-mashengming-chem",
+          "source_url": "https://chemistry.fudan.edu.cn/64/17/c45148a680983/page.htm",
+          "event_id": "fdu-mashengming-education-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "杭州大学",
+          "field": "化学系",
+          "degree_awarded": true,
+          "degree_awarded_date": "1986-09",
+          "degree_awarding_institution": "杭州大学",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/hxb/200906/t20090624_1802194.html",
+          "start": "1982-09",
+          "end": "1986-09",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1982.09-1986.09杭州大学化学系学士（后于1998年并入浙江大学；按授位时校名归类为历史非单独985高校）。"
+        },
+        {
+          "source_id": "fdu-mashengming-chem",
+          "source_url": "https://chemistry.fudan.edu.cn/64/17/c45148a680983/page.htm",
+          "event_id": "fdu-mashengming-education-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "中国科学院上海有机化学研究所",
+          "field": null,
+          "degree_awarded": true,
+          "degree_awarded_date": "1988-12",
+          "degree_awarding_institution": "中国科学院上海有机化学研究所",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/hxb/200906/t20090624_1802194.html",
+          "start": "1986-09",
+          "end": "1988-12",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1988年12月获中国科学院上海有机化学研究所理学硕士学位。"
+        },
+        {
+          "source_id": "fdu-mashengming-chem",
+          "source_url": "https://chemistry.fudan.edu.cn/64/17/c45148a680983/page.htm",
+          "event_id": "fdu-mashengming-education-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "中国科学院上海有机化学研究所",
+          "field": null,
+          "degree_awarded": true,
+          "degree_awarded_date": "1990-12",
+          "degree_awarding_institution": "中国科学院上海有机化学研究所",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/hxb/200906/t20090624_1802194.html",
+          "start": "1986-09",
+          "end": "1990-12",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1990年12月获中国科学院上海有机化学研究所理学博士学位（师从中科院院士陆熙炎研究员）。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "fdu-mashengming-chem",
+          "source_url": "https://chemistry.fudan.edu.cn/64/17/c45148a680983/page.htm",
+          "institution": "复旦大学化学系",
+          "title": "教授",
+          "start": "2014-09",
+          "end": null,
+          "status": "source_reported",
+          "note": "复旦大学化学系官方页列示2014.09至今任复旦大学教授；未独立认证2026年实时在任状态。"
+        }
+      ],
+      "mentors": [
+        {
+          "name": "陆熙炎",
+          "type": "doctoral_supervisor",
+          "type_label": "博士导师",
+          "education_stage": "博士",
+          "relationship_kind": "doctoral_advisor",
+          "relationship_status": "verified_direct_statement",
+          "education_event_id": "fdu-mashengming-education-3",
+          "employment_status": "unknown",
+          "employment_status_note": "本次仅核验学生官方页师承记载，导师当前在任状态待核。",
+          "official_url": null,
+          "navigation_verified": false,
+          "quick_link_eligible": false,
+          "include_in_mentorship_graph": true,
+          "include_in_verified_mentor_count": true,
+          "source_id": "fdu-mashengming-chem",
+          "source_url": "https://chemistry.fudan.edu.cn/64/17/c45148a680983/page.htm",
+          "note": "官方页明确标注“师从中科院院士陆熙炎研究员”。"
+        }
+      ],
+      "publications": [
+        {
+          "title": "A Modular Approach for Syntheses of Natural and Artificial Terpenoids",
+          "venue": "Angew. Chem. Int. Ed., 62, e202307626",
+          "year": "2023",
+          "source_id": "fdu-mashengming-chem",
+          "source_url": "https://chemistry.fudan.edu.cn/64/17/c45148a680983/page.htm"
+        },
+        {
+          "title": "Palladium-catalyzed Construction of Butafulvenes",
+          "venue": "Nat. Chem., 14, 1185",
+          "year": "2022",
+          "source_id": "fdu-mashengming-chem",
+          "source_url": "https://chemistry.fudan.edu.cn/64/17/c45148a680983/page.htm"
+        },
+        {
+          "title": "Stereodefined rhodium-catalysed 1,4-H/D delivery for modular syntheses and deuterium integration",
+          "venue": "Nat. Catal., 4, 586",
+          "year": "2021",
+          "source_id": "fdu-mashengming-chem",
+          "source_url": "https://chemistry.fudan.edu.cn/64/17/c45148a680983/page.htm"
+        }
+      ],
+      "sources": [
+        {
+          "id": "fdu-mashengming-chem",
+          "url": "https://chemistry.fudan.edu.cn/64/17/c45148a680983/page.htm",
+          "title": "复旦大学化学系：麻生明",
+          "note": "列示学历（含导师陆熙炎）、工作经历、2005年11月当选中科院院士及代表性论文（已排除电话、邮箱与办公地址）。",
+          "source_type": "university_official",
+          "retrieved_at": "2026-12-24",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "fdu-mashengming-cas",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/hxb/200906/t20090624_1802194.html",
+          "title": "中国科学院：麻生明（化学部）",
+          "note": "正式院士简介；1986杭州大学、1988/1990中科院上海有机所硕博、2005年当选中国科学院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-24",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "国家杰青及长江学者等荣誉未在本批读取页面直接列示，待官方来源核验。",
+        "导师陆熙炎当前在任状态待核。"
+      ],
+      "research_interests": [
+        "有机化学",
+        "联烯及其类似物化学",
+        "清洁氧化反应"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "fdu-mashengming-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/hxb/200906/t20090624_1802194.html",
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2005",
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "已核公开学历、明确师承（陆熙炎）、院士荣誉及代表性论文。",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-fdu-20261226-pr2-9",
+      "official_profile_link_label": "复旦大学化学系官方教师页"
+    },
+    {
+      "person_id": "fdu-zhoumingfei",
+      "name": "周鸣飞",
+      "school_id": "fdu",
+      "department_id": "fdu-chemistry",
+      "organization_id": "fdu-chemistry",
+      "department": "化学系",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://chemistry.fudan.edu.cn/65/25/c45148a681253/page.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "fdu-zhoumingfei-chem",
+          "source_url": "https://chemistry.fudan.edu.cn/65/25/c45148a681253/page.htm",
+          "event_id": "fdu-zhoumingfei-education-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "复旦大学",
+          "field": null,
+          "degree_awarded": true,
+          "degree_awarded_date": "1990-07",
+          "degree_awarding_institution": "复旦大学",
+          "degree_award_source_url": "https://chemistry.fudan.edu.cn/65/25/c45148a681253/page.htm",
+          "start": "1986-09",
+          "end": "1990-07",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1986.09-1990.07复旦大学学士。"
+        },
+        {
+          "source_id": "fdu-zhoumingfei-chem",
+          "source_url": "https://chemistry.fudan.edu.cn/65/25/c45148a681253/page.htm",
+          "event_id": "fdu-zhoumingfei-education-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "复旦大学",
+          "field": null,
+          "degree_awarded": true,
+          "degree_awarded_date": "1995-10",
+          "degree_awarding_institution": "复旦大学",
+          "degree_award_source_url": "https://chemistry.fudan.edu.cn/65/25/c45148a681253/page.htm",
+          "start": "1990-09",
+          "end": "1995-10",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1990.09-1995.10复旦大学博士。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "fdu-zhoumingfei-chem",
+          "source_url": "https://chemistry.fudan.edu.cn/65/25/c45148a681253/page.htm",
+          "institution": "复旦大学化学系",
+          "title": "教授",
+          "start": "2000-12",
+          "end": null,
+          "status": "source_reported",
+          "note": "复旦大学化学系官方页列示2000.12至今任教授；未独立认证2026年实时在任状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [
+        {
+          "title": "Octa-Coordinated Alkaline Earth Metal-Dinitrogen Complexes M(N2)8 (M=Ca, Sr, Ba)",
+          "venue": "Nat. Commun., 10, 3375",
+          "year": "2019",
+          "source_id": "fdu-zhoumingfei-chem",
+          "source_url": "https://chemistry.fudan.edu.cn/65/25/c45148a681253/page.htm"
+        },
+        {
+          "title": "Observation of Alkaline Earth Complexes M(CO)8 (M=Ca, Sr or Ba) that Mimic Transition Metals",
+          "venue": "Science, 361(6405), 912-916",
+          "year": "2018",
+          "source_id": "fdu-zhoumingfei-chem",
+          "source_url": "https://chemistry.fudan.edu.cn/65/25/c45148a681253/page.htm"
+        },
+        {
+          "title": "Identification of an Iridium-Containing Compound with a Formal Oxidation State of IX",
+          "venue": "Nature, 514(7523), 475-478",
+          "year": "2014",
+          "source_id": "fdu-zhoumingfei-chem",
+          "source_url": "https://chemistry.fudan.edu.cn/65/25/c45148a681253/page.htm"
+        }
+      ],
+      "sources": [
+        {
+          "id": "fdu-zhoumingfei-chem",
+          "url": "https://chemistry.fudan.edu.cn/65/25/c45148a681253/page.htm",
+          "title": "复旦大学化学系：周鸣飞",
+          "note": "列示学历起止时间、工作经历、2001年国家自然科学基金委杰出青年基金及代表性论文（已排除电话、邮箱与办公地址）。",
+          "source_type": "university_official",
+          "retrieved_at": "2026-12-24",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "本人学位导师未取得直接官方页面证据，不推断师承关系。",
+        "未披露的各学位具体专业名称不补造。"
+      ],
+      "research_interests": [
+        "物理化学",
+        "化学反应动力学",
+        "分子光谱",
+        "团簇化学"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "fdu-zhoumingfei-chem",
+          "source_url": "https://chemistry.fudan.edu.cn/65/25/c45148a681253/page.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金",
+          "year": "2001",
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "已核公开学历、国家杰青荣誉及代表性论文；师承待核。",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-fdu-20261226-pr2-9",
+      "official_profile_link_label": "复旦大学化学系官方教师页"
+    },
+    {
+      "person_id": "fdu-hongjiaxing",
+      "name": "洪家兴",
+      "school_id": "fdu",
+      "department_id": "fdu-math",
+      "organization_id": "fdu-math",
+      "department": "数学科学学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://math.fudan.edu.cn/xzgdypbs/list.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "fdu-hongjiaxing-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1792056.html",
+          "event_id": "fdu-hongjiaxing-education-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "复旦大学",
+          "field": "数学系",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "start": null,
+          "end": "1965",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1965年毕业于复旦大学数学系；具体授位月份未披露。 1965年仅确认复旦大学数学系毕业，不推断授位。"
+        },
+        {
+          "source_id": "fdu-hongjiaxing-math",
+          "source_url": "https://math.fudan.edu.cn/xzgdypbs/list.htm",
+          "event_id": "fdu-hongjiaxing-education-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "复旦大学",
+          "field": "数学研究所",
+          "degree_awarded": true,
+          "degree_awarded_date": "1982-05",
+          "degree_awarding_institution": "复旦大学",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1792056.html",
+          "start": "1977",
+          "end": "1982-05",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1977年考入复旦大学数学研究所，师从谷超豪教授；1982年5月被授予理学博士学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "fdu-hongjiaxing-math",
+          "source_url": "https://math.fudan.edu.cn/xzgdypbs/list.htm",
+          "institution": "复旦大学数学科学学院",
+          "title": "教授",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "学院官方专题页列示复旦大学教授、博士生导师；未独立认证2026年实时在任状态。"
+        }
+      ],
+      "mentors": [
+        {
+          "name": "谷超豪",
+          "type": "doctoral_supervisor",
+          "type_label": "博士导师",
+          "education_stage": "博士",
+          "relationship_kind": "doctoral_advisor",
+          "relationship_status": "verified_direct_statement",
+          "education_event_id": "fdu-hongjiaxing-education-2",
+          "employment_status": "unknown",
+          "employment_status_note": "本次仅核验官方专题页师承记载。",
+          "official_url": null,
+          "navigation_verified": false,
+          "quick_link_eligible": false,
+          "include_in_mentorship_graph": true,
+          "include_in_verified_mentor_count": true,
+          "source_id": "fdu-hongjiaxing-math",
+          "source_url": "https://math.fudan.edu.cn/xzgdypbs/list.htm",
+          "note": "复旦数学学院官方页明确记载“师从谷超豪教授”。"
+        }
+      ],
+      "publications": [],
+      "sources": [
+        {
+          "id": "fdu-hongjiaxing-math",
+          "url": "https://math.fudan.edu.cn/xzgdypbs/list.htm",
+          "title": "复旦大学数学科学学院：新中国第一批博士（洪家兴）",
+          "note": "记载1965年复旦数学系毕业、1977年入复旦数学所师从谷超豪教授、1982年5月获理学博士学位及2003年当选中科院院士。",
+          "source_type": "university_official",
+          "retrieved_at": "2026-12-24",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "fdu-hongjiaxing-cas",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1792056.html",
+          "title": "中国科学院：洪家兴（数学物理学部）",
+          "note": "正式院士简介；1965复旦数学系、1982复旦博士、2003年当选中国科学院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-24",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "代表性论文独立条目待补充。",
+        "未披露的入学月份不补造。",
+        "1965年本科毕业仅确认毕业，degree_awarded 置空。"
+      ],
+      "research_interests": [
+        "偏微分方程",
+        "偏微分方程的几何应用"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "fdu-hongjiaxing-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1792056.html",
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2003",
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "已核公开学历、明确师承（谷超豪）及院士荣誉；代表作待补。",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-fdu-20261226-pr2-9",
+      "official_profile_link_label": "复旦大学数学科学学院官方专题页"
+    },
+    {
+      "person_id": "fdu-shenweixiao",
+      "name": "沈维孝",
+      "school_id": "fdu",
+      "department_id": "fdu-math",
+      "organization_id": "fdu-math",
+      "department": "数学科学学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://math.fudan.edu.cn/fa/0e/c30607a326158/page.htm",
+      "listed_role": "上海数学中心首席教授",
+      "listed_title": "首席教授",
+      "education": [
+        {
+          "source_id": "fdu-shenweixiao-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/202312/t20231205_4990219.html",
+          "event_id": "fdu-shenweixiao-education-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "中国科学技术大学",
+          "field": null,
+          "degree_awarded": true,
+          "degree_awarded_date": "1995",
+          "degree_awarding_institution": "中国科学技术大学",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/202312/t20231205_4990219.html",
+          "start": null,
+          "end": "1995",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1995年于中国科学技术大学获学士学位；具体专业与月份未披露。"
+        },
+        {
+          "source_id": "fdu-shenweixiao-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/202312/t20231205_4990219.html",
+          "event_id": "fdu-shenweixiao-education-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "东京大学",
+          "field": null,
+          "degree_awarded": true,
+          "degree_awarded_date": "1998",
+          "degree_awarding_institution": "东京大学",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/202312/t20231205_4990219.html",
+          "start": null,
+          "end": "1998",
+          "country": "日本",
+          "region": "overseas",
+          "source_region": "日本",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1998年于日本东京大学获硕士学位；具体专业与月份未披露。"
+        },
+        {
+          "source_id": "fdu-shenweixiao-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/202312/t20231205_4990219.html",
+          "event_id": "fdu-shenweixiao-education-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "东京大学",
+          "field": null,
+          "degree_awarded": true,
+          "degree_awarded_date": "2001",
+          "degree_awarding_institution": "东京大学",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/202312/t20231205_4990219.html",
+          "start": null,
+          "end": "2001",
+          "country": "日本",
+          "region": "overseas",
+          "source_region": "日本",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "2001年于日本东京大学获博士学位；具体专业与月份未披露。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "fdu-shenweixiao-math",
+          "source_url": "https://math.fudan.edu.cn/fa/0e/c30607a326158/page.htm",
+          "institution": "复旦大学数学科学学院（上海数学中心）",
+          "title": "上海数学中心首席教授",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "学院官方页列示上海数学中心首席教授（院士）；未独立认证2026年实时在任状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "fdu-shenweixiao-math",
+          "url": "https://math.fudan.edu.cn/fa/0e/c30607a326158/page.htm",
+          "title": "复旦大学数学科学学院：沈维孝",
+          "note": "列示职称上海数学中心首席教授（院士）（已排除电话、邮箱与办公地址）。",
+          "source_type": "university_official",
+          "retrieved_at": "2026-12-24",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "fdu-shenweixiao-cas",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/202312/t20231205_4990219.html",
+          "title": "中国科学院：沈维孝（数学物理学部）",
+          "note": "正式院士简介；1995中科大学士、1998/2001东京大学硕博、2023年当选中国科学院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-24",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "本人学位导师未取得直接官方页面证据，不推断师承关系。",
+        "未披露的各学位具体专业名称与授位月份不补造。",
+        "代表性论文独立条目及其他人才荣誉待直接官方来源核验。"
+      ],
+      "research_interests": [
+        "基础数学",
+        "动力系统理论"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "fdu-shenweixiao-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/202312/t20231205_4990219.html",
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2023",
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "已核公开学历与院士荣誉；师承、论文及其他荣誉待核。",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-fdu-20261226-pr2-9",
+      "official_profile_link_label": "复旦大学数学科学学院官方教师页"
+    },
+    {
+      "person_id": "fdu-jinli",
+      "name": "金力",
+      "school_id": "fdu",
+      "department_id": "fdu-life",
+      "organization_id": "fdu-life",
+      "department": "生命科学学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://life.fudan.edu.cn/91/5f/c28176a299359/page.htm",
+      "listed_role": "教授、复旦大学校长、复旦大学上海医学院院长",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "fdu-jinli-life",
+          "source_url": "https://life.fudan.edu.cn/91/5f/c28176a299359/page.htm",
+          "event_id": "fdu-jinli-education-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "复旦大学",
+          "field": null,
+          "degree_awarded": true,
+          "degree_awarded_date": "1985",
+          "degree_awarding_institution": "复旦大学",
+          "degree_award_source_url": "https://life.fudan.edu.cn/91/5f/c28176a299359/page.htm",
+          "start": null,
+          "end": "1985",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1985年获复旦大学理学学士学位（CAS 页面印证）；具体专业与入学年月未披露。"
+        },
+        {
+          "source_id": "fdu-jinli-life",
+          "source_url": "https://life.fudan.edu.cn/91/5f/c28176a299359/page.htm",
+          "event_id": "fdu-jinli-education-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "复旦大学",
+          "field": null,
+          "degree_awarded": true,
+          "degree_awarded_date": "1987",
+          "degree_awarding_institution": "复旦大学",
+          "degree_award_source_url": "https://life.fudan.edu.cn/91/5f/c28176a299359/page.htm",
+          "start": null,
+          "end": "1987",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1987年获复旦大学理学硕士学位（CAS 页面印证）；具体专业与入学年月未披露。"
+        },
+        {
+          "source_id": "fdu-jinli-life",
+          "source_url": "https://life.fudan.edu.cn/91/5f/c28176a299359/page.htm",
+          "event_id": "fdu-jinli-education-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "美国德克萨斯大学休斯顿健康科学中心",
+          "field": "生物医学和遗传学",
+          "degree_awarded": true,
+          "degree_awarded_date": "1994",
+          "degree_awarding_institution": "美国德克萨斯大学休斯顿健康科学中心",
+          "degree_award_source_url": "https://life.fudan.edu.cn/91/5f/c28176a299359/page.htm",
+          "start": null,
+          "end": "1994",
+          "country": "美国",
+          "region": "overseas",
+          "source_region": "海外",
+          "continent": "北美洲",
+          "continent_code": "north_america",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1994年获美国德克萨斯大学休斯顿健康科学中心生物医学和遗传学博士学位（CAS 页面简记为美国德克萨斯大学）。"
+        }
+      ],
+      "mentors": [],
+      "academic_honors": [
+        {
+          "source_id": "fdu-jinli-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/smkx/201312/t20131219_4646105.html",
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2013",
+          "verification_status": "verified_award",
+          "retrieved_at": "2026-12-25",
+          "evidence_text": "2013年当选为中国科学院院士（生命科学和医学学部）。"
+        },
+        {
+          "source_id": "fdu-jinli-px",
+          "source_url": "https://www.px.fudan.edu.cn/c3/c1/c13570a246721/page.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金",
+          "year": null,
+          "verification_status": "verified_award",
+          "retrieved_at": "2026-12-25",
+          "evidence_text": "复旦大学官方履历载明曾获国家杰出青年科学基金（具体年份未披露）。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "fdu-jinli-life",
+          "url": "https://life.fudan.edu.cn/91/5f/c28176a299359/page.htm",
+          "title": "金力 - 复旦大学生命科学学院",
+          "note": "",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "fdu-jinli-cas",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/smkx/201312/t20131219_4646105.html",
+          "title": "金力 - 中国科学院学部与院士（生命科学和医学学部）",
+          "note": "",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "fdu-jinli-px",
+          "url": "https://www.px.fudan.edu.cn/c3/c1/c13570a246721/page.htm",
+          "title": "复旦大学上海医学院迎来新院长！金力同志任党委副书记、院长 - 复旦大学",
+          "note": "",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "复旦大学官方履历仅泛称“教育部长江学者”，未标明特聘教授/讲座教授/青年学者等具体子类型，按 site/honors.js 规则暂不录入 changjiang。",
+        "国家杰出青年科学基金的具体获批年份未披露。",
+        "导师信息未在已读官方页面披露。"
+      ],
+      "appointments": [],
+      "publications": [],
+      "research_interests": [
+        "群体遗传学",
+        "遗传流行病学",
+        "基因组学和计算生物学",
+        "人类进化与复杂疾病遗传机制"
+      ],
+      "data_batch_id": "faculty-batch-fdu-20261226-pr2-9",
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分职业档案（已核官方来源）",
+      "detail_count_eligible": true,
+      "fields_complete": false,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false
+    },
+    {
+      "person_id": "fdu-gongxingao",
+      "name": "龚新高",
+      "school_id": "fdu",
+      "department_id": "fdu-physics",
+      "organization_id": "fdu-physics",
+      "department": "物理学系",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://inqc.fudan.edu.cn/72/fa/c18065a422650/page.htm",
+      "listed_role": "教授、计算物质科学教育部重点实验室主任",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "fdu-gongxingao-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201711/t20171129_4625041.html",
+          "event_id": "fdu-gongxingao-education-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "湖南师范学院",
+          "field": "物理学",
+          "degree_awarded": true,
+          "degree_awarded_date": "1982",
+          "degree_awarding_institution": "湖南师范学院",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201711/t20171129_4625041.html",
+          "start": null,
+          "end": "1982",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1982年毕业于湖南师范学院（现湖南师范大学）物理学系并获学士学位；历史985口径标注 no。"
+        },
+        {
+          "source_id": "fdu-gongxingao-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201711/t20171129_4625041.html",
+          "event_id": "fdu-gongxingao-education-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "中国科学院固体物理研究所",
+          "field": null,
+          "degree_awarded": true,
+          "degree_awarded_date": "1985",
+          "degree_awarding_institution": "中国科学院固体物理研究所",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201711/t20171129_4625041.html",
+          "start": null,
+          "end": "1985",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1985年于中国科学院固体物理研究所获硕士学位；具体专业与入学年月未披露。"
+        },
+        {
+          "source_id": "fdu-gongxingao-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201711/t20171129_4625041.html",
+          "event_id": "fdu-gongxingao-education-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "中国科学院固体物理研究所",
+          "field": null,
+          "degree_awarded": true,
+          "degree_awarded_date": "1993",
+          "degree_awarding_institution": "中国科学院固体物理研究所",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201711/t20171129_4625041.html",
+          "start": null,
+          "end": "1993",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1993年于中国科学院固体物理研究所获博士学位；具体专业与入学年月未披露。"
+        }
+      ],
+      "mentors": [],
+      "academic_honors": [
+        {
+          "source_id": "fdu-gongxingao-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201711/t20171129_4625041.html",
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2017",
+          "verification_status": "verified_award",
+          "retrieved_at": "2026-12-25",
+          "evidence_text": "2017年当选为中国科学院院士（数学物理学部）。"
+        },
+        {
+          "source_id": "fdu-gongxingao-ist",
+          "source_url": "https://ist.fudan.edu.cn/Data/View/1438",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金",
+          "year": "1999",
+          "verification_status": "verified_award",
+          "retrieved_at": "2026-12-25",
+          "evidence_text": "1999年获得国家杰出青年基金。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "fdu-gongxingao-inqc",
+          "url": "https://inqc.fudan.edu.cn/72/fa/c18065a422650/page.htm",
+          "title": "龚新高 - 复旦大学微纳电子器件与量子计算机研究院",
+          "note": "",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "fdu-gongxingao-ist",
+          "url": "https://ist.fudan.edu.cn/Data/View/1438",
+          "title": "重大科学研究计划首席科学家------龚新高 - 复旦大学科学技术研究院",
+          "note": "",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "fdu-gongxingao-cas",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201711/t20171129_4625041.html",
+          "title": "龚新高 - 中国科学院学部与院士（数学物理学部）",
+          "note": "",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "导师信息未在已读官方页面披露。",
+        "暂未从已读官方页面核实长江学者称号。"
+      ],
+      "appointments": [],
+      "publications": [],
+      "research_interests": [
+        "计算凝聚态物理",
+        "分子动力学方法及其应用",
+        "纳米体系物性",
+        "新型能源材料设计与计算"
+      ],
+      "data_batch_id": "faculty-batch-fdu-20261226-pr2-9",
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分职业档案（已核官方来源）",
+      "detail_count_eligible": true,
+      "fields_complete": false,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false
+    },
+    {
+      "person_id": "fdu-lidaqian",
+      "name": "李大潜",
+      "school_id": "fdu",
+      "department_id": "fdu-math",
+      "organization_id": "fdu-math",
+      "department": "数学科学学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://math.fudan.edu.cn/30336/list.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "fdu-lidaqian-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1792045.html",
+          "event_id": "fdu-lidaqian-education-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "复旦大学",
+          "field": "数学",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "start": null,
+          "end": "1957",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1957年毕业于复旦大学数学系（数学学院页面印证）；入学年月未披露。 1957年仅确认本科毕业，未单独确认授位。"
+        },
+        {
+          "source_id": "fdu-lidaqian-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1792045.html",
+          "event_id": "fdu-lidaqian-education-2",
+          "event_kind": "graduate_study",
+          "degree": null,
+          "institution": "复旦大学",
+          "field": null,
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "start": null,
+          "end": "1966",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1966年于复旦大学在职研究生毕业（学位授予情况按原表述留空，不推断）。 1966年为在职研究生毕业，非学位授予，“在职研究生”不标为学位。"
+        }
+      ],
+      "mentors": [],
+      "academic_honors": [
+        {
+          "source_id": "fdu-lidaqian-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1792045.html",
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "1995",
+          "verification_status": "verified_award",
+          "retrieved_at": "2026-12-25",
+          "evidence_text": "1995年当选为中国科学院院士（数学物理学部）。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "fdu-lidaqian-math",
+          "url": "https://math.fudan.edu.cn/30336/list.htm",
+          "title": "中科院院士 - 复旦大学数学科学学院",
+          "note": "",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "fdu-lidaqian-cas",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1792045.html",
+          "title": "李大潜 - 中国科学院学部与院士（数学物理学部）",
+          "note": "",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "导师信息及代表性论文题录未在已读官方页面披露。",
+        "1966年在职研究生毕业的具体学位名称未披露。",
+        "1957年本科毕业与1966年在职研究生毕业均仅确认毕业，degree_awarded 置空。"
+      ],
+      "appointments": [],
+      "publications": [],
+      "research_interests": [
+        "偏微分方程",
+        "最优控制理论",
+        "有限元法理论",
+        "电阻率测井数学模型"
+      ],
+      "data_batch_id": "faculty-batch-fdu-20261226-pr2-9",
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分职业档案（已核官方来源）",
+      "detail_count_eligible": true,
+      "fields_complete": false,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false
+    },
+    {
+      "person_id": "fdu-chenshuxing",
+      "name": "陈恕行",
+      "school_id": "fdu",
+      "department_id": "fdu-math",
+      "organization_id": "fdu-math",
+      "department": "数学科学学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://math.fudan.edu.cn/30336/list.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "fdu-chenshuxing-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201312/t20131219_4001983.html",
+          "event_id": "fdu-chenshuxing-education-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "复旦大学",
+          "field": "数学",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "start": null,
+          "end": "1962",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1962年毕业于复旦大学数学系（数学学院页面印证）；入学年月未披露。 1962年为本科毕业（1981年学位条例实施前），不推断授位。"
+        },
+        {
+          "source_id": "fdu-chenshuxing-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201312/t20131219_4001983.html",
+          "event_id": "fdu-chenshuxing-education-2",
+          "event_kind": "graduate_study",
+          "degree": null,
+          "institution": "复旦大学",
+          "field": "数学",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "start": null,
+          "end": "1965",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1965年于复旦大学获硕士学位（数学学院页面记为在复旦大学数学系研究生毕业）。 1965年为研究生毕业（1981年学位条例实施前），不推断授位。"
+        }
+      ],
+      "mentors": [],
+      "academic_honors": [
+        {
+          "source_id": "fdu-chenshuxing-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201312/t20131219_4001983.html",
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2013",
+          "verification_status": "verified_award",
+          "retrieved_at": "2026-12-25",
+          "evidence_text": "2013年当选为中国科学院院士（数学物理学部）。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "fdu-chenshuxing-math",
+          "url": "https://math.fudan.edu.cn/30336/list.htm",
+          "title": "中科院院士 - 复旦大学数学科学学院",
+          "note": "",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "fdu-chenshuxing-cas",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201312/t20131219_4001983.html",
+          "title": "陈恕行 - 中国科学院学部与院士（数学物理学部）",
+          "note": "",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "导师信息及代表性论文题录未在已读官方页面披露。",
+        "1962年本科及1965年研究生经历均早于1981年学位条例实施，degree_awarded 置空。"
+      ],
+      "appointments": [],
+      "publications": [],
+      "research_interests": [
+        "偏微分方程理论与应用",
+        "高维非线性守恒律方程组与激波数学理论"
+      ],
+      "data_batch_id": "faculty-batch-fdu-20261226-pr2-9",
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分职业档案（已核官方来源）",
+      "detail_count_eligible": true,
+      "fields_complete": false,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false
+    },
+    {
+      "person_id": "fdu-lijun",
+      "name": "李骏",
+      "school_id": "fdu",
+      "department_id": "fdu-math",
+      "organization_id": "fdu-math",
+      "department": "数学科学学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://math.fudan.edu.cn/30336/list.htm",
+      "listed_role": "教授、上海数学中心首席教授",
+      "listed_title": "首席教授",
+      "education": [
+        {
+          "source_id": "fdu-lijun-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/202201/t20220111_4821727.html",
+          "event_id": "fdu-lijun-education-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "复旦大学",
+          "field": "数学",
+          "degree_awarded": true,
+          "degree_awarded_date": "1982",
+          "degree_awarding_institution": "复旦大学",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/202201/t20220111_4821727.html",
+          "start": null,
+          "end": "1982",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1982年本科毕业于复旦大学数学系；入学年月未披露。"
+        },
+        {
+          "source_id": "fdu-lijun-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/202201/t20220111_4821727.html",
+          "event_id": "fdu-lijun-education-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "复旦大学",
+          "field": null,
+          "degree_awarded": true,
+          "degree_awarded_date": "1984",
+          "degree_awarding_institution": "复旦大学",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/202201/t20220111_4821727.html",
+          "start": null,
+          "end": "1984",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1984年于复旦大学获硕士学位；具体专业与入学年月未披露。"
+        },
+        {
+          "source_id": "fdu-lijun-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/202201/t20220111_4821727.html",
+          "event_id": "fdu-lijun-education-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "哈佛大学",
+          "field": null,
+          "degree_awarded": true,
+          "degree_awarded_date": "1989",
+          "degree_awarding_institution": "哈佛大学",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/202201/t20220111_4821727.html",
+          "start": null,
+          "end": "1989",
+          "country": "美国",
+          "region": "overseas",
+          "source_region": "海外",
+          "continent": "北美洲",
+          "continent_code": "north_america",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1989年于美国哈佛大学获博士学位；具体专业与入学年月未披露。"
+        }
+      ],
+      "mentors": [],
+      "academic_honors": [
+        {
+          "source_id": "fdu-lijun-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/202201/t20220111_4821727.html",
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2021",
+          "verification_status": "verified_award",
+          "retrieved_at": "2026-12-25",
+          "evidence_text": "2021年当选为中国科学院院士（数学物理学部）。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "fdu-lijun-math",
+          "url": "https://math.fudan.edu.cn/30336/list.htm",
+          "title": "中科院院士 - 复旦大学数学科学学院",
+          "note": "",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "fdu-lijun-cas",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/202201/t20220111_4821727.html",
+          "title": "李骏 - 中国科学院学部与院士（数学物理学部）",
+          "note": "",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "导师信息及代表性论文题录未在已读官方页面披露。",
+        "暂未从已读官方页面核实国家杰青或长江学者称号。"
+      ],
+      "appointments": [],
+      "publications": [],
+      "research_interests": [
+        "基础数学",
+        "代数几何",
+        "模空间",
+        "Gromov-Witten不变量"
+      ],
+      "data_batch_id": "faculty-batch-fdu-20261226-pr2-9",
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分职业档案（已核官方来源）",
+      "detail_count_eligible": true,
+      "fields_complete": false,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false
+    }
+  ],
+  "revisions": []
+}

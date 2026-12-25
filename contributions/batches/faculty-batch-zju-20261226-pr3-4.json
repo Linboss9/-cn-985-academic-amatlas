@@ -1,0 +1,659 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-zju-20261226-pr3-4",
+  "school_id": "zju",
+  "retrieved_at": "2026-12-26",
+  "base_commit": "bd31098e79687138e976d204dab146fefd6331eb",
+  "selection": "迁移 PR #3：浙江大学4位两院院士档案（龚晓南博士年份来源冲突已置空待核）",
+  "metrics": {
+    "minutes": 30,
+    "discovered": 4,
+    "reviewed": 4,
+    "pending": 0
+  },
+  "org_units": [
+    {
+      "id": "zju-me",
+      "name": "机械工程学院",
+      "type": "school",
+      "school_id": "zju",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "http://talent.zju.edu.cn/2023/0112/c72923a2709243/page.htm"
+    },
+    {
+      "id": "zju-ccea",
+      "name": "建筑工程学院",
+      "type": "school",
+      "school_id": "zju",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://person.zju.edu.cn/chenyunmin"
+    }
+  ],
+  "people": [
+    {
+      "person_id": "zju-yanghuayong",
+      "name": "杨华勇",
+      "school_id": "zju",
+      "department_id": "zju-me",
+      "organization_id": "zju-me",
+      "department": "机械工程学院",
+      "campus_ids": [],
+      "campus": "",
+      "official_url": "https://person.zju.edu.cn/0089022",
+      "listed_role": "院士 / 教授",
+      "listed_title": "教授、工学部主任、流体动力基础件与机电系统全国重点实验室主任",
+      "education": [
+        {
+          "source_id": "src-zju-talent-yanghuayong",
+          "source_url": "http://talent.zju.edu.cn/2023/0112/c72923a2709238/page.htm",
+          "event_id": "zju-yanghuayong-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "华中科技大学（原华中工学院）",
+          "field": "机械",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "start": null,
+          "end": "1982",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "mainland",
+          "continent": "亚洲",
+          "continent_code": "AS",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "浙大人才办原文仅记载“1982年毕业于华中科技大学（原华中工学院）机械系”，未明言授予学位，按 undergraduate_study 处理。"
+        },
+        {
+          "source_id": "src-cae-yanghuayong",
+          "source_url": "https://www.cae.cn/cae/html/main/colys/42843923.html",
+          "event_id": "zju-yanghuayong-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "英国巴斯大学",
+          "field": "流体传动与控制",
+          "degree_awarded": true,
+          "degree_awarded_date": "1988",
+          "degree_awarding_institution": "英国巴斯大学",
+          "degree_award_source_url": "https://www.cae.cn/cae/html/main/colys/42843923.html",
+          "start": null,
+          "end": "1988",
+          "country": "英国",
+          "region": "overseas",
+          "source_region": "overseas",
+          "continent": "欧洲",
+          "continent_code": "EU",
+          "institution_985": "no",
+          "classification_source": null,
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "浙大人才办及工程院院士百科均记载1988年获英国巴斯大学博士学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "organization": "浙江大学机械工程学院",
+          "role": "教授、博士生导师",
+          "start": null,
+          "end": null,
+          "status": "current",
+          "source_id": "src-zju-yanghuayong",
+          "source_url": "https://person.zju.edu.cn/0089022",
+          "note": "2025-02-25更新主页在列"
+        },
+        {
+          "organization": "浙江大学",
+          "role": "工学部主任、流体动力基础件与机电系统全国重点实验室主任",
+          "start": null,
+          "end": null,
+          "status": "current",
+          "source_id": "src-zju-yanghuayong",
+          "source_url": "https://person.zju.edu.cn/0089022",
+          "note": "2025-02-25更新主页在列"
+        },
+        {
+          "organization": "浙江大学高端装备研究院",
+          "role": "院长",
+          "start": null,
+          "end": null,
+          "status": "current",
+          "source_id": "src-zju-talent-yanghuayong",
+          "source_url": "http://talent.zju.edu.cn/2023/0112/c72923a2709238/page.htm",
+          "note": "浙大人才办2023-01-12页面记载"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "src-zju-yanghuayong",
+          "url": "https://person.zju.edu.cn/0089022",
+          "title": "杨华勇 - 浙江大学个人主页",
+          "note": "浙江大学官方个人主页（更新于2025-02-25）正文已全文读取。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "src-zju-talent-yanghuayong",
+          "url": "http://talent.zju.edu.cn/2023/0112/c72923a2709238/page.htm",
+          "title": "杨华勇 - 浙江大学人才工作办公室",
+          "note": "浙江大学人才工作办公室院士简介正文已全文读取。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "src-cae-yanghuayong",
+          "url": "https://www.cae.cn/cae/html/main/colys/42843923.html",
+          "title": "杨华勇 - 中国工程院院士名单",
+          "note": "中国工程院官方院士简介正文已全文读取。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "华中科技大学（原华中工学院）机械系（1982）官方页面仅记载毕业未明言授位，学位字段留空。",
+        "代表性论文清单及学术师承关系未见于本轮全文读取的官方页面。"
+      ],
+      "research_interests": [
+        "电液控制元件与系统",
+        "流体动力与机电系统节能",
+        "生物器官3D打印"
+      ],
+      "academic_honors": [
+        {
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2013",
+          "verification_status": "verified_award",
+          "source_id": "src-cae-yanghuayong",
+          "source_url": "https://www.cae.cn/cae/html/main/colys/42843923.html",
+          "note": "2013年当选中国工程院院士"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "双源核验（高校官网 + 两院院士库）",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-zju-20261226-pr3-4"
+    },
+    {
+      "person_id": "zju-tanjianrong",
+      "name": "谭建荣",
+      "school_id": "zju",
+      "department_id": "zju-me",
+      "organization_id": "zju-me",
+      "department": "机械工程学院",
+      "campus_ids": [],
+      "campus": "",
+      "official_url": "http://talent.zju.edu.cn/2023/0112/c72923a2709243/page.htm",
+      "listed_role": "院士 / 教授",
+      "listed_title": "教授、设计工程及自动化系系主任",
+      "education": [
+        {
+          "source_id": "src-zju-talent-tanjianrong",
+          "source_url": "http://talent.zju.edu.cn/2023/0112/c72923a2709243/page.htm",
+          "event_id": "zju-tanjianrong-edu-1",
+          "event_kind": "graduate_study",
+          "degree": null,
+          "institution": "华中科技大学",
+          "field": null,
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "start": null,
+          "end": "1987",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "mainland",
+          "continent": "亚洲",
+          "continent_code": "AS",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "浙大人才办原文仅记载“1987年研究生毕业于华中科技大学”，未明言授予学位，按 graduate_study 处理。"
+        },
+        {
+          "source_id": "src-cae-tanjianrong",
+          "source_url": "https://www.cae.cn/cae/html/main/colys/84654626.html",
+          "event_id": "zju-tanjianrong-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "浙江大学",
+          "field": "应用数学",
+          "degree_awarded": true,
+          "degree_awarded_date": "1992",
+          "degree_awarding_institution": "浙江大学",
+          "degree_award_source_url": "https://www.cae.cn/cae/html/main/colys/84654626.html",
+          "start": null,
+          "end": "1992",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "mainland",
+          "continent": "亚洲",
+          "continent_code": "AS",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "浙大人才办及工程院院士百科均记载1992年获浙江大学博士学位（工程院注明应用数学博士学位）。"
+        }
+      ],
+      "appointments": [
+        {
+          "organization": "浙江大学机械工程学院",
+          "role": "教授、博士生导师、设计工程及自动化系系主任",
+          "start": null,
+          "end": null,
+          "status": "current",
+          "source_id": "src-zju-talent-tanjianrong",
+          "source_url": "http://talent.zju.edu.cn/2023/0112/c72923a2709243/page.htm",
+          "note": "浙大人才办2023-01-12页面记载"
+        },
+        {
+          "organization": "浙江大学机械工程学院",
+          "role": "院长",
+          "start": null,
+          "end": null,
+          "status": "historical",
+          "source_id": "src-zju-talent-tanjianrong",
+          "source_url": "http://talent.zju.edu.cn/2023/0112/c72923a2709243/page.htm",
+          "note": "浙大人才办记载曾任"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "src-zju-talent-tanjianrong",
+          "url": "http://talent.zju.edu.cn/2023/0112/c72923a2709243/page.htm",
+          "title": "谭建荣 - 浙江大学人才工作办公室",
+          "note": "浙江大学人才工作办公室院士简介正文已全文读取。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "src-cae-tanjianrong",
+          "url": "https://www.cae.cn/cae/html/main/colys/84654626.html",
+          "title": "谭建荣 - 中国工程院院士名单",
+          "note": "中国工程院官方院士简介正文已全文读取。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "华中科技大学研究生（1987）官方页面仅记载毕业未明言授位，学位字段留空。",
+        "曾任机械工程学院院长的起止年份、代表性论文清单及学术师承关系未见于本轮全文读取的官方页面。"
+      ],
+      "research_interests": [
+        "机械设计及理论",
+        "计算机辅助设计与图形学",
+        "数字化设计与制造"
+      ],
+      "academic_honors": [
+        {
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2007",
+          "verification_status": "verified_award",
+          "source_id": "src-cae-tanjianrong",
+          "source_url": "https://www.cae.cn/cae/html/main/colys/84654626.html",
+          "note": "2007年当选中国工程院院士"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "双源核验（高校官网 + 两院院士库）",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-zju-20261226-pr3-4"
+    },
+    {
+      "person_id": "zju-gongxiaonan",
+      "name": "龚晓南",
+      "school_id": "zju",
+      "department_id": "zju-ccea",
+      "organization_id": "zju-ccea",
+      "department": "建筑工程学院",
+      "campus_ids": [],
+      "campus": "",
+      "official_url": "https://person.zju.edu.cn/0078190",
+      "listed_role": "院士 / 教授",
+      "listed_title": "教授、滨海和城市岩土工程研究中心主任",
+      "education": [
+        {
+          "source_id": "src-zju-talent-gongxiaonan",
+          "source_url": "http://talent.zju.edu.cn/2023/0112/c72923a2709239/page.htm",
+          "event_id": "zju-gongxiaonan-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "清华大学",
+          "field": "土木工程",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "start": "1961",
+          "end": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "mainland",
+          "continent": "亚洲",
+          "continent_code": "AS",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "浙大人才办原文记载“1961年考取清华大学土建系本科”，未明言授予学位，按 undergraduate_study 处理。"
+        },
+        {
+          "source_id": "src-zju-talent-gongxiaonan",
+          "source_url": "http://talent.zju.edu.cn/2023/0112/c72923a2709239/page.htm",
+          "event_id": "zju-gongxiaonan-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "浙江大学",
+          "field": "岩土工程",
+          "degree_awarded": true,
+          "degree_awarded_date": "1981",
+          "degree_awarding_institution": "浙江大学",
+          "degree_award_source_url": "http://talent.zju.edu.cn/2023/0112/c72923a2709239/page.htm",
+          "start": "1978",
+          "end": "1981",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "mainland",
+          "continent": "亚洲",
+          "continent_code": "AS",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "浙大人才办原文：1978年考取浙江大学岩土工程专业研究生，1981年获工学硕士学位。"
+        },
+        {
+          "source_id": "src-zju-talent-gongxiaonan",
+          "source_url": "http://talent.zju.edu.cn/2023/0112/c72923a2709239/page.htm",
+          "event_id": "zju-gongxiaonan-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "浙江大学",
+          "field": "岩土工程",
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "浙江大学",
+          "degree_award_source_url": "http://talent.zju.edu.cn/2023/0112/c72923a2709239/page.htm",
+          "start": null,
+          "end": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "mainland",
+          "continent": "亚洲",
+          "continent_code": "AS",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "浙大人才办原文：1984年获工学博士学位。注：工程院院士百科简写为“1981年毕业于浙江大学，获博士学位”，两源年份存在差异，已记入 unknowns。 博士授位精确年份在不同官方来源间存在冲突，已暂标未确定，待进一步核实。"
+        }
+      ],
+      "appointments": [
+        {
+          "organization": "浙江大学建筑工程学院",
+          "role": "教授、博士生导师",
+          "start": null,
+          "end": null,
+          "status": "current",
+          "source_id": "src-zju-gongxiaonan",
+          "source_url": "https://person.zju.edu.cn/0078190",
+          "note": "浙江大学个人主页在列"
+        },
+        {
+          "organization": "浙江大学滨海和城市岩土工程研究中心",
+          "role": "主任",
+          "start": null,
+          "end": null,
+          "status": "current",
+          "source_id": "src-zju-talent-gongxiaonan",
+          "source_url": "http://talent.zju.edu.cn/2023/0112/c72923a2709239/page.htm",
+          "note": "浙大人才办2023-01-12页面记载"
+        },
+        {
+          "organization": "浙江大学土木工程学系",
+          "role": "系主任",
+          "start": null,
+          "end": null,
+          "status": "historical",
+          "source_id": "src-zju-talent-gongxiaonan",
+          "source_url": "http://talent.zju.edu.cn/2023/0112/c72923a2709239/page.htm",
+          "note": "浙大人才办记载曾任"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "src-zju-gongxiaonan",
+          "url": "https://person.zju.edu.cn/0078190",
+          "title": "龚晓南 - 浙江大学个人主页",
+          "note": "浙江大学官方个人主页（更新于2018-07-27）正文已全文读取。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "src-zju-talent-gongxiaonan",
+          "url": "http://talent.zju.edu.cn/2023/0112/c72923a2709239/page.htm",
+          "title": "龚晓南 - 浙江大学人才工作办公室",
+          "note": "浙江大学人才工作办公室院士简介正文已全文读取。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "src-cae-gongxiaonan",
+          "url": "https://www.cae.cn/cae/html/main/colys/84858806.html",
+          "title": "龚晓南 - 中国工程院院士名单",
+          "note": "中国工程院官方院士简介正文已全文读取。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "博士授位年份两源存在差异：浙大人才办载“1981年获工学硕士学位，1984年获工学博士学位”，而工程院院士百科简写为“1981年毕业于浙江大学，获博士学位”。",
+        "清华大学本科阶段（1961年入学）毕业年份及授位情况待核验。",
+        "代表性论文清单及学术师承关系未见于本轮全文读取的官方页面。",
+        "博士授位年份存在直接来源冲突，结构化年份字段已置空，保留双方来源。"
+      ],
+      "research_interests": [
+        "地基处理技术与复合地基理论",
+        "基坑工程",
+        "岩土工程施工环境效应及对策",
+        "软粘土力学"
+      ],
+      "academic_honors": [
+        {
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2011",
+          "verification_status": "verified_award",
+          "source_id": "src-cae-gongxiaonan",
+          "source_url": "https://www.cae.cn/cae/html/main/colys/84858806.html",
+          "note": "2011年当选中国工程院院士"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "双源核验（高校官网 + 两院院士库）",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-zju-20261226-pr3-4"
+    },
+    {
+      "person_id": "zju-chenyunmin",
+      "name": "陈云敏",
+      "school_id": "zju",
+      "department_id": "zju-ccea",
+      "organization_id": "zju-ccea",
+      "department": "建筑工程学院",
+      "campus_ids": [],
+      "campus": "",
+      "official_url": "https://person.zju.edu.cn/chenyunmin",
+      "listed_role": "院士 / 教授",
+      "listed_title": "教授、浙江大学学术委员会主任、超重力科学与技术研究院院长",
+      "education": [
+        {
+          "source_id": "src-cas-chenyunmin",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/jskx/201512/t20151224_4502688.html",
+          "event_id": "zju-chenyunmin-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "浙江大学",
+          "field": "土木工程",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "start": null,
+          "end": "1983",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "mainland",
+          "continent": "亚洲",
+          "continent_code": "AS",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "中科院院士简介原文仅记载“1983年毕业于浙江大学土木工程学系”，未明言授予学位，按 undergraduate_study 处理。"
+        },
+        {
+          "source_id": "src-cas-chenyunmin",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/jskx/201512/t20151224_4502688.html",
+          "event_id": "zju-chenyunmin-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "浙江大学",
+          "field": "土力学与岩土工程",
+          "degree_awarded": true,
+          "degree_awarded_date": "1986",
+          "degree_awarding_institution": "浙江大学",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/jskx/201512/t20151224_4502688.html",
+          "start": null,
+          "end": "1986",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "mainland",
+          "continent": "亚洲",
+          "continent_code": "AS",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "中科院院士简介原文：1986年和1989年获该校硕士和博士学位。"
+        },
+        {
+          "source_id": "src-cas-chenyunmin",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/jskx/201512/t20151224_4502688.html",
+          "event_id": "zju-chenyunmin-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "浙江大学",
+          "field": "土力学与岩土工程",
+          "degree_awarded": true,
+          "degree_awarded_date": "1989",
+          "degree_awarding_institution": "浙江大学",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/jskx/201512/t20151224_4502688.html",
+          "start": null,
+          "end": "1989",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "mainland",
+          "continent": "亚洲",
+          "continent_code": "AS",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "中科院院士简介原文：1986年和1989年获该校硕士和博士学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "organization": "浙江大学建筑工程学院",
+          "role": "教授、博士生导师、岩土工程研究所所长",
+          "start": null,
+          "end": null,
+          "status": "current",
+          "source_id": "src-zju-chenyunmin",
+          "source_url": "https://person.zju.edu.cn/chenyunmin",
+          "note": "2026-06-29更新主页在列"
+        },
+        {
+          "organization": "浙江大学",
+          "role": "学术委员会主任、超重力科学与技术研究院院长",
+          "start": null,
+          "end": null,
+          "status": "current",
+          "source_id": "src-zju-chenyunmin",
+          "source_url": "https://person.zju.edu.cn/chenyunmin",
+          "note": "2026-06-29更新主页在列"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "src-zju-chenyunmin",
+          "url": "https://person.zju.edu.cn/chenyunmin",
+          "title": "陈云敏 - 浙江大学个人主页",
+          "note": "浙江大学官方个人主页（更新于2026-06-29）正文已全文读取。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "src-cas-chenyunmin",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/jskx/201512/t20151224_4502688.html",
+          "title": "陈云敏 - 中国科学院学部与院士（技术科学部）",
+          "note": "中国科学院学部官方院士简介正文已全文读取。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "浙江大学土木工程学系（1983）官方院士简介仅记载毕业未明言授位，学位字段留空。",
+        "代表性论文清单及学术师承关系未见于本轮全文读取的官方页面。"
+      ],
+      "research_interests": [
+        "环境土工",
+        "土动力学",
+        "基础工程",
+        "超重力实验理论和技术"
+      ],
+      "academic_honors": [
+        {
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2015",
+          "verification_status": "verified_award",
+          "source_id": "src-cas-chenyunmin",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/jskx/201512/t20151224_4502688.html",
+          "note": "2015年当选中国科学院技术科学部院士"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "双源核验（高校官网 + 两院院士库）",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-zju-20261226-pr3-4"
+    }
+  ],
+  "revisions": []
+}

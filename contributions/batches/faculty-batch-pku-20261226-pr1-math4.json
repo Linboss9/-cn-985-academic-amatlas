@@ -1,0 +1,689 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-pku-20261226-pr1-math4",
+  "school_id": "pku",
+  "retrieved_at": "2026-12-26",
+  "base_commit": "bd31098e79687138e976d204dab146fefd6331eb",
+  "selection": "迁移 PR #1：北京大学数学科学学院4位中科院院士档案及荣誉证据（替换不可读1081math链接并绑定直接授位来源）",
+  "metrics": {
+    "minutes": 30,
+    "discovered": 4,
+    "reviewed": 4,
+    "pending": 0
+  },
+  "org_units": [],
+  "people": [
+    {
+      "person_id": "pku-tiangang",
+      "name": "田刚",
+      "school_id": "pku",
+      "department_id": "pku-math",
+      "organization_id": "pku-math",
+      "department": "数学科学学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://math.pku.edu.cn/jsdw/zgkxyys/index.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "pku-tiangang-princeton",
+          "source_url": "https://faculty.princeton.edu/people/gang-tian",
+          "event_id": "pku-tiangang-education-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "南京大学",
+          "field": "数学系",
+          "degree_awarded": true,
+          "degree_awarded_date": "1982",
+          "degree_awarding_institution": "南京大学",
+          "degree_award_source_url": "https://faculty.princeton.edu/people/gang-tian",
+          "start": null,
+          "end": "1982",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "普林斯顿大学官方主页明确记载 1982 年获南京大学数学学士学位（交叉核对北大院士名录页）。"
+        },
+        {
+          "source_id": "pku-tiangang-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1792013.html",
+          "event_id": "pku-tiangang-education-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "北京大学",
+          "field": null,
+          "degree_awarded": true,
+          "degree_awarded_date": "1984",
+          "degree_awarding_institution": "北京大学",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1792013.html",
+          "start": null,
+          "end": "1984",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "中科院院士简介与北大数学学院院士页均记载1984年获北京大学硕士学位；具体专业与月份未披露。"
+        },
+        {
+          "source_id": "pku-tiangang-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1792013.html",
+          "event_id": "pku-tiangang-education-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "哈佛大学",
+          "field": "数学",
+          "degree_awarded": true,
+          "degree_awarded_date": "1988",
+          "degree_awarding_institution": "哈佛大学",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1792013.html",
+          "start": null,
+          "end": "1988",
+          "country": "美国",
+          "region": "overseas",
+          "source_region": "美国",
+          "continent": "北美洲",
+          "continent_code": "north_america",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1988年获美国哈佛大学数学博士学位；具体授位月份未披露。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "pku-tiangang-pku-index",
+          "source_url": "https://math.pku.edu.cn/jsdw/zgkxyys/index.htm",
+          "institution": "北京大学数学科学学院（几何与拓扑教研室）",
+          "title": "教授",
+          "start": "1991",
+          "end": null,
+          "status": "source_reported",
+          "note": "学院教师页列示1991年起任北京大学数学科学学院教授；未独立认证2026年实时在任状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "pku-tiangang-pku-index",
+          "url": "https://math.pku.edu.cn/jsdw/zgkxyys/index.htm",
+          "title": "中科院院士 - 北京大学数学科学学院",
+          "note": "可读官方院士名录页：1982年毕业于南京大学数学系，1984年获北大硕士学位，1988年获哈佛数学博士学位，2001年中科院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "pku-tiangang-princeton",
+          "url": "https://faculty.princeton.edu/people/gang-tian",
+          "title": "Gang Tian - Princeton University Office of the Dean of the Faculty",
+          "note": "明确记载 1982 年获南京大学数学学士学位（bachelor's in mathematics from Nanjing University in 1982）。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "pku-tiangang-cas",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1792013.html",
+          "title": "田刚 - 中国科学院学部与院士",
+          "note": "2001年当选中国科学院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-24",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "本人学位导师未取得直接官方页面证据，不推断师承关系。",
+        "未披露的求学起止月份与硕士具体专业不补造。",
+        "代表性论文独立条目、国家杰青及长江学者等荣誉待直接官方来源核验后补充。"
+      ],
+      "research_interests": [
+        "复几何",
+        "几何分析",
+        "偏微分方程",
+        "数学物理"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "pku-tiangang-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1792013.html",
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2001",
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "已核公开学历、院士荣誉及部分职业资料；师承、论文及其他荣誉待核。",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-pku-20261226-pr1-math4",
+      "official_profile_link_label": "北京大学数学科学学院官方教师页"
+    },
+    {
+      "person_id": "pku-zhangjiping",
+      "name": "张继平",
+      "school_id": "pku",
+      "department_id": "pku-math",
+      "organization_id": "pku-math",
+      "department": "数学科学学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://math.pku.edu.cn/jsdw/js_20180628175159671361/z_20180628175159671361/1081math70474.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "pku-zhangjiping-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201911/t20191121_4724655.html",
+          "event_id": "pku-zhangjiping-education-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "山东大学",
+          "field": "数学系",
+          "degree_awarded": true,
+          "degree_awarded_date": "1981",
+          "degree_awarding_institution": "山东大学",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201911/t20191121_4724655.html",
+          "start": null,
+          "end": "1981",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "中科院院士简介与北大数学学院教师页均记载1981年山东大学学士；具体月份未披露。"
+        },
+        {
+          "source_id": "pku-zhangjiping-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201911/t20191121_4724655.html",
+          "event_id": "pku-zhangjiping-education-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "北京大学",
+          "field": "数学系",
+          "degree_awarded": true,
+          "degree_awarded_date": "1984",
+          "degree_awarding_institution": "北京大学",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201911/t20191121_4724655.html",
+          "start": null,
+          "end": "1984",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1984年毕业于北京大学数学系并获硕士学位；具体月份未披露。"
+        },
+        {
+          "source_id": "pku-zhangjiping-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201911/t20191121_4724655.html",
+          "event_id": "pku-zhangjiping-education-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "北京大学",
+          "field": "数学系",
+          "degree_awarded": true,
+          "degree_awarded_date": "1987",
+          "degree_awarding_institution": "北京大学",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201911/t20191121_4724655.html",
+          "start": null,
+          "end": "1987",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1987年毕业于北京大学数学系并获博士学位；具体月份未披露。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "pku-zhangjiping-faculty",
+          "source_url": "https://math.pku.edu.cn/jsdw/js_20180628175159671361/z_20180628175159671361/1081math70474.htm",
+          "institution": "北京大学数学科学学院（代数与数论教研室）",
+          "title": "教授",
+          "start": "1990",
+          "end": null,
+          "status": "source_reported",
+          "note": "学院教师页列示1990年起任教授（此前1987-1988助理教授、1988-1989副教授）；未独立认证2026年实时在任状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [
+        {
+          "title": "Finite groups all of whose p-blocks are of the highest defect",
+          "venue": "Journal of Algebra, 118, 129-139",
+          "year": "1988",
+          "source_id": "pku-zhangjiping-faculty",
+          "source_url": "https://math.pku.edu.cn/jsdw/js_20180628175159671361/z_20180628175159671361/1081math70474.htm"
+        },
+        {
+          "title": "Sylow numbers of finite groups",
+          "venue": "Journal of Algebra, 176, 111-123",
+          "year": "1995",
+          "source_id": "pku-zhangjiping-faculty",
+          "source_url": "https://math.pku.edu.cn/jsdw/js_20180628175159671361/z_20180628175159671361/1081math70474.htm"
+        },
+        {
+          "title": "On the diameter of a graph related to p-regular conjugacy classes of finite groups",
+          "venue": "Journal of Algebra, 231, 705-712 (with Lu ZQ)",
+          "year": "2000",
+          "source_id": "pku-zhangjiping-faculty",
+          "source_url": "https://math.pku.edu.cn/jsdw/js_20180628175159671361/z_20180628175159671361/1081math70474.htm"
+        }
+      ],
+      "sources": [
+        {
+          "id": "pku-zhangjiping-faculty",
+          "url": "https://math.pku.edu.cn/jsdw/js_20180628175159671361/z_20180628175159671361/1081math70474.htm",
+          "title": "北京大学数学科学学院教师页：张继平",
+          "note": "列示职称、所在部门代数与数论教研室、学历、工作经历、代表作及荣誉（1995杰青、2000长江学者特聘教授）；已排除联系方式与办公地址。",
+          "source_type": "university_official",
+          "retrieved_at": "2026-12-24",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "pku-zhangjiping-cas",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201911/t20191121_4724655.html",
+          "title": "中国科学院：张继平（数学物理学部）",
+          "note": "正式院士简介；1981山大学士、1984北大硕士、1987北大博士、2019当选为中国科学院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-24",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "本人学位导师未取得直接官方页面证据，不推断师承关系。",
+        "未披露的求学起止月份不补造。"
+      ],
+      "research_interests": [
+        "有限群论",
+        "模表示论"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "pku-zhangjiping-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201911/t20191121_4724655.html",
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2019",
+          "verification_status": "verified_award"
+        },
+        {
+          "source_id": "pku-zhangjiping-faculty",
+          "source_url": "https://math.pku.edu.cn/jsdw/js_20180628175159671361/z_20180628175159671361/1081math70474.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金",
+          "year": "1995",
+          "verification_status": "verified_award"
+        },
+        {
+          "source_id": "pku-zhangjiping-faculty",
+          "source_url": "https://math.pku.edu.cn/jsdw/js_20180628175159671361/z_20180628175159671361/1081math70474.htm",
+          "kind": "changjiang",
+          "label": "长江学者特聘教授",
+          "year": "2000",
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "已核公开学历、院士/杰青/长江荣誉、部分代表作及职业资料；师承待核。",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-pku-20261226-pr1-math4",
+      "official_profile_link_label": "北京大学数学科学学院官方教师页"
+    },
+    {
+      "person_id": "pku-eweinan",
+      "name": "鄂维南",
+      "school_id": "pku",
+      "department_id": "pku-math",
+      "organization_id": "pku-math",
+      "department": "数学科学学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://math.pku.edu.cn/jsdw/zgkxyys/index.htm",
+      "listed_role": "讲席教授",
+      "listed_title": "讲席教授",
+      "education": [
+        {
+          "source_id": "pku-eweinan-ustc",
+          "source_url": "https://aga.ustc.edu.cn/info/1197/26117.htm",
+          "event_id": "pku-eweinan-education-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "中国科学技术大学",
+          "field": "数学系",
+          "degree_awarded": true,
+          "degree_awarded_date": "1982",
+          "degree_awarding_institution": "中国科学技术大学",
+          "degree_award_source_url": "https://aga.ustc.edu.cn/info/1197/26117.htm",
+          "start": null,
+          "end": "1982",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "中国科学技术大学官方新闻明确记载 1982 年获得学士学位（补齐 CAS 简介仅写毕业的授位缺口）。"
+        },
+        {
+          "source_id": "pku-eweinan-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201112/t20111213_3412298.html",
+          "event_id": "pku-eweinan-education-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "中国科学院计算中心",
+          "field": null,
+          "degree_awarded": true,
+          "degree_awarded_date": "1985",
+          "degree_awarding_institution": "中国科学院计算中心",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201112/t20111213_3412298.html",
+          "start": null,
+          "end": "1985",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1985年于中国科学院计算中心获硕士学位；具体专业与月份未披露。"
+        },
+        {
+          "source_id": "pku-eweinan-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201112/t20111213_3412298.html",
+          "event_id": "pku-eweinan-education-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "加州大学洛杉矶分校(UCLA)",
+          "field": null,
+          "degree_awarded": true,
+          "degree_awarded_date": "1989",
+          "degree_awarding_institution": "加州大学洛杉矶分校(UCLA)",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201112/t20111213_3412298.html",
+          "start": null,
+          "end": "1989",
+          "country": "美国",
+          "region": "overseas",
+          "source_region": "美国",
+          "continent": "北美洲",
+          "continent_code": "north_america",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1989年于美国加州大学洛杉矶分校（UCLA）获博士学位；具体专业与月份未披露。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "pku-eweinan-pku-index",
+          "source_url": "https://math.pku.edu.cn/jsdw/zgkxyys/index.htm",
+          "institution": "北京大学数学科学学院",
+          "title": "讲席教授",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "北大数学学院院士页列示北京大学讲席教授、北京大数据研究院院长；未独立认证2026年实时在任状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "pku-eweinan-pku-index",
+          "url": "https://math.pku.edu.cn/jsdw/zgkxyys/index.htm",
+          "title": "中科院院士 - 北京大学数学科学学院",
+          "note": "可读官方院士名录页：1982年毕业于中科大数学系，1985年中科院计算中心硕士，1989年UCLA博士，2011年中科院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "pku-eweinan-ustc",
+          "url": "https://aga.ustc.edu.cn/info/1197/26117.htm",
+          "title": "鄂维南院士荣获ICIAM麦克斯韦奖 - 中国科学技术大学校友总会",
+          "note": "明确记载 1982 年在中国科学技术大学获得学士学位，1985 年中科院硕士，1989 年 UCLA 博士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "pku-eweinan-cas",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201112/t20111213_3412298.html",
+          "title": "鄂维南 - 中国科学院学部与院士",
+          "note": "2011年当选中国科学院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-24",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "本人学位导师未取得直接官方页面证据，不推断师承关系。",
+        "未披露的求学起止月份与硕博具体专业名称不补造。",
+        "代表性论文独立条目及其他人才荣誉待直接官方来源核验后补充。"
+      ],
+      "research_interests": [
+        "计算数学",
+        "应用数学",
+        "多尺度建模",
+        "机器学习"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "pku-eweinan-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201112/t20111213_3412298.html",
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2011",
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "已核公开学历、院士荣誉及部分职业资料；师承、论文及其他荣誉待核。",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-pku-20261226-pr1-math4",
+      "official_profile_link_label": "北京大学数学科学学院官方院士页"
+    },
+    {
+      "person_id": "pku-liuruochuan",
+      "name": "刘若川",
+      "school_id": "pku",
+      "department_id": "pku-math",
+      "organization_id": "pku-math",
+      "department": "数学科学学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://math.pku.edu.cn/jsdw/zgkxyys/index.htm",
+      "listed_role": "博雅讲席教授、院长",
+      "listed_title": "博雅讲席教授",
+      "education": [
+        {
+          "source_id": "pku-liuruochuan-pku-index",
+          "source_url": "https://math.pku.edu.cn/jsdw/zgkxyys/index.htm",
+          "event_id": "pku-liuruochuan-education-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "北京大学",
+          "field": "数学科学学院",
+          "degree_awarded": true,
+          "degree_awarded_date": "2002",
+          "degree_awarding_institution": "北京大学",
+          "degree_award_source_url": "https://math.pku.edu.cn/jsdw/zgkxyys/index.htm",
+          "start": "1999",
+          "end": "2002",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "北大数学学院页记载1999年入读北京大学；中科院院士简介记载2002年毕业于北京大学数学科学学院。"
+        },
+        {
+          "source_id": "pku-liuruochuan-pku-index",
+          "source_url": "https://math.pku.edu.cn/jsdw/zgkxyys/index.htm",
+          "event_id": "pku-liuruochuan-education-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "北京大学",
+          "field": null,
+          "degree_awarded": true,
+          "degree_awarded_date": "2004",
+          "degree_awarding_institution": "北京大学",
+          "degree_award_source_url": "https://math.pku.edu.cn/jsdw/zgkxyys/index.htm",
+          "start": null,
+          "end": "2004",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "2004年于北京大学获得硕士学位；具体专业与月份未披露。"
+        },
+        {
+          "source_id": "pku-liuruochuan-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/202602/t20260206_5099984.html",
+          "event_id": "pku-liuruochuan-education-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "麻省理工学院",
+          "field": null,
+          "degree_awarded": true,
+          "degree_awarded_date": "2008",
+          "degree_awarding_institution": "麻省理工学院",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/202602/t20260206_5099984.html",
+          "start": null,
+          "end": "2008",
+          "country": "美国",
+          "region": "overseas",
+          "source_region": "美国",
+          "continent": "北美洲",
+          "continent_code": "north_america",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "2008年于美国麻省理工学院获得博士学位；具体专业与月份未披露。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "pku-liuruochuan-pku-index",
+          "source_url": "https://math.pku.edu.cn/jsdw/zgkxyys/index.htm",
+          "institution": "北京大学数学科学学院",
+          "title": "博雅讲席教授、院长",
+          "start": "2012",
+          "end": null,
+          "status": "source_reported",
+          "note": "2026-03-25学院院士页记载2012年起在北京大学任教，现任博雅讲席教授、数学科学学院院长。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "pku-liuruochuan-pku-index",
+          "url": "https://math.pku.edu.cn/jsdw/zgkxyys/index.htm",
+          "title": "中科院院士 - 北京大学数学科学学院",
+          "note": "可读官方院士名录页：1999年入读北大，先后获学士、硕士学位；2008年获MIT博士学位；2025年当选中国科学院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "pku-liuruochuan-pku-main",
+          "url": "https://www.pku.edu.cn/detail/3354.html",
+          "title": "刘若川 - 北京大学官网",
+          "note": "维护者复核确认：明确记载学士、硕士、2017年国家杰青及现职。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "independent_offline_review_of_collector_reader_evidence"
+        },
+        {
+          "id": "pku-liuruochuan-cas",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/202602/t20260206_5099984.html",
+          "title": "刘若川 - 中国科学院学部与院士",
+          "note": "2025年当选中国科学院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-24",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "本人学位导师未取得直接官方页面证据，不推断师承关系。",
+        "未披露的求学起止月份与硕博具体专业名称不补造。",
+        "代表性论文独立条目待补充。"
+      ],
+      "research_interests": [
+        "算术几何",
+        "代数数论",
+        "p进霍奇理论",
+        "p进自守形式",
+        "代数K理论"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "pku-liuruochuan-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/202602/t20260206_5099984.html",
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2025",
+          "verification_status": "verified_award"
+        },
+        {
+          "source_id": "pku-liuruochuan-pku-main",
+          "source_url": "https://www.pku.edu.cn/detail/3354.html",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金",
+          "year": "2017",
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "已核公开学历、院士与国家杰青荣誉及部分职业资料；师承与论文待核。",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-pku-20261226-pr1-math4",
+      "official_profile_link_label": "北京大学数学科学学院官方院士页"
+    }
+  ],
+  "revisions": []
+}

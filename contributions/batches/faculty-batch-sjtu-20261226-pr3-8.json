@@ -1,0 +1,1477 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-sjtu-20261226-pr3-8",
+  "school_id": "sjtu",
+  "retrieved_at": "2026-12-26",
+  "base_commit": "bd31098e79687138e976d204dab146fefd6331eb",
+  "selection": "迁移 PR #3：上海交通大学8位两院院士档案（统一化学化工学院ID；邓子新博士年份冲突已置空待核）",
+  "metrics": {
+    "minutes": 30,
+    "discovered": 8,
+    "reviewed": 8,
+    "pending": 0
+  },
+  "org_units": [
+    {
+      "id": "sjtu-physics",
+      "name": "物理与天文学院",
+      "type": "school",
+      "school_id": "sjtu",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://www.physics.sjtu.edu.cn/jsml/jingyipeng.html"
+    },
+    {
+      "id": "sjtu-me",
+      "name": "机械与动力工程学院",
+      "type": "school",
+      "school_id": "sjtu",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://me.sjtu.edu.cn/teacher_directory1/huangzhen.html"
+    },
+    {
+      "id": "sjtu-mse",
+      "name": "材料科学与工程学院",
+      "type": "school",
+      "school_id": "sjtu",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://sklcm.sjtu.edu.cn/team/detail.aspx?id=1"
+    },
+    {
+      "id": "sjtu-life",
+      "name": "生命科学技术学院",
+      "type": "school",
+      "school_id": "sjtu",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://life.sjtu.edu.cn/teacher/ZixinDeng"
+    },
+    {
+      "id": "sjtu-chemistry",
+      "name": "化学化工学院",
+      "type": "school",
+      "school_id": "sjtu",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://www.sjtu.edu.cn/jdldxrld/20181106/87911.html"
+    }
+  ],
+  "people": [
+    {
+      "person_id": "sjtu-zhangjie",
+      "name": "张杰",
+      "school_id": "sjtu",
+      "department_id": "sjtu-physics",
+      "organization_id": "sjtu-physics",
+      "department": "物理与天文学院",
+      "campus_ids": [],
+      "campus": "",
+      "official_url": "https://www.physics.sjtu.edu.cn/jsml/zhangjie.html",
+      "listed_role": "院士 / 教授",
+      "listed_title": "教授、李政道研究所所长、致远学院荣誉院长",
+      "education": [
+        {
+          "source_id": "src-cas-zhangjie",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1791969.html",
+          "event_id": "sjtu-zhangjie-edu-1",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "中国科学院物理研究所",
+          "field": "物理学",
+          "degree_awarded": true,
+          "degree_awarded_date": "1988",
+          "degree_awarding_institution": "中国科学院物理研究所",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1791969.html",
+          "start": null,
+          "end": "1988",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "mainland",
+          "continent": "亚洲",
+          "continent_code": "AS",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "中科院院士简介原文：1988年于中科院物理所获博士学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "organization": "上海交通大学物理与天文学院",
+          "role": "教授（激光等离子体研究所）",
+          "start": null,
+          "end": null,
+          "status": "current",
+          "source_id": "src-sjtu-zhangjie",
+          "source_url": "https://www.physics.sjtu.edu.cn/jsml/zhangjie.html",
+          "note": "学院教师名录在列"
+        },
+        {
+          "organization": "上海交通大学",
+          "role": "李政道研究所所长、致远学院荣誉院长、学术委员会主任",
+          "start": null,
+          "end": null,
+          "status": "current",
+          "source_id": "src-sjtu-zhangjie",
+          "source_url": "https://www.physics.sjtu.edu.cn/jsml/zhangjie.html",
+          "note": "学院主页记载目前担任"
+        },
+        {
+          "organization": "上海交通大学",
+          "role": "校长",
+          "start": "2006",
+          "end": "2017",
+          "status": "historical",
+          "source_id": "src-sjtu-zhangjie",
+          "source_url": "https://www.physics.sjtu.edu.cn/jsml/zhangjie.html",
+          "note": "2006年-2017年任上海交通大学校长"
+        },
+        {
+          "organization": "中国科学院",
+          "role": "副院长",
+          "start": "2017",
+          "end": "2018",
+          "status": "historical",
+          "source_id": "src-sjtu-zhangjie",
+          "source_url": "https://www.physics.sjtu.edu.cn/jsml/zhangjie.html",
+          "note": "2017年-2018年任中国科学院副院长"
+        }
+      ],
+      "mentors": [],
+      "publications": [
+        {
+          "title": "Light-induced dimension crossover dictated by excitonic correlations",
+          "venue": "Nature Communications",
+          "year": "2022",
+          "authors": null,
+          "source_id": "src-sjtu-zhangjie",
+          "source_url": "https://www.physics.sjtu.edu.cn/jsml/zhangjie.html"
+        },
+        {
+          "title": "Optical manipulation of electronic dimensionality in a quantum material",
+          "venue": "Nature",
+          "year": "2021",
+          "authors": null,
+          "source_id": "src-sjtu-zhangjie",
+          "source_url": "https://www.physics.sjtu.edu.cn/jsml/zhangjie.html"
+        },
+        {
+          "title": "A saturated x-ray laser beam at 7 nm",
+          "venue": "Science",
+          "year": "1997",
+          "authors": null,
+          "source_id": "src-sjtu-zhangjie",
+          "source_url": "https://www.physics.sjtu.edu.cn/jsml/zhangjie.html"
+        }
+      ],
+      "sources": [
+        {
+          "id": "src-sjtu-zhangjie",
+          "url": "https://www.physics.sjtu.edu.cn/jsml/zhangjie.html",
+          "title": "张杰 - 上海交通大学物理与天文学院",
+          "note": "学院官方教师主页正文已全文读取。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "src-cas-zhangjie",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1791969.html",
+          "title": "张杰 - 中国科学院学部与院士（数学物理学部）",
+          "note": "中国科学院学部官方院士简介正文已全文读取。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "本科及硕士教育经历（院校、年份及是否授位）未见于本轮全文读取的两处官方页面，待补充可直读官方履历核验。",
+        "学术师承关系未见于本轮全文读取的官方页面。"
+      ],
+      "research_interests": [
+        "激光聚变物理",
+        "高能量密度物理",
+        "等离子体物理"
+      ],
+      "academic_honors": [
+        {
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2003",
+          "verification_status": "verified_award",
+          "source_id": "src-cas-zhangjie",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1791969.html",
+          "note": "2003年当选中国科学院数学物理学部院士"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "双源核验（高校官网 + 两院院士库）",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-sjtu-20261226-pr3-8"
+    },
+    {
+      "person_id": "sjtu-linzhongqin",
+      "name": "林忠钦",
+      "school_id": "sjtu",
+      "department_id": "sjtu-me",
+      "organization_id": "sjtu-me",
+      "department": "机械与动力工程学院",
+      "campus_ids": [],
+      "campus": "",
+      "official_url": "https://me.sjtu.edu.cn/teacher_directory1/linzhongqin.html",
+      "listed_role": "院士 / 教授",
+      "listed_title": "荣誉讲席教授",
+      "education": [
+        {
+          "source_id": "src-sjtu-linzhongqin",
+          "source_url": "https://me.sjtu.edu.cn/teacher_directory1/linzhongqin.html",
+          "event_id": "sjtu-linzhongqin-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "上海交通大学",
+          "field": "船舶工程",
+          "degree_awarded": true,
+          "degree_awarded_date": "1982",
+          "degree_awarding_institution": "上海交通大学",
+          "degree_award_source_url": "https://me.sjtu.edu.cn/teacher_directory1/linzhongqin.html",
+          "start": "1978",
+          "end": "1982",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "mainland",
+          "continent": "亚洲",
+          "continent_code": "AS",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "学院主页教育背景：1978-1982 上海交通大学船舶工程专业 学士。"
+        },
+        {
+          "source_id": "src-sjtu-linzhongqin",
+          "source_url": "https://me.sjtu.edu.cn/teacher_directory1/linzhongqin.html",
+          "event_id": "sjtu-linzhongqin-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "上海交通大学",
+          "field": "船舶结构力学",
+          "degree_awarded": true,
+          "degree_awarded_date": "1986",
+          "degree_awarding_institution": "上海交通大学",
+          "degree_award_source_url": "https://me.sjtu.edu.cn/teacher_directory1/linzhongqin.html",
+          "start": "1983",
+          "end": "1986",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "mainland",
+          "continent": "亚洲",
+          "continent_code": "AS",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "学院主页教育背景：1983-1986 上海交通大学船舶结构力学专业 硕士。"
+        },
+        {
+          "source_id": "src-cae-linzhongqin",
+          "source_url": "https://www.cae.cn/cae/html/main/colys/34441513.html",
+          "event_id": "sjtu-linzhongqin-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "上海交通大学",
+          "field": "船舶结构力学",
+          "degree_awarded": true,
+          "degree_awarded_date": "1989",
+          "degree_awarding_institution": "上海交通大学",
+          "degree_award_source_url": "https://www.cae.cn/cae/html/main/colys/34441513.html",
+          "start": "1986",
+          "end": "1989",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "mainland",
+          "continent": "亚洲",
+          "continent_code": "AS",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "学院主页及工程院院士百科均记载1989年获上海交通大学博士学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "organization": "上海交通大学机械与动力工程学院",
+          "role": "荣誉讲席（薄板结构制造研究所）",
+          "start": null,
+          "end": null,
+          "status": "current",
+          "source_id": "src-sjtu-linzhongqin",
+          "source_url": "https://me.sjtu.edu.cn/teacher_directory1/linzhongqin.html",
+          "note": "学院教师名录在列"
+        },
+        {
+          "organization": "上海交通大学",
+          "role": "校长、党委副书记",
+          "start": "2017-02",
+          "end": "2023-02",
+          "status": "historical",
+          "source_id": "src-sjtu-linzhongqin",
+          "source_url": "https://me.sjtu.edu.cn/teacher_directory1/linzhongqin.html",
+          "note": "2017年2月-2023年2月任上海交通大学校长、党委副书记"
+        },
+        {
+          "organization": "上海交通大学",
+          "role": "党委常委、常务副校长",
+          "start": "2010-01",
+          "end": "2017-01",
+          "status": "historical",
+          "source_id": "src-sjtu-linzhongqin",
+          "source_url": "https://me.sjtu.edu.cn/teacher_directory1/linzhongqin.html",
+          "note": ""
+        },
+        {
+          "organization": "上海交通大学",
+          "role": "副校长",
+          "start": "2004-09",
+          "end": "2010-01",
+          "status": "historical",
+          "source_id": "src-sjtu-linzhongqin",
+          "source_url": "https://me.sjtu.edu.cn/teacher_directory1/linzhongqin.html",
+          "note": ""
+        },
+        {
+          "organization": "上海交通大学机械与动力工程学院",
+          "role": "常务副院长",
+          "start": "2000-05",
+          "end": "2004-08",
+          "status": "historical",
+          "source_id": "src-sjtu-linzhongqin",
+          "source_url": "https://me.sjtu.edu.cn/teacher_directory1/linzhongqin.html",
+          "note": ""
+        }
+      ],
+      "mentors": [],
+      "publications": [
+        {
+          "title": "Tunable Superhydrophobicity from 3D Hierarchically Nano-Wrinkled Micro-Pyramidal Architectures",
+          "venue": "Advanced Functional Materials",
+          "year": "2021",
+          "authors": null,
+          "source_id": "src-sjtu-linzhongqin",
+          "source_url": "https://me.sjtu.edu.cn/teacher_directory1/linzhongqin.html"
+        },
+        {
+          "title": "Anisotropic fracture modeling of sheet metals: From in-plane to out-of-plane",
+          "venue": "International Journal of Solids and Structures",
+          "year": "2020",
+          "authors": null,
+          "source_id": "src-sjtu-linzhongqin",
+          "source_url": "https://me.sjtu.edu.cn/teacher_directory1/linzhongqin.html"
+        },
+        {
+          "title": "Determination of the Identifiable Parameters in Robot Calibration Based on the POE Formula",
+          "venue": "IEEE Transactions on Robotics",
+          "year": "2014",
+          "authors": null,
+          "source_id": "src-sjtu-linzhongqin",
+          "source_url": "https://me.sjtu.edu.cn/teacher_directory1/linzhongqin.html"
+        }
+      ],
+      "sources": [
+        {
+          "id": "src-sjtu-linzhongqin",
+          "url": "https://me.sjtu.edu.cn/teacher_directory1/linzhongqin.html",
+          "title": "林忠钦 - 上海交通大学机械与动力工程学院",
+          "note": "学院官方教师主页正文已全文读取。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "src-cae-linzhongqin",
+          "url": "https://www.cae.cn/cae/html/main/colys/34441513.html",
+          "title": "林忠钦 - 中国工程院院士名单",
+          "note": "中国工程院官方院士简介正文已全文读取。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "国家杰出青年科学基金（项目50205520）官方立项公告年份待核验（主页仅载项目执行期2003-2006）。",
+        "学术师承关系未见于本轮全文读取的官方页面。"
+      ],
+      "research_interests": [
+        "复杂产品数字化设计与制造",
+        "制造质量控制",
+        "薄板精益成形技术"
+      ],
+      "academic_honors": [
+        {
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2011",
+          "verification_status": "verified_award",
+          "source_id": "src-cae-linzhongqin",
+          "source_url": "https://www.cae.cn/cae/html/main/colys/34441513.html",
+          "note": "2011年当选中国工程院院士"
+        },
+        {
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金",
+          "year": null,
+          "verification_status": "verified_award",
+          "source_id": "src-sjtu-linzhongqin",
+          "source_url": "https://me.sjtu.edu.cn/teacher_directory1/linzhongqin.html",
+          "note": "学院主页记载负责2003-2006国家杰出青年科学基金项目（50205520），获批公告年份待核验"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "双源核验（高校官网 + 两院院士库）",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-sjtu-20261226-pr3-8"
+    },
+    {
+      "person_id": "sjtu-huangzhen",
+      "name": "黄震",
+      "school_id": "sjtu",
+      "department_id": "sjtu-me",
+      "organization_id": "sjtu-me",
+      "department": "机械与动力工程学院",
+      "campus_ids": [],
+      "campus": "",
+      "official_url": "https://me.sjtu.edu.cn/teacher_directory1/huangzhen.html",
+      "listed_role": "院士 / 教授",
+      "listed_title": "荣誉讲席教授",
+      "education": [
+        {
+          "source_id": "src-sjtu-huangzhen",
+          "source_url": "https://me.sjtu.edu.cn/teacher_directory1/huangzhen.html",
+          "event_id": "sjtu-huangzhen-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "上海交通大学",
+          "field": "内燃机",
+          "degree_awarded": true,
+          "degree_awarded_date": "1982-07",
+          "degree_awarding_institution": "上海交通大学",
+          "degree_award_source_url": "https://me.sjtu.edu.cn/teacher_directory1/huangzhen.html",
+          "start": "1978-09",
+          "end": "1982-07",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "mainland",
+          "continent": "亚洲",
+          "continent_code": "AS",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "学院主页教育背景：1978.09 - 1982.07 上海交通大学内燃机专业学士。"
+        },
+        {
+          "source_id": "src-sjtu-huangzhen",
+          "source_url": "https://me.sjtu.edu.cn/teacher_directory1/huangzhen.html",
+          "event_id": "sjtu-huangzhen-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "上海交通大学",
+          "field": "内燃机",
+          "degree_awarded": true,
+          "degree_awarded_date": "1985-08",
+          "degree_awarding_institution": "上海交通大学",
+          "degree_award_source_url": "https://me.sjtu.edu.cn/teacher_directory1/huangzhen.html",
+          "start": "1982-09",
+          "end": "1985-08",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "mainland",
+          "continent": "亚洲",
+          "continent_code": "AS",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "学院主页教育背景：1982.09 - 1985.08 上海交通大学内燃机专业硕士。"
+        },
+        {
+          "source_id": "src-cae-huangzhen",
+          "source_url": "https://www.cae.cn/cae/html/main/colys/36851658.html",
+          "event_id": "sjtu-huangzhen-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "上海交通大学",
+          "field": "内燃机",
+          "degree_awarded": true,
+          "degree_awarded_date": "1988-12",
+          "degree_awarding_institution": "上海交通大学",
+          "degree_award_source_url": "https://www.cae.cn/cae/html/main/colys/36851658.html",
+          "start": "1985-09",
+          "end": "1988-12",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "mainland",
+          "continent": "亚洲",
+          "continent_code": "AS",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "学院主页及工程院院士百科均记载1988年获上海交通大学博士学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "organization": "上海交通大学机械与动力工程学院",
+          "role": "荣誉讲席（新能源动力研究所）",
+          "start": null,
+          "end": null,
+          "status": "current",
+          "source_id": "src-sjtu-huangzhen",
+          "source_url": "https://me.sjtu.edu.cn/teacher_directory1/huangzhen.html",
+          "note": "学院教师名录在列"
+        },
+        {
+          "organization": "上海交通大学动力机械工程系",
+          "role": "教授",
+          "start": "1994-12",
+          "end": null,
+          "status": "current",
+          "source_id": "src-sjtu-huangzhen",
+          "source_url": "https://me.sjtu.edu.cn/teacher_directory1/huangzhen.html",
+          "note": ""
+        },
+        {
+          "organization": "上海交通大学",
+          "role": "副校长",
+          "start": "2009",
+          "end": null,
+          "status": "historical_or_unconfirmed_current",
+          "source_id": "src-sjtu-huangzhen",
+          "source_url": "https://me.sjtu.edu.cn/teacher_directory1/huangzhen.html",
+          "note": "学院主页标注2009年-今，未与校级现任领导页面复核，降级标记"
+        }
+      ],
+      "mentors": [],
+      "publications": [
+        {
+          "title": "Experimental study on dual-fuel compound homogeneous charge compression ignition combustion",
+          "venue": "International Journal of Engine Research",
+          "year": "2013",
+          "authors": null,
+          "source_id": "src-sjtu-huangzhen",
+          "source_url": "https://me.sjtu.edu.cn/teacher_directory1/huangzhen.html"
+        },
+        {
+          "title": "Fuel design and management for the control of advanced compression-ignition combustion modes",
+          "venue": "Progress in Energy and Combustion Science",
+          "year": "2011",
+          "authors": null,
+          "source_id": "src-sjtu-huangzhen",
+          "source_url": "https://me.sjtu.edu.cn/teacher_directory1/huangzhen.html"
+        },
+        {
+          "title": "Dimethyl ether as alternative fuel for CI engine and vehicle",
+          "venue": "Frontiers of Energy and Power Engineering in China",
+          "year": "2009",
+          "authors": null,
+          "source_id": "src-sjtu-huangzhen",
+          "source_url": "https://me.sjtu.edu.cn/teacher_directory1/huangzhen.html"
+        }
+      ],
+      "sources": [
+        {
+          "id": "src-sjtu-huangzhen",
+          "url": "https://me.sjtu.edu.cn/teacher_directory1/huangzhen.html",
+          "title": "黄震 - 上海交通大学机械与动力工程学院",
+          "note": "学院官方教师主页正文已全文读取。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "src-cae-huangzhen",
+          "url": "https://www.cae.cn/cae/html/main/colys/36851658.html",
+          "title": "黄震 - 中国工程院院士名单",
+          "note": "中国工程院官方院士简介正文已全文读取。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "学院主页仍载2009年-今任上海交通大学副校长，但未与学校最新现任领导页面复核，已标为 historical_or_unconfirmed_current。",
+        "学术师承关系未见于本轮全文读取的官方页面。",
+        "部分历史行政职务待对照最新官方领导名录核实，已标为 historical_or_unconfirmed_current。"
+      ],
+      "research_interests": [
+        "内燃机燃烧与排放控制",
+        "替代能源与新能源发动机",
+        "大气污染物物理化学变化和传输规律",
+        "能源政策与战略"
+      ],
+      "academic_honors": [
+        {
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2019",
+          "verification_status": "verified_award",
+          "source_id": "src-cae-huangzhen",
+          "source_url": "https://www.cae.cn/cae/html/main/colys/36851658.html",
+          "note": "2019年当选中国工程院院士"
+        },
+        {
+          "kind": "changjiang",
+          "label": "长江学者特聘教授",
+          "year": "1999",
+          "verification_status": "verified_award",
+          "source_id": "src-sjtu-huangzhen",
+          "source_url": "https://me.sjtu.edu.cn/teacher_directory1/huangzhen.html",
+          "note": "学院主页荣誉奖励载1999年教育部长江学者奖励计划特聘教授（工作经历载2000.01起聘任）"
+        },
+        {
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金",
+          "year": "2000",
+          "verification_status": "verified_award",
+          "source_id": "src-sjtu-huangzhen",
+          "source_url": "https://me.sjtu.edu.cn/teacher_directory1/huangzhen.html",
+          "note": "学院主页荣誉奖励载2000年获国家杰出青年科学基金（项目执行期2001.01-2004.12）"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "双源核验（高校官网 + 两院院士库）",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-sjtu-20261226-pr3-8"
+    },
+    {
+      "person_id": "sjtu-jingyipeng",
+      "name": "景益鹏",
+      "school_id": "sjtu",
+      "department_id": "sjtu-physics",
+      "organization_id": "sjtu-physics",
+      "department": "物理与天文学院",
+      "campus_ids": [],
+      "campus": "",
+      "official_url": "https://www.physics.sjtu.edu.cn/jsml/jingyipeng.html",
+      "listed_role": "院士 / 教授",
+      "listed_title": "教授、天文与天体物理研究中心主任",
+      "education": [
+        {
+          "source_id": "src-cas-jingyipeng",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201512/t20151224_4502110.html",
+          "event_id": "sjtu-jingyipeng-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "浙江大学",
+          "field": "物理学",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "start": null,
+          "end": "1984",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "mainland",
+          "continent": "亚洲",
+          "continent_code": "AS",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "中科院院士简介原文仅记载“1984年毕业于浙江大学物理系”，未明言授予学位，按 undergraduate_study 处理。"
+        },
+        {
+          "source_id": "src-cas-jingyipeng",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201512/t20151224_4502110.html",
+          "event_id": "sjtu-jingyipeng-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "意大利高等研究生院",
+          "field": "天体物理学",
+          "degree_awarded": true,
+          "degree_awarded_date": "1991",
+          "degree_awarding_institution": "意大利高等研究生院",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201512/t20151224_4502110.html",
+          "start": null,
+          "end": "1991",
+          "country": "意大利",
+          "region": "overseas",
+          "source_region": "overseas",
+          "continent": "欧洲",
+          "continent_code": "EU",
+          "institution_985": "no",
+          "classification_source": null,
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "中科院院士简介原文：1991年和1992年于意大利高等研究生院分别获硕士和博士学位。"
+        },
+        {
+          "source_id": "src-cas-jingyipeng",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201512/t20151224_4502110.html",
+          "event_id": "sjtu-jingyipeng-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "意大利高等研究生院",
+          "field": "天体物理学",
+          "degree_awarded": true,
+          "degree_awarded_date": "1992",
+          "degree_awarding_institution": "意大利高等研究生院",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201512/t20151224_4502110.html",
+          "start": null,
+          "end": "1992",
+          "country": "意大利",
+          "region": "overseas",
+          "source_region": "overseas",
+          "continent": "欧洲",
+          "continent_code": "EU",
+          "institution_985": "no",
+          "classification_source": null,
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "中科院院士简介原文：1991年和1992年于意大利高等研究生院分别获硕士和博士学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "organization": "上海交通大学物理与天文学院",
+          "role": "教授（天文系）、天文与天体物理研究中心主任",
+          "start": null,
+          "end": null,
+          "status": "current",
+          "source_id": "src-sjtu-jingyipeng",
+          "source_url": "https://www.physics.sjtu.edu.cn/jsml/jingyipeng.html",
+          "note": "学院教师名录在列"
+        }
+      ],
+      "mentors": [],
+      "publications": [
+        {
+          "title": "The Density Profiles of the Dark Matter Halo Are Not Universal",
+          "venue": "The Astrophysical Journal",
+          "year": "2000",
+          "authors": null,
+          "source_id": "src-sjtu-jingyipeng",
+          "source_url": "https://www.physics.sjtu.edu.cn/jsml/jingyipeng.html"
+        },
+        {
+          "title": "Triaxial Modeling of Halo Density Profiles with High-Resolution N-Body Simulations",
+          "venue": "The Astrophysical Journal",
+          "year": "2002",
+          "authors": null,
+          "source_id": "src-sjtu-jingyipeng",
+          "source_url": "https://www.physics.sjtu.edu.cn/jsml/jingyipeng.html"
+        },
+        {
+          "title": "The Dependence of Dark Halo Clustering on Formation Epoch and Concentration Parameter",
+          "venue": "The Astrophysical Journal",
+          "year": "2007",
+          "authors": null,
+          "source_id": "src-sjtu-jingyipeng",
+          "source_url": "https://www.physics.sjtu.edu.cn/jsml/jingyipeng.html"
+        }
+      ],
+      "sources": [
+        {
+          "id": "src-sjtu-jingyipeng",
+          "url": "https://www.physics.sjtu.edu.cn/jsml/jingyipeng.html",
+          "title": "景益鹏 - 上海交通大学物理与天文学院",
+          "note": "学院官方教师主页正文已全文读取。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "src-cas-jingyipeng",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201512/t20151224_4502110.html",
+          "title": "景益鹏 - 中国科学院学部与院士（数学物理学部）",
+          "note": "中国科学院学部官方院士简介正文已全文读取。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "浙江大学物理系（1984）官方院士简介仅记载毕业未明言授位，学位字段留空。",
+        "学术师承关系未见于本轮全文读取的官方页面。"
+      ],
+      "research_interests": [
+        "宇宙学",
+        "天体物理",
+        "暗物质晕与星系形成"
+      ],
+      "academic_honors": [
+        {
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2015",
+          "verification_status": "verified_award",
+          "source_id": "src-cas-jingyipeng",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201512/t20151224_4502110.html",
+          "note": "2015年当选中国科学院数学物理学部院士"
+        },
+        {
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金",
+          "year": "2001",
+          "verification_status": "verified_award",
+          "source_id": "src-sjtu-jingyipeng",
+          "source_url": "https://www.physics.sjtu.edu.cn/jsml/jingyipeng.html",
+          "note": "学院主页记载国家“杰出青年”(2001年)"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "双源核验（高校官网 + 两院院士库）",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-sjtu-20261226-pr3-8"
+    },
+    {
+      "person_id": "sjtu-dingwenjiang",
+      "name": "丁文江",
+      "school_id": "sjtu",
+      "department_id": "sjtu-mse",
+      "organization_id": "sjtu-mse",
+      "department": "材料科学与工程学院",
+      "campus_ids": [],
+      "campus": "",
+      "official_url": "https://smse.sjtu.edu.cn/people/detail_new/20187",
+      "listed_role": "院士 / 教授",
+      "listed_title": "教授、轻合金精密成型国家工程研究中心主任",
+      "education": [
+        {
+          "source_id": "src-cae-dingwenjiang",
+          "source_url": "https://www.cae.cn/cae/html/main/colys/42553359.html",
+          "event_id": "sjtu-dingwenjiang-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "上海交通大学",
+          "field": "铸造",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "start": null,
+          "end": "1981",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "mainland",
+          "continent": "亚洲",
+          "continent_code": "AS",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "两源均仅记载“1981年毕业于上海交通大学（铸造专业）”，未明言授予学位，按 undergraduate_study 处理。"
+        }
+      ],
+      "appointments": [
+        {
+          "organization": "上海交通大学材料科学与工程学院",
+          "role": "教授、博士生导师（氢科学研究中心）",
+          "start": null,
+          "end": null,
+          "status": "current",
+          "source_id": "src-sjtu-dingwenjiang",
+          "source_url": "https://smse.sjtu.edu.cn/people/detail_new/20187",
+          "note": ""
+        },
+        {
+          "organization": "轻合金精密成型国家工程研究中心",
+          "role": "主任",
+          "start": null,
+          "end": null,
+          "status": "current",
+          "source_id": "src-sjtu-dingwenjiang",
+          "source_url": "https://smse.sjtu.edu.cn/people/detail_new/20187",
+          "note": ""
+        },
+        {
+          "organization": "上海交通大学",
+          "role": "副校长",
+          "start": null,
+          "end": null,
+          "status": "historical",
+          "source_id": "src-sjtu-dingwenjiang",
+          "source_url": "https://smse.sjtu.edu.cn/people/detail_new/20187",
+          "note": "学院主页记载曾任"
+        }
+      ],
+      "mentors": [],
+      "publications": [
+        {
+          "title": "Formation of 14H-type long period stacking ordered structure in the as-cast and solid-solution-treated Mg-Gd-Zn-Zr alloys",
+          "venue": "Journal of Materials Research",
+          "year": "2009",
+          "authors": null,
+          "source_id": "src-sjtu-dingwenjiang",
+          "source_url": "https://smse.sjtu.edu.cn/people/detail_new/20187"
+        },
+        {
+          "title": "Microstructure and mechanical properties of hot-rolled Mg-Zn-Nd-Zr alloys",
+          "venue": "Materials Science and Engineering A",
+          "year": "2008",
+          "authors": null,
+          "source_id": "src-sjtu-dingwenjiang",
+          "source_url": "https://smse.sjtu.edu.cn/people/detail_new/20187"
+        }
+      ],
+      "sources": [
+        {
+          "id": "src-sjtu-dingwenjiang",
+          "url": "https://smse.sjtu.edu.cn/people/detail_new/20187",
+          "title": "丁文江 - 上海交通大学材料科学与工程学院",
+          "note": "学院官方教师主页正文已全文读取。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "src-cae-dingwenjiang",
+          "url": "https://www.cae.cn/cae/html/main/colys/42553359.html",
+          "title": "丁文江 - 中国工程院院士名单",
+          "note": "中国工程院官方院士简介正文已全文读取。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "1981年上海交通大学铸造专业官方页面仅记载毕业未明言授位，学位字段留空。",
+        "曾任上海交通大学副校长的起止年份及学术师承关系未见于本轮全文读取的官方页面。"
+      ],
+      "research_interests": [
+        "轻合金与镁材料",
+        "精密成型",
+        "氢科学"
+      ],
+      "academic_honors": [
+        {
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2013",
+          "verification_status": "verified_award",
+          "source_id": "src-cae-dingwenjiang",
+          "source_url": "https://www.cae.cn/cae/html/main/colys/42553359.html",
+          "note": "2013年当选中国工程院院士"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "双源核验（高校官网 + 两院院士库）",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-sjtu-20261226-pr3-8"
+    },
+    {
+      "person_id": "sjtu-zhangdi",
+      "name": "张荻",
+      "school_id": "sjtu",
+      "department_id": "sjtu-mse",
+      "organization_id": "sjtu-mse",
+      "department": "材料科学与工程学院",
+      "campus_ids": [],
+      "campus": "",
+      "official_url": "https://sklcm.sjtu.edu.cn/team/detail.aspx?id=1",
+      "listed_role": "院士 / 教授",
+      "listed_title": "讲席教授、金属基复合材料国家重点实验室主任",
+      "education": [
+        {
+          "source_id": "src-cas-zhangdi",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/jskx/202312/t20231205_4990281.html",
+          "event_id": "sjtu-zhangdi-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "西安交通大学",
+          "field": "机械工程",
+          "degree_awarded": true,
+          "degree_awarded_date": "1982",
+          "degree_awarding_institution": "西安交通大学",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/jskx/202312/t20231205_4990281.html",
+          "start": null,
+          "end": "1982",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "mainland",
+          "continent": "亚洲",
+          "continent_code": "AS",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "中科院院士简介原文：1982年于西安交通大学获学士学位。"
+        },
+        {
+          "source_id": "src-cas-zhangdi",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/jskx/202312/t20231205_4990281.html",
+          "event_id": "sjtu-zhangdi-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "日本大阪大学",
+          "field": "材料学",
+          "degree_awarded": true,
+          "degree_awarded_date": "1985",
+          "degree_awarding_institution": "日本大阪大学",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/jskx/202312/t20231205_4990281.html",
+          "start": null,
+          "end": "1985",
+          "country": "日本",
+          "region": "overseas",
+          "source_region": "overseas",
+          "continent": "亚洲",
+          "continent_code": "AS",
+          "institution_985": "no",
+          "classification_source": null,
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "两源均记载1985年获日本大阪大学硕士学位。"
+        },
+        {
+          "source_id": "src-cas-zhangdi",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/jskx/202312/t20231205_4990281.html",
+          "event_id": "sjtu-zhangdi-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "日本大阪大学",
+          "field": "材料学",
+          "degree_awarded": true,
+          "degree_awarded_date": "1988",
+          "degree_awarding_institution": "日本大阪大学",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/jskx/202312/t20231205_4990281.html",
+          "start": null,
+          "end": "1988",
+          "country": "日本",
+          "region": "overseas",
+          "source_region": "overseas",
+          "continent": "亚洲",
+          "continent_code": "AS",
+          "institution_985": "no",
+          "classification_source": null,
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "两源均记载1988年获日本大阪大学博士学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "organization": "上海交通大学材料科学与工程学院",
+          "role": "讲席教授",
+          "start": "1988",
+          "end": null,
+          "status": "current",
+          "source_id": "src-sjtu-zhangdi",
+          "source_url": "https://sklcm.sjtu.edu.cn/team/detail.aspx?id=1",
+          "note": "实验室主页载1988年迄今在上海交通大学任教"
+        },
+        {
+          "organization": "金属基复合材料国家重点实验室",
+          "role": "主任",
+          "start": null,
+          "end": null,
+          "status": "current",
+          "source_id": "src-sjtu-zhangdi",
+          "source_url": "https://sklcm.sjtu.edu.cn/team/detail.aspx?id=1",
+          "note": ""
+        }
+      ],
+      "mentors": [],
+      "publications": [
+        {
+          "title": "A nanodispersion-in-nanograins strategy for ultra-strong, ductile and stable metal nanocomposites",
+          "venue": "Nature Communications",
+          "year": "2022",
+          "authors": null,
+          "source_id": "src-sjtu-zhangdi",
+          "source_url": "https://sklcm.sjtu.edu.cn/team/detail.aspx?id=1"
+        },
+        {
+          "title": "Two-dimensional quantum-sheet films with sub-1.2 nm channels for ultrahigh-rate electrochemical capacitance",
+          "venue": "Nature Nanotechnology",
+          "year": "2022",
+          "authors": null,
+          "source_id": "src-sjtu-zhangdi",
+          "source_url": "https://sklcm.sjtu.edu.cn/team/detail.aspx?id=1"
+        },
+        {
+          "title": "Inspiration from butterfly and moth wing scales: Characterization, modeling, and fabrication",
+          "venue": "Progress in Materials Science",
+          "year": "2015",
+          "authors": null,
+          "source_id": "src-sjtu-zhangdi",
+          "source_url": "https://sklcm.sjtu.edu.cn/team/detail.aspx?id=1"
+        }
+      ],
+      "sources": [
+        {
+          "id": "src-sjtu-zhangdi",
+          "url": "https://sklcm.sjtu.edu.cn/team/detail.aspx?id=1",
+          "title": "张荻 - 金属基复合材料国家重点实验室（上海交通大学）",
+          "note": "实验室官方教师主页正文已全文读取。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "src-cas-zhangdi",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/jskx/202312/t20231205_4990281.html",
+          "title": "张荻 - 中国科学院学部与院士（技术科学部）",
+          "note": "中国科学院学部官方院士简介正文已全文读取。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "学术师承关系未见于本轮全文读取的官方页面。"
+      ],
+      "research_interests": [
+        "金属基复合材料",
+        "遗态构型化复合材料"
+      ],
+      "academic_honors": [
+        {
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2023",
+          "verification_status": "verified_award",
+          "source_id": "src-cas-zhangdi",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/jskx/202312/t20231205_4990281.html",
+          "note": "2023年当选中国科学院技术科学部院士"
+        },
+        {
+          "kind": "changjiang",
+          "label": "长江学者特聘教授",
+          "year": "2001",
+          "verification_status": "verified_award",
+          "source_id": "src-sjtu-zhangdi",
+          "source_url": "https://sklcm.sjtu.edu.cn/team/detail.aspx?id=1",
+          "note": "实验室主页载：2001年教育部第四批长江学者特聘教授"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "双源核验（高校官网 + 两院院士库）",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-sjtu-20261226-pr3-8"
+    },
+    {
+      "person_id": "sjtu-dengzixin",
+      "name": "邓子新",
+      "school_id": "sjtu",
+      "department_id": "sjtu-life",
+      "organization_id": "sjtu-life",
+      "department": "生命科学技术学院",
+      "campus_ids": [],
+      "campus": "",
+      "official_url": "https://life.sjtu.edu.cn/teacher/ZixinDeng",
+      "listed_role": "院士 / 教授",
+      "listed_title": "讲席教授、微生物代谢国家重点实验室主任",
+      "education": [
+        {
+          "source_id": "src-sjtu-dengzixin",
+          "source_url": "https://life.sjtu.edu.cn/teacher/ZixinDeng",
+          "event_id": "sjtu-dengzixin-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "华中农业大学",
+          "field": "微生物学",
+          "degree_awarded": true,
+          "degree_awarded_date": "1982",
+          "degree_awarding_institution": "华中农业大学",
+          "degree_award_source_url": "https://life.sjtu.edu.cn/teacher/ZixinDeng",
+          "start": null,
+          "end": "1982",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "mainland",
+          "continent": "亚洲",
+          "continent_code": "AS",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "学院主页原文：1982年获华中农业大学学士学位。"
+        },
+        {
+          "source_id": "src-sjtu-dengzixin",
+          "source_url": "https://life.sjtu.edu.cn/teacher/ZixinDeng",
+          "event_id": "sjtu-dengzixin-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "英国东英格兰大学",
+          "field": "分子生物学",
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "英国东英格兰大学",
+          "degree_award_source_url": "https://life.sjtu.edu.cn/teacher/ZixinDeng",
+          "start": null,
+          "end": null,
+          "country": "英国",
+          "region": "overseas",
+          "source_region": "overseas",
+          "continent": "欧洲",
+          "continent_code": "EU",
+          "institution_985": "no",
+          "classification_source": null,
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "学院主页载1987年获博士学位；中科院院士简介写1988年于英国东英格兰大学获博士学位，差异已记入 unknowns。 博士授位精确年份在不同官方来源间存在冲突，已暂标未确定，待进一步核实。"
+        }
+      ],
+      "appointments": [
+        {
+          "organization": "上海交通大学生命科学技术学院",
+          "role": "讲席教授、微生物代谢国家重点实验室主任",
+          "start": "2000",
+          "end": null,
+          "status": "current",
+          "source_id": "src-sjtu-dengzixin",
+          "source_url": "https://life.sjtu.edu.cn/teacher/ZixinDeng",
+          "note": "学院主页载2000年始任上海交通大学教授"
+        },
+        {
+          "organization": "华中农业大学",
+          "role": "助教、讲师、副教授、教授",
+          "start": "1982",
+          "end": "2000",
+          "status": "historical",
+          "source_id": "src-sjtu-dengzixin",
+          "source_url": "https://life.sjtu.edu.cn/teacher/ZixinDeng",
+          "note": "1988/1991/1992年先后任讲师、副教授、教授"
+        }
+      ],
+      "mentors": [],
+      "publications": [
+        {
+          "title": "Characterization of 2-Oxindole Forming Heme Enzyme MarE, Expanding the Functional Diversity of the Tryptophan Dioxygenase Superfamily",
+          "venue": "Journal of the American Chemical Society",
+          "year": "2017",
+          "authors": null,
+          "source_id": "src-sjtu-dengzixin",
+          "source_url": "https://life.sjtu.edu.cn/teacher/ZixinDeng"
+        },
+        {
+          "title": "Formation of an Angular Aromatic Polyketide from a Linear Anthrene Precursor via Oxidative Rearrangement",
+          "venue": "Cell Chemical Biology",
+          "year": "2017",
+          "authors": null,
+          "source_id": "src-sjtu-dengzixin",
+          "source_url": "https://life.sjtu.edu.cn/teacher/ZixinDeng"
+        },
+        {
+          "title": "Biosynthesis of the pyrrolidine protein synthesis inhibitor anisomycin involves novel gene ensemble and cryptic biosynthetic steps",
+          "venue": "PNAS",
+          "year": "2017",
+          "authors": null,
+          "source_id": "src-sjtu-dengzixin",
+          "source_url": "https://life.sjtu.edu.cn/teacher/ZixinDeng"
+        }
+      ],
+      "sources": [
+        {
+          "id": "src-sjtu-dengzixin",
+          "url": "https://life.sjtu.edu.cn/teacher/ZixinDeng",
+          "title": "邓子新 - 上海交通大学生命科学技术学院",
+          "note": "学院官方教师主页正文已全文读取。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "src-cas-dengzixin",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/smkx/200906/t20090624_1803331.html",
+          "title": "邓子新 - 中国科学院学部与院士（生命科学和医学学部）",
+          "note": "中国科学院学部官方院士简介正文已全文读取。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "英国东英格兰大学博士授位年份存在两源差异：学院主页载1987年，中科院院士简介载1988年。",
+        "学术师承关系未见于本轮全文读取的官方页面。",
+        "博士授位年份存在直接来源冲突，结构化年份字段已置空，保留双方来源。"
+      ],
+      "research_interests": [
+        "放线菌遗传学",
+        "微生物次级代谢产物的生物合成",
+        "DNA硫修饰生物学"
+      ],
+      "academic_honors": [
+        {
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2005",
+          "verification_status": "verified_award",
+          "source_id": "src-cas-dengzixin",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/smkx/200906/t20090624_1803331.html",
+          "note": "2005年当选中国科学院生命科学和医学学部院士"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "双源核验（高校官网 + 两院院士库）",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-sjtu-20261226-pr3-8"
+    },
+    {
+      "person_id": "sjtu-yandeyue",
+      "name": "颜德岳",
+      "school_id": "sjtu",
+      "department_id": "sjtu-chemistry",
+      "organization_id": "sjtu-chemistry",
+      "department": "化学化工学院",
+      "campus_ids": [],
+      "campus": "",
+      "official_url": "https://scce.sjtu.edu.cn/teachers/1657.html",
+      "listed_role": "院士 / 教授",
+      "listed_title": "讲席教授",
+      "education": [
+        {
+          "source_id": "src-cas-yandeyue",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/hxb/200906/t20090624_1802085.html",
+          "event_id": "sjtu-yandeyue-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "南开大学",
+          "field": "化学",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "start": null,
+          "end": "1961",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "mainland",
+          "continent": "亚洲",
+          "continent_code": "AS",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "两源均仅记载“1961年毕业于南开大学化学系”，属1981年学位制度实施前，按 undergraduate_study 处理。"
+        },
+        {
+          "source_id": "src-cas-yandeyue",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/hxb/200906/t20090624_1802085.html",
+          "event_id": "sjtu-yandeyue-edu-2",
+          "event_kind": "graduate_study",
+          "degree": null,
+          "institution": "吉林大学",
+          "field": "化学",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "start": null,
+          "end": "1965",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "mainland",
+          "continent": "亚洲",
+          "continent_code": "AS",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "两源均仅记载“1965年吉林大学化学系研究生毕业”，属1981年学位制度实施前，按 graduate_study 处理。"
+        },
+        {
+          "source_id": "src-cas-yandeyue",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/hxb/200906/t20090624_1802085.html",
+          "event_id": "sjtu-yandeyue-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "比利时Leuven天主教大学",
+          "field": "自然科学",
+          "degree_awarded": true,
+          "degree_awarded_date": "2002",
+          "degree_awarding_institution": "比利时Leuven天主教大学",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/hxb/200906/t20090624_1802085.html",
+          "start": null,
+          "end": "2002",
+          "country": "比利时",
+          "region": "overseas",
+          "source_region": "overseas",
+          "continent": "欧洲",
+          "continent_code": "EU",
+          "institution_985": "no",
+          "classification_source": null,
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "两源均记载2002年获比利时Leuven天主教大学自然科学博士学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "organization": "上海交通大学化学化工学院",
+          "role": "讲席教授",
+          "start": null,
+          "end": null,
+          "status": "current",
+          "source_id": "src-sjtu-yandeyue",
+          "source_url": "https://scce.sjtu.edu.cn/teachers/1657.html",
+          "note": "学院主页记载现任"
+        },
+        {
+          "organization": "四川轻化工大学",
+          "role": "名誉校长",
+          "start": null,
+          "end": null,
+          "status": "current",
+          "source_id": "src-sjtu-yandeyue",
+          "source_url": "https://scce.sjtu.edu.cn/teachers/1657.html",
+          "note": "学院主页记载现任"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "src-sjtu-yandeyue",
+          "url": "https://scce.sjtu.edu.cn/teachers/1657.html",
+          "title": "颜德岳 - 上海交通大学化学化工学院",
+          "note": "学院官方教师主页正文已全文读取。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "src-cas-yandeyue",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/hxb/200906/t20090624_1802085.html",
+          "title": "颜德岳 - 中国科学院学部与院士（化学部）",
+          "note": "中国科学院学部官方院士简介正文已全文读取。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "1961年南开大学化学系与1965年吉林大学化学系研究生毕业属1981年学位制度实施前，无授位信息。",
+        "代表性论文清单及学术师承关系未见于本轮全文读取的官方页面。"
+      ],
+      "research_interests": [
+        "聚合反应动力学",
+        "超支化聚合物分子设计",
+        "超分子自组装"
+      ],
+      "academic_honors": [
+        {
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2005",
+          "verification_status": "verified_award",
+          "source_id": "src-cas-yandeyue",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/hxb/200906/t20090624_1802085.html",
+          "note": "2005年当选中国科学院化学部院士"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "双源核验（高校官网 + 两院院士库）",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-sjtu-20261226-pr3-8"
+    }
+  ],
+  "revisions": []
+}

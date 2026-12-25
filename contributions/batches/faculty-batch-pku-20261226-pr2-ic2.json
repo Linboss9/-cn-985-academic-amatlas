@@ -1,0 +1,267 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-pku-20261226-pr2-ic2",
+  "school_id": "pku",
+  "retrieved_at": "2026-12-26",
+  "base_commit": "bd31098e79687138e976d204dab146fefd6331eb",
+  "selection": "迁移 PR #2：北京大学集成电路学院2位院士档案（已跳过跨校重复张平文，其主档案为 whu-zhangpingwen）",
+  "metrics": {
+    "minutes": 30,
+    "discovered": 3,
+    "reviewed": 2,
+    "pending": 1
+  },
+  "org_units": [],
+  "people": [
+    {
+      "person_id": "pku-huangru",
+      "name": "黄如",
+      "school_id": "pku",
+      "department_id": "pku-ic",
+      "organization_id": "pku-ic",
+      "department": "集成电路学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://ic.pku.edu.cn/szdw/ysfc/hr/index.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "pku-huangru-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/xxjs/201512/t20151224_4502669.html",
+          "event_id": "pku-huangru-education-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "东南大学",
+          "field": "电子工程系",
+          "degree_awarded": true,
+          "degree_awarded_date": "1991",
+          "degree_awarding_institution": "东南大学",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/xxjs/201512/t20151224_4502669.html",
+          "start": null,
+          "end": "1991",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1991年毕业于东南大学电子工程系；具体授位月份未披露。"
+        },
+        {
+          "source_id": "pku-huangru-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/xxjs/201512/t20151224_4502669.html",
+          "event_id": "pku-huangru-education-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "东南大学",
+          "field": null,
+          "degree_awarded": true,
+          "degree_awarded_date": "1994",
+          "degree_awarding_institution": "东南大学",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/xxjs/201512/t20151224_4502669.html",
+          "start": null,
+          "end": "1994",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1994年获东南大学硕士学位；具体专业与月份未披露。"
+        },
+        {
+          "source_id": "pku-huangru-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/xxjs/201512/t20151224_4502669.html",
+          "event_id": "pku-huangru-education-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "北京大学",
+          "field": null,
+          "degree_awarded": true,
+          "degree_awarded_date": "1997",
+          "degree_awarding_institution": "北京大学",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/xxjs/201512/t20151224_4502669.html",
+          "start": null,
+          "end": "1997",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1997年于北京大学获博士学位；具体专业与月份未披露。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "pku-huangru-ic",
+          "source_url": "https://ic.pku.edu.cn/szdw/ysfc/hr/index.htm",
+          "institution": "北京大学集成电路学院",
+          "title": "教授",
+          "start": "1997",
+          "end": null,
+          "status": "source_reported",
+          "note": "学院院士风采页列示1997年起在北京大学工作，曾任北京大学副校长、党委常委；未独立认证2026年全部兼职状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "pku-huangru-ic",
+          "url": "https://ic.pku.edu.cn/szdw/ysfc/hr/index.htm",
+          "title": "北京大学集成电路学院院士风采：黄如",
+          "note": "列示教授/中科院院士职称、1997年起在北大工作及研究领域（已排除办公地址与电话）。",
+          "source_type": "university_official",
+          "retrieved_at": "2026-12-24",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "pku-huangru-cas",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/xxjs/201512/t20151224_4502669.html",
+          "title": "中国科学院：黄如（信息技术科学部）",
+          "note": "正式院士简介；1991东南大学、1994东南大学硕士、1997北京大学博士、2015年当选中国科学院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-24",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "本人学位导师未取得直接官方页面证据，不推断师承关系。",
+        "代表性论文独立条目及国家杰青/长江学者荣誉待直接官方来源核验。",
+        "未披露的硕博具体专业名称与授位月份不补造。"
+      ],
+      "research_interests": [
+        "微电子低功耗器件及工艺",
+        "新型低功耗逻辑与存储器件",
+        "神经形态器件及类脑计算"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "pku-huangru-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/xxjs/201512/t20151224_4502669.html",
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2015",
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "已核公开学历、院士荣誉及部分职业资料；师承、论文及其他荣誉待核。",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-pku-20261226-pr2-ic2",
+      "official_profile_link_label": "北京大学集成电路学院院士风采页"
+    },
+    {
+      "person_id": "pku-wangyangyuan",
+      "name": "王阳元",
+      "school_id": "pku",
+      "department_id": "pku-ic",
+      "organization_id": "pku-ic",
+      "department": "集成电路学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://ic.pku.edu.cn/szdw/ysfc/wyy1/index.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "pku-wangyangyuan-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/xxjs/200906/t20090624_1807734.html",
+          "event_id": "pku-wangyangyuan-education-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "北京大学",
+          "field": "物理系",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "start": null,
+          "end": "1958",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1958年北京大学物理系毕业（学士）；具体月份未披露。 1958年为本科毕业年份（1981年学位条例实施前），不推断授位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "pku-wangyangyuan-ic",
+          "source_url": "https://ic.pku.edu.cn/szdw/ysfc/wyy1/index.htm",
+          "institution": "北京大学集成电路学院",
+          "title": "教授",
+          "start": "1985",
+          "end": null,
+          "status": "source_reported",
+          "note": "学院院士风采页列示1958年至今在北京大学工作，1985年起任教授，曾任微电子学研究院院长、微电子学系主任；未独立认证2026年实时在任状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "pku-wangyangyuan-ic",
+          "url": "https://ic.pku.edu.cn/szdw/ysfc/wyy1/index.htm",
+          "title": "北京大学集成电路学院院士风采：王阳元",
+          "note": "列示北京大学物理系学士、1958年起工作经历、1995年当选中科院院士及研究领域（已排除办公地址与电话）。",
+          "source_type": "university_official",
+          "retrieved_at": "2026-12-24",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "pku-wangyangyuan-cas",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/xxjs/200906/t20090624_1807734.html",
+          "title": "中国科学院：王阳元（信息技术科学部）",
+          "note": "正式院士简介；1958年北京大学物理系毕业，1995年当选中国科学院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-24",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "代表性论文独立条目待补充。",
+        "未披露的求学起止月份不补造。",
+        "1958年北京大学本科毕业，未单独确认授位（degree_awarded 置空）。"
+      ],
+      "research_interests": [
+        "微电子学与固体电子学",
+        "新器件与新工艺",
+        "微机电系统（MEMS）"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "pku-wangyangyuan-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/xxjs/200906/t20090624_1807734.html",
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "1995",
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "已核公开学历、院士荣誉及部分职业资料；论文待补。",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-pku-20261226-pr2-ic2",
+      "official_profile_link_label": "北京大学集成电路学院院士风采页"
+    }
+  ],
+  "revisions": []
+}

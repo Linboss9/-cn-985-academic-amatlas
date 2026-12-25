@@ -1,0 +1,651 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-fdu-20261226-pr3-4",
+  "school_id": "fdu",
+  "retrieved_at": "2026-12-26",
+  "base_commit": "bd31098e79687138e976d204dab146fefd6331eb",
+  "selection": "迁移 PR #3：复旦大学4位两院院士档案（陶瑞宝已标注退休状态）",
+  "metrics": {
+    "minutes": 30,
+    "discovered": 4,
+    "reviewed": 4,
+    "pending": 0
+  },
+  "org_units": [
+    {
+      "id": "fdu-aos",
+      "name": "大气与海洋科学系",
+      "type": "department",
+      "school_id": "fdu",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://aos.fudan.edu.cn/50/3b/c14808a151611/page.htm"
+    },
+    {
+      "id": "fdu-macromol",
+      "name": "高分子科学系",
+      "type": "department",
+      "school_id": "fdu",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://library.fudan.edu.cn/e6/b1/c42723a517809/page.htm"
+    },
+    {
+      "id": "fdu-physics",
+      "name": "物理学系",
+      "type": "department",
+      "school_id": "fdu",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://phys.fudan.edu.cn/f7/51/c7605a63313/page.htm"
+    }
+  ],
+  "people": [
+    {
+      "person_id": "fdu-zhangrenhe",
+      "name": "张人禾",
+      "school_id": "fdu",
+      "department_id": "fdu-aos",
+      "organization_id": "fdu-aos",
+      "department": "大气与海洋科学系",
+      "campus_ids": [],
+      "campus": "",
+      "official_url": "https://aos.fudan.edu.cn/50/3b/c14808a151611/page.htm",
+      "listed_role": "院士 / 教授",
+      "listed_title": "特聘教授、大气科学研究院院长",
+      "education": [
+        {
+          "source_id": "src-fdu-zhangrenhe",
+          "source_url": "https://aos.fudan.edu.cn/50/3b/c14808a151611/page.htm",
+          "event_id": "fdu-zhangrenhe-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "兰州大学",
+          "field": "气象",
+          "degree_awarded": true,
+          "degree_awarded_date": "1982",
+          "degree_awarding_institution": "兰州大学",
+          "degree_award_source_url": "https://aos.fudan.edu.cn/50/3b/c14808a151611/page.htm",
+          "start": null,
+          "end": "1982",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "mainland",
+          "continent": "亚洲",
+          "continent_code": "AS",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "院系主页原文：1982年在兰州大学地理系气象专业获学士学位。"
+        },
+        {
+          "source_id": "src-fdu-zhangrenhe",
+          "source_url": "https://aos.fudan.edu.cn/50/3b/c14808a151611/page.htm",
+          "event_id": "fdu-zhangrenhe-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "中国科学院大气物理研究所",
+          "field": "气象学",
+          "degree_awarded": true,
+          "degree_awarded_date": "1987",
+          "degree_awarding_institution": "中国科学院大气物理研究所",
+          "degree_award_source_url": "https://aos.fudan.edu.cn/50/3b/c14808a151611/page.htm",
+          "start": null,
+          "end": "1987",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "mainland",
+          "continent": "亚洲",
+          "continent_code": "AS",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "院系主页原文：1987年和1991年在中国科学院大气物理研究所分别获得硕士和博士学位。"
+        },
+        {
+          "source_id": "src-cas-zhangrenhe",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/dxb/201512/t20151224_4502643.html",
+          "event_id": "fdu-zhangrenhe-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "中国科学院大气物理研究所",
+          "field": "气象学",
+          "degree_awarded": true,
+          "degree_awarded_date": "1991",
+          "degree_awarding_institution": "中国科学院大气物理研究所",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/dxb/201512/t20151224_4502643.html",
+          "start": null,
+          "end": "1991",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "mainland",
+          "continent": "亚洲",
+          "continent_code": "AS",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "院系主页及中科院院士简介均记载1991年获中国科学院大气物理研究所博士学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "organization": "复旦大学大气与海洋科学系",
+          "role": "特聘教授、博士生导师、大气科学研究院院长",
+          "start": "2016",
+          "end": null,
+          "status": "current",
+          "source_id": "src-fdu-zhangrenhe",
+          "source_url": "https://aos.fudan.edu.cn/50/3b/c14808a151611/page.htm",
+          "note": "院系主页载2016年起任职"
+        },
+        {
+          "organization": "中国气象科学研究院",
+          "role": "院长、研究员",
+          "start": "2001",
+          "end": "2012",
+          "status": "historical",
+          "source_id": "src-fdu-zhangrenhe",
+          "source_url": "https://aos.fudan.edu.cn/50/3b/c14808a151611/page.htm",
+          "note": ""
+        },
+        {
+          "organization": "中国科学院大气物理研究所",
+          "role": "副所长",
+          "start": "1999",
+          "end": "2001",
+          "status": "historical",
+          "source_id": "src-fdu-zhangrenhe",
+          "source_url": "https://aos.fudan.edu.cn/50/3b/c14808a151611/page.htm",
+          "note": ""
+        },
+        {
+          "organization": "中国科学院大气物理研究所",
+          "role": "研究员",
+          "start": "1995",
+          "end": "2001",
+          "status": "historical",
+          "source_id": "src-fdu-zhangrenhe",
+          "source_url": "https://aos.fudan.edu.cn/50/3b/c14808a151611/page.htm",
+          "note": ""
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "src-fdu-zhangrenhe",
+          "url": "https://aos.fudan.edu.cn/50/3b/c14808a151611/page.htm",
+          "title": "张人禾 - 复旦大学大气与海洋科学系",
+          "note": "院系官方教师主页正文已全文读取。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "src-cas-zhangrenhe",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/dxb/201512/t20151224_4502643.html",
+          "title": "张人禾 - 中国科学院学部与院士（地学部）",
+          "note": "中国科学院学部官方院士简介正文已全文读取。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "国家杰出青年科学基金获批年份未见于院系主页正文，暂记为 null。",
+        "代表性论文清单及学术师承关系未见于本轮全文读取的官方页面。"
+      ],
+      "research_interests": [
+        "气候动力学",
+        "热带大尺度海气相互作用",
+        "亚洲季风",
+        "青藏高原气象学"
+      ],
+      "academic_honors": [
+        {
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2015",
+          "verification_status": "verified_award",
+          "source_id": "src-cas-zhangrenhe",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/dxb/201512/t20151224_4502643.html",
+          "note": "2015年当选中国科学院地学部院士"
+        },
+        {
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金",
+          "year": null,
+          "verification_status": "verified_award",
+          "source_id": "src-fdu-zhangrenhe",
+          "source_url": "https://aos.fudan.edu.cn/50/3b/c14808a151611/page.htm",
+          "note": "院系主页记载主持过国家杰出青年基金，获批年份待核验"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "双源核验（高校官网 + 中国科学院院士库）",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-fdu-20261226-pr3-4"
+    },
+    {
+      "person_id": "fdu-jiangming",
+      "name": "江明",
+      "school_id": "fdu",
+      "department_id": "fdu-macromol",
+      "organization_id": "fdu-macromol",
+      "department": "高分子科学系",
+      "campus_ids": [],
+      "campus": "",
+      "official_url": "https://polymer.fudan.edu.cn/_s780/e5/fc/c31403a386556/page.psp",
+      "listed_role": "院士 / 教授",
+      "listed_title": "教授（退休）",
+      "education": [
+        {
+          "source_id": "src-cas-jiangming",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/hxb/200906/t20090624_1802246.html",
+          "event_id": "fdu-jiangming-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "复旦大学",
+          "field": "化学",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "start": null,
+          "end": "1960",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "mainland",
+          "continent": "亚洲",
+          "continent_code": "AS",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "院系主页与中科院院士简介均仅记载“1960年毕业于复旦大学化学系”，1981年前无学位制，按 undergraduate_study 处理。"
+        }
+      ],
+      "appointments": [
+        {
+          "organization": "复旦大学高分子科学系",
+          "role": "教授（2018年退休）",
+          "start": "1960",
+          "end": "2018",
+          "status": "historical",
+          "source_id": "src-fdu-jiangming",
+          "source_url": "https://polymer.fudan.edu.cn/_s780/e5/fc/c31403a386556/page.psp",
+          "note": "院系主页载1960年毕业后留校任教，2018年退休"
+        },
+        {
+          "organization": "复旦大学聚合物分子工程国家重点实验室",
+          "role": "学术委员会主任",
+          "start": null,
+          "end": null,
+          "status": "historical",
+          "source_id": "src-fdu-jiangming",
+          "source_url": "https://polymer.fudan.edu.cn/_s780/e5/fc/c31403a386556/page.psp",
+          "note": "院系主页记载曾任"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "src-fdu-jiangming",
+          "url": "https://polymer.fudan.edu.cn/_s780/e5/fc/c31403a386556/page.psp",
+          "title": "江明院士 - 复旦大学高分子科学系",
+          "note": "院系官方院士简介正文已全文读取。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "src-cas-jiangming",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/hxb/200906/t20090624_1802246.html",
+          "title": "江明 - 中国科学院学部与院士（化学部）",
+          "note": "中国科学院学部官方院士简介正文已全文读取。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "1960年复旦大学化学系毕业属1981年学位制度实施前，无授位信息。",
+        "代表性论文清单及学术师承关系未见于本轮全文读取的官方页面。"
+      ],
+      "research_interests": [
+        "高分子物理化学",
+        "高分子间相互作用与多尺度相结构",
+        "大分子自组装"
+      ],
+      "academic_honors": [
+        {
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2005",
+          "verification_status": "verified_award",
+          "source_id": "src-cas-jiangming",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/hxb/200906/t20090624_1802246.html",
+          "note": "2005年当选中国科学院化学部院士"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "双源核验（高校官网 + 中国科学院院士库）",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-fdu-20261226-pr3-4"
+    },
+    {
+      "person_id": "fdu-yangyuliang",
+      "name": "杨玉良",
+      "school_id": "fdu",
+      "department_id": "fdu-macromol",
+      "organization_id": "fdu-macromol",
+      "department": "高分子科学系",
+      "campus_ids": [],
+      "campus": "",
+      "official_url": "https://library.fudan.edu.cn/e6/b1/c42723a517809/page.htm",
+      "listed_role": "院士 / 教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "src-cas-yangyuliang",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/hxb/200906/t20090624_1802082.html",
+          "event_id": "fdu-yangyuliang-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "复旦大学",
+          "field": "高分子化学与物理",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "start": null,
+          "end": "1977",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "mainland",
+          "continent": "亚洲",
+          "continent_code": "AS",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "两源均仅记载“1977年毕业于复旦大学化学系”，1981年前无学位制，按 undergraduate_study 处理。"
+        },
+        {
+          "source_id": "src-cas-yangyuliang",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/hxb/200906/t20090624_1802082.html",
+          "event_id": "fdu-yangyuliang-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "复旦大学",
+          "field": "高分子化学与物理",
+          "degree_awarded": true,
+          "degree_awarded_date": "1984",
+          "degree_awarding_institution": "复旦大学",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/hxb/200906/t20090624_1802082.html",
+          "start": null,
+          "end": "1984",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "mainland",
+          "continent": "亚洲",
+          "continent_code": "AS",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "复旦图书馆及中科院院士简介均记载1984年于复旦大学材料科学系获博士学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "organization": "复旦大学",
+          "role": "校长",
+          "start": "2009",
+          "end": "2014",
+          "status": "historical",
+          "source_id": "src-fdu-yangyuliang",
+          "source_url": "https://library.fudan.edu.cn/e6/b1/c42723a517809/page.htm",
+          "note": "复旦大学图书馆简介载2009-2014年任复旦大学校长"
+        }
+      ],
+      "mentors": [],
+      "publications": [
+        {
+          "title": "高分子科学中的Monte Carlo方法",
+          "venue": "复旦大学出版社",
+          "year": "1993",
+          "authors": "杨玉良, 张红东",
+          "source_id": "src-fdu-yangyuliang",
+          "source_url": "https://library.fudan.edu.cn/e6/b1/c42723a517809/page.htm"
+        },
+        {
+          "title": "高分子物理",
+          "venue": "化学工业出版社",
+          "year": "2001",
+          "authors": "杨玉良, 胡汉杰主编",
+          "source_id": "src-fdu-yangyuliang",
+          "source_url": "https://library.fudan.edu.cn/e6/b1/c42723a517809/page.htm"
+        }
+      ],
+      "sources": [
+        {
+          "id": "src-fdu-yangyuliang",
+          "url": "https://library.fudan.edu.cn/e6/b1/c42723a517809/page.htm",
+          "title": "杨玉良 - 复旦大学图书馆",
+          "note": "复旦大学图书馆官方学者简介（更新于2023-11-23）正文已全文读取。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "src-cas-yangyuliang",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/hxb/200906/t20090624_1802082.html",
+          "title": "杨玉良 - 中国科学院学部与院士（化学部）",
+          "note": "中国科学院学部官方院士简介正文已全文读取。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "1977年复旦大学化学系毕业属1981年学位制度实施前，无授位信息。",
+        "学术师承关系未见于本轮全文读取的官方页面。"
+      ],
+      "research_interests": [
+        "高分子凝聚态物理",
+        "高分子化学与物理"
+      ],
+      "academic_honors": [
+        {
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2003",
+          "verification_status": "verified_award",
+          "source_id": "src-cas-yangyuliang",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/hxb/200906/t20090624_1802082.html",
+          "note": "2003年当选中国科学院化学部院士"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "双源核验（高校官网 + 中国科学院院士库）",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-fdu-20261226-pr3-4"
+    },
+    {
+      "person_id": "fdu-taoruibao",
+      "name": "陶瑞宝",
+      "school_id": "fdu",
+      "department_id": "fdu-physics",
+      "organization_id": "fdu-physics",
+      "department": "物理学系",
+      "campus_ids": [],
+      "campus": "",
+      "official_url": "https://phys.fudan.edu.cn/f7/51/c7605a63313/page.htm",
+      "listed_role": "院士 / 教授（已退休）",
+      "listed_title": "教授（退休）",
+      "education": [
+        {
+          "source_id": "src-fdu-taoruibao",
+          "source_url": "https://phys.fudan.edu.cn/f7/51/c7605a63313/page.htm",
+          "event_id": "fdu-taoruibao-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "复旦大学",
+          "field": "物理学",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "start": "1955",
+          "end": "1960",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "mainland",
+          "continent": "亚洲",
+          "continent_code": "AS",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "1955-1960 复旦大学物理系毕业，属1981年学位制度实施前，按 undergraduate_study 处理。"
+        },
+        {
+          "source_id": "src-fdu-taoruibao",
+          "source_url": "https://phys.fudan.edu.cn/f7/51/c7605a63313/page.htm",
+          "event_id": "fdu-taoruibao-edu-2",
+          "event_kind": "graduate_study",
+          "degree": null,
+          "institution": "复旦大学",
+          "field": "理论物理",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "start": "1960",
+          "end": "1964",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "mainland",
+          "continent": "亚洲",
+          "continent_code": "AS",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "复旦物理系主页载“1960-1964 复旦大学物理系理论物理研究生毕业”；中科院院士简介写为“1964年于复旦大学获硕士学位”，因属1981年前培养阶段且两源表述不一，按 graduate_study 处理并在 unknowns 记录差异。"
+        }
+      ],
+      "appointments": [
+        {
+          "organization": "复旦大学物理学系",
+          "role": "教授、博导（已退休）",
+          "start": "1984",
+          "end": "2018",
+          "status": "historical",
+          "source_id": "src-fdu-taoruibao",
+          "source_url": "https://phys.fudan.edu.cn/f7/51/c7605a63313/page.htm",
+          "note": "院系主页载1984-2018年任教授、博导"
+        },
+        {
+          "organization": "复旦大学物理学系",
+          "role": "系主任",
+          "start": "1988",
+          "end": "1989",
+          "status": "historical",
+          "source_id": "src-fdu-taoruibao",
+          "source_url": "https://phys.fudan.edu.cn/f7/51/c7605a63313/page.htm",
+          "note": ""
+        },
+        {
+          "organization": "复旦大学量子调控研究中心",
+          "role": "主任",
+          "start": "2005",
+          "end": "2009",
+          "status": "historical",
+          "source_id": "src-fdu-taoruibao",
+          "source_url": "https://phys.fudan.edu.cn/f7/51/c7605a63313/page.htm",
+          "note": ""
+        }
+      ],
+      "mentors": [],
+      "publications": [
+        {
+          "title": "Nematic-Isotropic Phase Transition: An Extended Mean Field Theory",
+          "venue": "Physical Review Letters",
+          "year": "1993",
+          "authors": "Tao RB, Sheng P and Lin ZF",
+          "source_id": "src-fdu-taoruibao",
+          "source_url": "https://phys.fudan.edu.cn/f7/51/c7605a63313/page.htm"
+        },
+        {
+          "title": "First-principle Fourier Approach for the Calculation of Effective Dielectric Constant for Periodic Composites",
+          "venue": "Physical Review B",
+          "year": "1990",
+          "authors": "Tao RB, Chen Z and Sheng P",
+          "source_id": "src-fdu-taoruibao",
+          "source_url": "https://phys.fudan.edu.cn/f7/51/c7605a63313/page.htm"
+        },
+        {
+          "title": "Schwinger-Boson approach to the two-dimensional antiferromagnetic Heisenberg Model beyond the mean-field approximation",
+          "venue": "Physical Review B",
+          "year": "2000",
+          "authors": "Wang F, Tao RB",
+          "source_id": "src-fdu-taoruibao",
+          "source_url": "https://phys.fudan.edu.cn/f7/51/c7605a63313/page.htm"
+        }
+      ],
+      "sources": [
+        {
+          "id": "src-fdu-taoruibao",
+          "url": "https://phys.fudan.edu.cn/f7/51/c7605a63313/page.htm",
+          "title": "陶瑞宝 - 复旦大学物理学系",
+          "note": "院系官方教师主页正文已全文读取。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "src-cas-taoruibao",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1792014.html",
+          "title": "陶瑞宝 - 中国科学院学部与院士（数学物理学部）",
+          "note": "中国科学院学部官方院士简介正文已全文读取。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "1964年研究生阶段两源表述不一：复旦物理系主页载“研究生毕业”，中科院院士简介写“获硕士学位”，因属1981年学位制度实施前，暂按 graduate_study 留空学位字段。",
+        "学术师承关系未见于本轮全文读取的官方页面。",
+        "复旦物理学系官网明示已退休。"
+      ],
+      "research_interests": [
+        "统计物理",
+        "凝聚态理论",
+        "凝聚态物理对称性理论",
+        "量子系统演化与调控"
+      ],
+      "academic_honors": [
+        {
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2003",
+          "verification_status": "verified_award",
+          "source_id": "src-cas-taoruibao",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1792014.html",
+          "note": "2003年当选中国科学院数学物理学部院士"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "双源核验（高校官网 + 中国科学院院士库）",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-fdu-20261226-pr3-4"
+    }
+  ],
+  "revisions": []
+}

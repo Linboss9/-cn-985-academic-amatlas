@@ -1,0 +1,852 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-pku-20261226-pr3-5",
+  "school_id": "pku",
+  "retrieved_at": "2026-12-26",
+  "base_commit": "bd31098e79687138e976d204dab146fefd6331eb",
+  "selection": "迁移 PR #3：北京大学5位院士档案（补入杨芙清1955本科毕业事件；高松/欧阳颀因跨校现职归属冲突暂缓协调）",
+  "metrics": {
+    "minutes": 30,
+    "discovered": 7,
+    "reviewed": 5,
+    "pending": 2
+  },
+  "org_units": [
+    {
+      "id": "pku-physics",
+      "name": "物理学院",
+      "type": "school",
+      "school_id": "pku",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://cqb.pku.edu.cn/info/1002/1829.htm"
+    },
+    {
+      "id": "pku-chemistry",
+      "name": "化学与分子工程学院",
+      "type": "school",
+      "school_id": "pku",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://www.pku.edu.cn/detail/406.html"
+    },
+    {
+      "id": "pku-cs",
+      "name": "计算机学院",
+      "type": "school",
+      "school_id": "pku",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://www.pku.edu.cn/detail/421.html"
+    }
+  ],
+  "people": [
+    {
+      "person_id": "pku-gongqihuang",
+      "name": "龚旗煌",
+      "school_id": "pku",
+      "department_id": "pku-physics",
+      "organization_id": "pku-physics",
+      "department": "物理学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "http://faculty.pku.edu.cn/~UbyAJn/zh_CN/index.htm",
+      "listed_role": "博雅讲席教授、人工微结构和介观物理国家重点实验室学术委员会主任",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "pku-gongqihuang-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/xxjs/201312/t20131219_4002031.html",
+          "event_id": "pku-gongqihuang-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "北京大学",
+          "field": "物理",
+          "degree_awarded": true,
+          "degree_awarded_date": "1983",
+          "degree_awarding_institution": "北京大学",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/xxjs/201312/t20131219_4002031.html",
+          "start": "1979",
+          "end": "1983",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "CAS 简介明确记载 1983 年获得北京大学学士学位；北大主页记载 1979-1983 本科学习。"
+        },
+        {
+          "source_id": "pku-gongqihuang-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/xxjs/201312/t20131219_4002031.html",
+          "event_id": "pku-gongqihuang-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "北京大学",
+          "field": "物理",
+          "degree_awarded": true,
+          "degree_awarded_date": "1989",
+          "degree_awarding_institution": "北京大学",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/xxjs/201312/t20131219_4002031.html",
+          "start": "1983",
+          "end": "1989",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "CAS 简介明确记载 1989 年获得北京大学博士学位（中英联合培养）。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "pku-gongqihuang-faculty",
+          "source_url": "http://faculty.pku.edu.cn/~UbyAJn/zh_CN/index.htm",
+          "event_id": "pku-gongqihuang-app-1",
+          "institution": "北京大学",
+          "title": "博雅讲席教授、人工微结构和介观物理国家重点实验室学术委员会主任",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方主页当前头衔。"
+        },
+        {
+          "source_id": "pku-gongqihuang-faculty",
+          "source_url": "http://faculty.pku.edu.cn/~UbyAJn/zh_CN/index.htm",
+          "event_id": "pku-gongqihuang-app-2",
+          "institution": "北京大学",
+          "title": "校长、党委副书记",
+          "start": "2022-06",
+          "end": "2026-05",
+          "status": "historical",
+          "note": "主页工作经历明确标注任期 2022年06月至2026年5月，并注明曾任北京大学校长。"
+        },
+        {
+          "source_id": "pku-gongqihuang-faculty",
+          "source_url": "http://faculty.pku.edu.cn/~UbyAJn/zh_CN/index.htm",
+          "event_id": "pku-gongqihuang-app-3",
+          "institution": "北京大学",
+          "title": "党委常委、常务副校长",
+          "start": "2019-12",
+          "end": "2022-05",
+          "status": "historical",
+          "note": "官方主页工作经历。"
+        },
+        {
+          "source_id": "pku-gongqihuang-faculty",
+          "source_url": "http://faculty.pku.edu.cn/~UbyAJn/zh_CN/index.htm",
+          "event_id": "pku-gongqihuang-app-4",
+          "institution": "北京大学",
+          "title": "党委常委、副校长",
+          "start": "2017-07",
+          "end": "2019-12",
+          "status": "historical",
+          "note": "官方主页工作经历。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "pku-gongqihuang-faculty",
+          "url": "http://faculty.pku.edu.cn/~UbyAJn/zh_CN/index.htm",
+          "title": "龚旗煌中文主页 - 北京大学",
+          "note": "记载教育、历任校长/副校长任期、教育部长江学者特聘教授与研究方向。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "pku-gongqihuang-cas",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/xxjs/201312/t20131219_4002031.html",
+          "title": "龚旗煌 - 中国科学院学部与院士（信息技术科学部）",
+          "note": "明确1983年学士学位、1989年博士学位及2013年当选院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "教育部长江学者特聘教授的获聘年份未在已读官方主页披露。",
+        "暂未从已读官方页面核实国家杰青状态与导师信息。",
+        "代表论文题录待后续独立核验补录。"
+      ],
+      "research_interests": [
+        "非线性光学及超快光子学",
+        "极端光学与信息光子学"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "pku-gongqihuang-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/xxjs/201312/t20131219_4002031.html",
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2013",
+          "verification_status": "verified_award"
+        },
+        {
+          "source_id": "pku-gongqihuang-faculty",
+          "source_url": "http://faculty.pku.edu.cn/~UbyAJn/zh_CN/index.htm",
+          "kind": "changjiang",
+          "label": "长江学者特聘教授",
+          "year": null,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "公开教育、荣誉与职业履历部分核验。",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-pku-20261226-pr3-5"
+    },
+    {
+      "person_id": "pku-xiexincheng",
+      "name": "谢心澄",
+      "school_id": "pku",
+      "department_id": "pku-icqm",
+      "organization_id": "pku-icqm",
+      "department": "International Center for Quantum Materials",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://icqm.pku.edu.cn/rydw/jzyg/50154icqm236919.htm",
+      "listed_role": "讲席教授",
+      "listed_title": "讲席教授",
+      "education": [
+        {
+          "source_id": "pku-xiexincheng-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201512/t20151224_4502111.html",
+          "event_id": "pku-xiexincheng-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "中国科学技术大学",
+          "field": "近代物理",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "start": null,
+          "end": "1982",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "CAS 简介与 ICQM 主页均仅说明 1982 年毕业，未明确学士授位。"
+        },
+        {
+          "source_id": "pku-xiexincheng-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201512/t20151224_4502111.html",
+          "event_id": "pku-xiexincheng-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "美国马里兰大学",
+          "field": null,
+          "degree_awarded": true,
+          "degree_awarded_date": "1988",
+          "degree_awarding_institution": "美国马里兰大学",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201512/t20151224_4502111.html",
+          "start": null,
+          "end": "1988",
+          "country": "美国",
+          "region": "overseas",
+          "source_region": "海外",
+          "continent": "北美洲",
+          "continent_code": "north_america",
+          "institution_985": "no",
+          "classification_source": null,
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "CAS 简介明确记载 1988 年于美国马里兰大学获博士学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "pku-xiexincheng-icqm",
+          "source_url": "https://icqm.pku.edu.cn/rydw/jzyg/50154icqm236919.htm",
+          "event_id": "pku-xiexincheng-app-1",
+          "institution": "北京大学",
+          "title": "讲席教授（物理学院/量子材料科学中心）",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "ICQM 官方教职员工主页。"
+        },
+        {
+          "source_id": "pku-xiexincheng-icqm",
+          "source_url": "https://icqm.pku.edu.cn/rydw/jzyg/50154icqm236919.htm",
+          "event_id": "pku-xiexincheng-app-2",
+          "institution": "北京大学",
+          "title": "量子材料科学中心创始主任、物理学院院长",
+          "start": null,
+          "end": null,
+          "status": "historical",
+          "note": "官方主页记述为曾任职务。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "pku-xiexincheng-icqm",
+          "url": "https://icqm.pku.edu.cn/rydw/jzyg/50154icqm236919.htm",
+          "title": "谢心澄 - ICQM PKU（北京大学）",
+          "note": "官方教职员工页面，记载任职经历与研究方向。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "pku-xiexincheng-cas",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201512/t20151224_4502111.html",
+          "title": "谢心澄 - 中国科学院学部与院士（数学物理学部）",
+          "note": "记载1982年毕业、1988年获博士学位及2015年当选院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "1982年中国科学技术大学本科来源仅写毕业，未确认授位证据。",
+        "导师信息、代表论文题录及国家杰青/长江学者状态待核实。"
+      ],
+      "research_interests": [
+        "量子霍尔效应",
+        "电荷及自旋输运",
+        "低维量子体系",
+        "相关联电子系统"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "pku-xiexincheng-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201512/t20151224_4502111.html",
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2015",
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "公开教育、荣誉与职业履历部分核验。",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-pku-20261226-pr3-5"
+    },
+    {
+      "person_id": "pku-wangenge",
+      "name": "王恩哥",
+      "school_id": "pku",
+      "department_id": "pku-physics",
+      "organization_id": "pku-physics",
+      "department": "物理学院",
+      "campus_ids": [],
+      "campus": "",
+      "official_url": "http://scholar.pku.edu.cn/egwang/home",
+      "listed_role": "院士 / 教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "src-cas-wangenge",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1792007.html",
+          "event_id": "pku-wangenge-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "辽宁大学",
+          "field": "理论物理",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "start": "1978",
+          "end": "1982",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "mainland",
+          "continent": "亚洲",
+          "continent_code": "AS",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "中科院院士简介原文仅记载“1982年毕业于辽宁大学物理系理论物理专业”，未明言授位，按 undergraduate_study 处理。"
+        },
+        {
+          "source_id": "src-cas-wangenge",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1792007.html",
+          "event_id": "pku-wangenge-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "辽宁大学",
+          "field": "物理学",
+          "degree_awarded": true,
+          "degree_awarded_date": "1985",
+          "degree_awarding_institution": "辽宁大学",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1792007.html",
+          "start": null,
+          "end": "1985",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "mainland",
+          "continent": "亚洲",
+          "continent_code": "AS",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "中科院院士简介原文：1985年在该校获硕士学位。"
+        },
+        {
+          "source_id": "src-cas-wangenge",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1792007.html",
+          "event_id": "pku-wangenge-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "北京大学",
+          "field": "物理学",
+          "degree_awarded": true,
+          "degree_awarded_date": "1990",
+          "degree_awarding_institution": "北京大学",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1792007.html",
+          "start": "1987",
+          "end": "1990",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "mainland",
+          "continent": "亚洲",
+          "continent_code": "AS",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "中科院院士简介原文：1990年于北京大学获博士学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "organization": "北京大学物理学院",
+          "role": "教授、博士生导师",
+          "start": "2009",
+          "end": null,
+          "status": "current",
+          "source_id": "src-pku-wangenge",
+          "source_url": "http://scholar.pku.edu.cn/egwang/home",
+          "note": ""
+        },
+        {
+          "organization": "北京大学",
+          "role": "校长",
+          "start": "2013-03",
+          "end": null,
+          "status": "historical_or_unconfirmed_current",
+          "source_id": "src-pku-wangenge",
+          "source_url": "http://scholar.pku.edu.cn/egwang/home",
+          "note": "学者主页仅载2013年3月起任校长，未更新卸任时间"
+        },
+        {
+          "organization": "北京大学",
+          "role": "常务副校长",
+          "start": "2012-06",
+          "end": "2013-03",
+          "status": "historical",
+          "source_id": "src-pku-wangenge",
+          "source_url": "http://scholar.pku.edu.cn/egwang/home",
+          "note": ""
+        },
+        {
+          "organization": "北京大学",
+          "role": "党委常委、副校长、教务长",
+          "start": "2011-05",
+          "end": "2012-06",
+          "status": "historical",
+          "source_id": "src-pku-wangenge",
+          "source_url": "http://scholar.pku.edu.cn/egwang/home",
+          "note": ""
+        },
+        {
+          "organization": "北京大学物理学院",
+          "role": "院长",
+          "start": "2009",
+          "end": "2011",
+          "status": "historical",
+          "source_id": "src-pku-wangenge",
+          "source_url": "http://scholar.pku.edu.cn/egwang/home",
+          "note": ""
+        },
+        {
+          "organization": "中国科学院物理研究所",
+          "role": "所长",
+          "start": "1999",
+          "end": "2007",
+          "status": "historical",
+          "source_id": "src-pku-wangenge",
+          "source_url": "http://scholar.pku.edu.cn/egwang/home",
+          "note": ""
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "src-pku-wangenge",
+          "url": "http://scholar.pku.edu.cn/egwang/home",
+          "title": "王恩哥 - 北京大学学者主页",
+          "note": "北京大学学者主页正文已全文读取（页面偏旧，校领导任职已按历史/待核实口径标注）。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "src-cas-wangenge",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1792007.html",
+          "title": "王恩哥 - 中国科学院学部与院士（数学物理学部）",
+          "note": "中国科学院学部官方院士简介正文已全文读取。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "辽宁大学本科（1982）中科院简介仅记载毕业未明言授位，学位字段留空。",
+        "北京大学校长卸任时间及学术师承关系未见于本轮全文读取的官方页面，校领导职务已标为 historical_or_unconfirmed_current。",
+        "部分历史行政职务待对照最新官方领导名录核实，已标为 historical_or_unconfirmed_current。"
+      ],
+      "research_interests": [
+        "表面物理",
+        "凝聚态物理"
+      ],
+      "academic_honors": [
+        {
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2007",
+          "verification_status": "verified_award",
+          "source_id": "src-cas-wangenge",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1792007.html",
+          "note": "2007年当选中国科学院数学物理学部院士"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "双源核验（高校官网 + 中国科学院院士库）",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-pku-20261226-pr3-5"
+    },
+    {
+      "person_id": "pku-liuzhongfan",
+      "name": "刘忠范",
+      "school_id": "pku",
+      "department_id": "pku-chemistry",
+      "organization_id": "pku-chemistry",
+      "department": "化学与分子工程学院",
+      "campus_ids": [],
+      "campus": "",
+      "official_url": "https://www.pku.edu.cn/detail/406.html",
+      "listed_role": "院士 / 教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "src-cas-liuzhongfan",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/hxb/201112/t20111213_3412359.html",
+          "event_id": "pku-liuzhongfan-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "长春工业大学",
+          "field": "化学工程",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "start": null,
+          "end": "1983-08",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "mainland",
+          "continent": "亚洲",
+          "continent_code": "AS",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "中科院院士简介原文仅记载“1983年8月毕业于长春工业大学化学工程系”，未明言授位，按 undergraduate_study 处理。"
+        },
+        {
+          "source_id": "src-cas-liuzhongfan",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/hxb/201112/t20111213_3412359.html",
+          "event_id": "pku-liuzhongfan-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "日本横滨国立大学",
+          "field": "物理化学",
+          "degree_awarded": true,
+          "degree_awarded_date": "1987-04",
+          "degree_awarding_institution": "日本横滨国立大学",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/hxb/201112/t20111213_3412359.html",
+          "start": null,
+          "end": "1987-04",
+          "country": "日本",
+          "region": "overseas",
+          "source_region": "overseas",
+          "continent": "亚洲",
+          "continent_code": "AS",
+          "institution_985": "no",
+          "classification_source": null,
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "中科院院士简介原文：1987年4月获日本横滨国立大学硕士学位。"
+        },
+        {
+          "source_id": "src-cas-liuzhongfan",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/hxb/201112/t20111213_3412359.html",
+          "event_id": "pku-liuzhongfan-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "东京大学",
+          "field": "物理化学",
+          "degree_awarded": true,
+          "degree_awarded_date": "1990-04",
+          "degree_awarding_institution": "东京大学",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/hxb/201112/t20111213_3412359.html",
+          "start": null,
+          "end": "1990-04",
+          "country": "日本",
+          "region": "overseas",
+          "source_region": "overseas",
+          "continent": "亚洲",
+          "continent_code": "AS",
+          "institution_985": "no",
+          "classification_source": null,
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "中科院院士简介原文：1990年4月获东京大学博士学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "organization": "北京大学化学与分子工程学院",
+          "role": "教授",
+          "start": "1993",
+          "end": null,
+          "status": "current",
+          "source_id": "src-pku-liuzhongfan",
+          "source_url": "https://www.pku.edu.cn/detail/406.html",
+          "note": "北大官网载1993年回国任教于北京大学化学系"
+        },
+        {
+          "organization": "北京石墨烯研究院",
+          "role": "院长",
+          "start": null,
+          "end": null,
+          "status": "current",
+          "source_id": "src-pku-liuzhongfan",
+          "source_url": "https://www.pku.edu.cn/detail/406.html",
+          "note": "北大官网2025年3月更新页记载现任"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "src-pku-liuzhongfan",
+          "url": "https://www.pku.edu.cn/detail/406.html",
+          "title": "刘忠范 - 北京大学",
+          "note": "北京大学官方人物页（更新于2025年3月）正文已全文读取。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "src-cas-liuzhongfan",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/hxb/201112/t20111213_3412359.html",
+          "title": "刘忠范 - 中国科学院学部与院士（化学部）",
+          "note": "中国科学院学部官方院士简介正文已全文读取。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "长春工业大学化学工程系（1983）中科院简介仅记载毕业未明言授位，学位字段留空。",
+        "代表性论文清单及学术师承关系未见于本轮全文读取的官方页面。"
+      ],
+      "research_interests": [
+        "纳米碳材料",
+        "石墨烯",
+        "二维原子晶体材料",
+        "纳米化学"
+      ],
+      "academic_honors": [
+        {
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2011",
+          "verification_status": "verified_award",
+          "source_id": "src-cas-liuzhongfan",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/hxb/201112/t20111213_3412359.html",
+          "note": "2011年当选中国科学院化学部院士"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "双源核验（高校官网 + 中国科学院院士库）",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-pku-20261226-pr3-5"
+    },
+    {
+      "person_id": "pku-yangfuqing",
+      "name": "杨芙清",
+      "school_id": "pku",
+      "department_id": "pku-cs",
+      "organization_id": "pku-cs",
+      "department": "计算机学院",
+      "campus_ids": [],
+      "campus": "",
+      "official_url": "https://www.pku.edu.cn/detail/421.html",
+      "listed_role": "院士 / 教授",
+      "listed_title": "教授、计算机学院名誉院长",
+      "education": [
+        {
+          "source_id": "pku-yangfuqing-xsg-1955",
+          "source_url": "https://www.xsg.pku.edu.cn/heros/sciences/detail/1143.html",
+          "event_id": "pku-yangfuqing-edu-1955",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "北京大学",
+          "field": "数学力学系",
+          "start": null,
+          "end": "1955",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "原学校所在地。",
+          "note": "1955年本科毕业于北京大学数学力学系（1981年学位条例实施前，不推断授位）。"
+        },
+        {
+          "source_id": "src-cas-yangfuqing",
+          "source_url": "http://casad.cas.cn/ysxx2022/ysmd/xxjs/200906/t20090624_1807706.html",
+          "event_id": "pku-yangfuqing-edu-1",
+          "event_kind": "graduate_study",
+          "degree": null,
+          "institution": "北京大学",
+          "field": "数学力学",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "start": null,
+          "end": "1958",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "mainland",
+          "continent": "亚洲",
+          "continent_code": "AS",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予或就读机构所在地分类；历史985口径，不表示就读时已经入选；毕业不等于授位。",
+          "note": "两源均仅记载“1958年北京大学数力系研究生毕业”，属1981年学位制度实施前，按 graduate_study 处理。"
+        }
+      ],
+      "appointments": [
+        {
+          "organization": "北京大学计算机学院",
+          "role": "教授、名誉院长",
+          "start": null,
+          "end": null,
+          "status": "current",
+          "source_id": "src-pku-yangfuqing",
+          "source_url": "https://www.pku.edu.cn/detail/421.html",
+          "note": "北大官网2025年3月更新页记载现任名誉院长"
+        },
+        {
+          "organization": "北京大学软件与微电子学院",
+          "role": "理事长、名誉院长",
+          "start": null,
+          "end": null,
+          "status": "current",
+          "source_id": "src-pku-yangfuqing",
+          "source_url": "https://www.pku.edu.cn/detail/421.html",
+          "note": "北大官网2025年3月更新页记载现任"
+        },
+        {
+          "organization": "北京大学",
+          "role": "计算机科技系主任、软件工程国家工程研究中心主任、信息与工程科学部主任",
+          "start": null,
+          "end": null,
+          "status": "historical",
+          "source_id": "src-pku-yangfuqing",
+          "source_url": "https://www.pku.edu.cn/detail/421.html",
+          "note": "北大官网记载曾任"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "src-pku-yangfuqing",
+          "url": "https://www.pku.edu.cn/detail/421.html",
+          "title": "杨芙清 - 北京大学",
+          "note": "北京大学官方人物页（更新于2025年3月）正文已全文读取。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "src-cas-yangfuqing",
+          "url": "http://casad.cas.cn/ysxx2022/ysmd/xxjs/200906/t20090624_1807706.html",
+          "title": "杨芙清 - 中国科学院学部与院士（信息技术科学部）",
+          "note": "中国科学院学部官方院士简介正文已全文读取。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-25",
+          "evidence_status": "official_academy_biography_read"
+        },
+        {
+          "id": "pku-yangfuqing-xsg-1955",
+          "url": "https://www.xsg.pku.edu.cn/heros/sciences/detail/1143.html",
+          "title": "杨芙清 - 北京大学校史馆",
+          "note": "记载1955年北京大学数学力学系本科毕业。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "1958年北京大学数力系研究生毕业属1981年学位制度实施前，无授位信息。",
+        "本科教育经历、代表性论文清单及学术师承关系未见于本轮全文读取的官方页面。"
+      ],
+      "research_interests": [
+        "系统软件",
+        "软件工程",
+        "软件工业化生产技术与系统"
+      ],
+      "academic_honors": [
+        {
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "1991",
+          "verification_status": "verified_award",
+          "source_id": "src-cas-yangfuqing",
+          "source_url": "http://casad.cas.cn/ysxx2022/ysmd/xxjs/200906/t20090624_1807706.html",
+          "note": "1991年当选为中国科学院院士（学部委员）"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "双源核验（高校官网 + 中国科学院院士库）",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-pku-20261226-pr3-5"
+    }
+  ],
+  "revisions": []
+}
