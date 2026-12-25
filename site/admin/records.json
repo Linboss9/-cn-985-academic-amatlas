@@ -2496,6 +2496,444 @@
       "career_source": null,
       "notes": "仅公开职业履历；未明确授位机构留空。",
       "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "csu-anshi",
+      "school_id": "csu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "安实",
+      "role": "党委书记",
+      "role_date": null,
+      "role_date_type": "官网现任名录；任命日期未核",
+      "role_source": {
+        "title": "中南大学现任领导及个人职业简介",
+        "url": "https://www.csu.edu.cn/info/1081/10784.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [
+        {
+          "date": null,
+          "text": "曾任哈尔滨工业大学副校长、党委副书记、党委常务副书记。"
+        }
+      ],
+      "career_source": {
+        "title": "中南大学个人职业简介",
+        "url": "https://www.csu.edu.cn/info/1081/10784.htm"
+      },
+      "notes": "仅公开职业履历；未明确的学历机构及授位时间留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "csu-lijiancheng",
+      "school_id": "csu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "李建成",
+      "role": "校长、党委副书记",
+      "role_date": null,
+      "role_date_type": "官网现任名录；任命日期未核",
+      "role_source": {
+        "title": "中南大学现任领导及个人职业简介",
+        "url": "https://www.csu.edu.cn/info/1081/5102.htm"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "武汉测绘科技大学",
+          "field": null,
+          "date": "1987",
+          "note": null
+        },
+        {
+          "stage": "硕士",
+          "institution": "武汉测绘科技大学",
+          "field": null,
+          "date": "1990",
+          "note": null
+        },
+        {
+          "stage": "博士",
+          "institution": "武汉测绘科技大学",
+          "field": null,
+          "date": "1993",
+          "note": null
+        }
+      ],
+      "education_source": {
+        "title": "公开职业及学历来源",
+        "url": "https://gip.csu.edu.cn/info/1127/2884.htm"
+      },
+      "career": [
+        {
+          "date": null,
+          "text": "曾任武汉大学副校长。"
+        }
+      ],
+      "career_source": {
+        "title": "中南大学个人职业简介",
+        "url": "https://www.csu.edu.cn/info/1081/5102.htm"
+      },
+      "notes": "仅公开职业履历；未明确的学历机构及授位时间留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "csu-pengliwei",
+      "school_id": "csu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "彭立威",
+      "role": "党委副书记、纪委书记",
+      "role_date": null,
+      "role_date_type": "官网现任名录；任命日期未核",
+      "role_source": {
+        "title": "中南大学现任领导及个人职业简介",
+        "url": "https://www.csu.edu.cn/info/1081/4245.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [
+        {
+          "date": null,
+          "text": "曾任湖南师范大学校长办公室主任及湖南工程学院党委副书记。"
+        }
+      ],
+      "career_source": {
+        "title": "中南大学个人职业简介",
+        "url": "https://www.csu.edu.cn/info/1081/4245.htm"
+      },
+      "notes": "仅公开职业履历；未明确的学历机构及授位时间留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "csu-lijing-sheng",
+      "school_id": "csu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "李景升",
+      "role": "党委副书记",
+      "role_date": null,
+      "role_date_type": "官网现任名录；任命日期未核",
+      "role_source": {
+        "title": "中南大学现任领导及个人职业简介",
+        "url": "https://www.csu.edu.cn/info/1081/4250.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [
+        {
+          "date": null,
+          "text": "曾任中南大学学生工作部（处）负责人、党委组织部部长。"
+        }
+      ],
+      "career_source": {
+        "title": "中南大学个人职业简介",
+        "url": "https://www.csu.edu.cn/info/1081/4250.htm"
+      },
+      "notes": "仅公开职业履历；未明确的学历机构及授位时间留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "csu-fuganghua",
+      "school_id": "csu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "付刚华",
+      "role": "党委副书记",
+      "role_date": null,
+      "role_date_type": "官网现任名录；任命日期未核",
+      "role_source": {
+        "title": "中南大学现任领导及个人职业简介",
+        "url": "https://www.csu.edu.cn/info/1081/4241.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [
+        {
+          "date": null,
+          "text": "曾任本科生院副院长、学校办公室主任。"
+        }
+      ],
+      "career_source": {
+        "title": "中南大学个人职业简介",
+        "url": "https://www.csu.edu.cn/info/1081/4241.htm"
+      },
+      "notes": "仅公开职业履历；未明确的学历机构及授位时间留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "csu-chenxiang",
+      "school_id": "csu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "陈翔",
+      "role": "党委常委、常务副校长",
+      "role_date": null,
+      "role_date_type": "官网现任名录；任命日期未核",
+      "role_source": {
+        "title": "中南大学现任领导及个人职业简介",
+        "url": "https://www.csu.edu.cn/info/1081/4254.htm"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "湖南医科大学",
+          "field": "医学",
+          "date": "1993",
+          "note": null
+        },
+        {
+          "stage": "硕士",
+          "institution": "湖南医科大学",
+          "field": "医学",
+          "date": "1997",
+          "note": null
+        },
+        {
+          "stage": "博士",
+          "institution": "鹿儿岛大学",
+          "field": "医学",
+          "date": "2001",
+          "note": null
+        }
+      ],
+      "education_source": {
+        "title": "公开职业及学历来源",
+        "url": "https://xbyxb.csu.edu.cn/zh/article/doi/10.11817/j.issn.1672-7347.2024.240001/"
+      },
+      "career": [
+        {
+          "date": null,
+          "text": "曾任医院管理处处长、副校长。"
+        }
+      ],
+      "career_source": {
+        "title": "中南大学个人职业简介",
+        "url": "https://www.csu.edu.cn/info/1081/4254.htm"
+      },
+      "notes": "仅公开职业履历；未明确的学历机构及授位时间留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "csu-hejun",
+      "school_id": "csu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "何军",
+      "role": "党委常委、副校长",
+      "role_date": null,
+      "role_date_type": "官网现任名录；任命日期未核",
+      "role_source": {
+        "title": "中南大学现任领导及个人职业简介",
+        "url": "https://www.csu.edu.cn/info/1081/4240.htm"
+      },
+      "education": [
+        {
+          "stage": "博士",
+          "institution": "新加坡国立大学",
+          "field": null,
+          "date": null,
+          "note": null
+        }
+      ],
+      "education_source": {
+        "title": "公开职业及学历来源",
+        "url": "https://faculty.csu.edu.cn/hejun/zh_CN/index/23925/list/index.htm"
+      },
+      "career": [
+        {
+          "date": null,
+          "text": "曾任物理与电子学院院长、本科生院院长。"
+        }
+      ],
+      "career_source": {
+        "title": "中南大学个人职业简介",
+        "url": "https://www.csu.edu.cn/info/1081/4240.htm"
+      },
+      "notes": "仅公开职业履历；未明确的学历机构及授位时间留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "csu-hexuhui",
+      "school_id": "csu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "何旭辉",
+      "role": "党委常委、副校长",
+      "role_date": null,
+      "role_date_type": "官网现任名录；任命日期未核",
+      "role_source": {
+        "title": "中南大学现任领导及个人职业简介",
+        "url": "https://www.csu.edu.cn/info/1081/8236.htm"
+      },
+      "education": [
+        {
+          "stage": "博士",
+          "institution": "中南大学",
+          "field": "桥梁与隧道工程",
+          "date": "2004",
+          "note": null
+        }
+      ],
+      "education_source": {
+        "title": "公开职业及学历来源",
+        "url": "https://faculty.csu.edu.cn/Hexuhui/zh_CN/index/6224/list/index.htm"
+      },
+      "career": [
+        {
+          "date": null,
+          "text": "曾任土木工程学院院长、本科生院院长。"
+        }
+      ],
+      "career_source": {
+        "title": "中南大学个人职业简介",
+        "url": "https://www.csu.edu.cn/info/1081/8236.htm"
+      },
+      "notes": "仅公开职业履历；未明确的学历机构及授位时间留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "csu-jiaoyong",
+      "school_id": "csu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "焦勇",
+      "role": "党委常委、副校长",
+      "role_date": null,
+      "role_date_type": "官网现任名录；任命日期未核",
+      "role_source": {
+        "title": "中南大学现任领导及个人职业简介",
+        "url": "https://www.csu.edu.cn/info/1081/9916.htm"
+      },
+      "education": [
+        {
+          "stage": "博士",
+          "institution": "武汉大学",
+          "field": "理学",
+          "date": null,
+          "note": "官网明确双博士之一，授位日期待核。"
+        },
+        {
+          "stage": "博士",
+          "institution": "弗朗什孔泰大学",
+          "field": "理学",
+          "date": null,
+          "note": "官网明确双博士之一，授位日期待核。"
+        }
+      ],
+      "education_source": {
+        "title": "公开职业及学历来源",
+        "url": "https://faculty.csu.edu.cn/jiaoyong/zh_CN/index.htm"
+      },
+      "career": [
+        {
+          "date": null,
+          "text": "曾任数学与统计学院院长、发展规划与学科建设处处长、本科生院院长。"
+        }
+      ],
+      "career_source": {
+        "title": "中南大学个人职业简介",
+        "url": "https://www.csu.edu.cn/info/1081/9916.htm"
+      },
+      "notes": "仅公开职业履历；未明确的学历机构及授位时间留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "csu-lizhihong",
+      "school_id": "csu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "黎志宏",
+      "role": "党委常委、副校长",
+      "role_date": null,
+      "role_date_type": "官网现任名录；任命日期未核",
+      "role_source": {
+        "title": "中南大学现任领导及个人职业简介",
+        "url": "https://www.csu.edu.cn/info/1081/4243.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [
+        {
+          "date": null,
+          "text": "曾任医院管理处处长、湘雅医学院党委书记、湘雅二医院院长。"
+        }
+      ],
+      "career_source": {
+        "title": "中南大学个人职业简介",
+        "url": "https://www.csu.edu.cn/info/1081/4243.htm"
+      },
+      "notes": "仅公开职业履历；未明确的学历机构及授位时间留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "csu-lvben",
+      "school_id": "csu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "吕奔",
+      "role": "党委常委、副校长",
+      "role_date": null,
+      "role_date_type": "官网现任名录；任命日期未核",
+      "role_source": {
+        "title": "中南大学现任领导及个人职业简介",
+        "url": "https://www.csu.edu.cn/info/1081/10537.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [
+        {
+          "date": null,
+          "text": "曾任医院管理处处长。"
+        }
+      ],
+      "career_source": {
+        "title": "中南大学个人职业简介",
+        "url": "https://www.csu.edu.cn/info/1081/10537.htm"
+      },
+      "notes": "仅公开职业履历；未明确的学历机构及授位时间留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "csu-yanhongjie",
+      "school_id": "csu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "闫红杰",
+      "role": "党委常委、副校长",
+      "role_date": null,
+      "role_date_type": "官网现任名录；任命日期未核",
+      "role_source": {
+        "title": "中南大学现任领导及个人职业简介",
+        "url": "https://www.csu.edu.cn/info/1081/110316.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [
+        {
+          "date": null,
+          "text": "曾任资产与实验室管理处处长。"
+        }
+      ],
+      "career_source": {
+        "title": "中南大学个人职业简介",
+        "url": "https://www.csu.edu.cn/info/1081/110316.htm"
+      },
+      "notes": "仅公开职业履历；未明确的学历机构及授位时间留空。",
+      "retrieved_at": "2026-12-25"
     }
   ]
 }
