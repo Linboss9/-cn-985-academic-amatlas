@@ -5129,6 +5129,607 @@
       "career_source": null,
       "notes": "公开职业资料；未核字段留空。",
       "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "bit-jiang-lan",
+      "school_id": "bit",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "姜澜",
+      "role": "校长、党委副书记",
+      "role_date": "2024-04",
+      "role_date_type": "所列职务任职起始月份",
+      "role_source": {
+        "url": "https://www.bit.edu.cn/gbxxgk/xxld_sjb/25b42cea6c414fdb9b2d05c0d04169fc.htm",
+        "title": "北京理工大学官方职业名录"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "北京理工大学",
+          "field": null,
+          "date": "1995",
+          "note": null
+        },
+        {
+          "stage": "博士",
+          "institution": "北京理工大学",
+          "field": null,
+          "date": "2000",
+          "note": null
+        }
+      ],
+      "education_source": {
+        "url": "https://xuteli.bit.edu.cn/szdw/ryds/9d16065cbd7942ddb99fe64de98f0932.htm",
+        "title": "官方教育经历"
+      },
+      "career": [
+        {
+          "date": null,
+          "text": "曾任机械与车辆学院院长、副校长。"
+        }
+      ],
+      "career_source": {
+        "url": "https://www.bit.edu.cn/gbxxgk/xxld_sjb/25b42cea6c414fdb9b2d05c0d04169fc.htm",
+        "title": "北京理工大学官方职业名录"
+      },
+      "notes": "公开职业资料；未核院校和授位年月留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "bit-bao-liying",
+      "school_id": "bit",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "包丽颖",
+      "role": "党委副书记",
+      "role_date": "2018-01",
+      "role_date_type": "所列职务任职起始月份",
+      "role_source": {
+        "url": "https://www.bit.edu.cn/gbxxgk/xxld_sjb/60e2c149c29949c18ac9e51919b08f7d.htm",
+        "title": "北京理工大学官方职业名录"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [
+        {
+          "date": null,
+          "text": "曾任化工与环境学院党委书记、图书馆副馆长、党委宣传部部长。"
+        }
+      ],
+      "career_source": {
+        "url": "https://www.bit.edu.cn/gbxxgk/xxld_sjb/60e2c149c29949c18ac9e51919b08f7d.htm",
+        "title": "北京理工大学官方职业名录"
+      },
+      "notes": "公开职业资料；未核院校和授位年月留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "bit-xu-anguo",
+      "school_id": "bit",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "许安国",
+      "role": "党委副书记、纪委书记",
+      "role_date": "2024-04",
+      "role_date_type": "所列职务任职起始月份",
+      "role_source": {
+        "url": "https://www.bit.edu.cn/gbxxgk/xxld_sjb/32dce63148064d08ae3c526c5c5c5c7e.htm",
+        "title": "北京理工大学官方职业名录"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [
+        {
+          "date": null,
+          "text": "曾任北京交通大学人事处长、党委办公室主任及党委副书记。"
+        }
+      ],
+      "career_source": {
+        "url": "https://www.bit.edu.cn/gbxxgk/xxld_sjb/32dce63148064d08ae3c526c5c5c5c7e.htm",
+        "title": "北京理工大学官方职业名录"
+      },
+      "notes": "公开职业资料；未核院校和授位年月留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "bit-yang-fan",
+      "school_id": "bit",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "杨帆",
+      "role": "党委副书记",
+      "role_date": "2024-07",
+      "role_date_type": "所列职务任职起始月份",
+      "role_source": {
+        "url": "https://www.bit.edu.cn/gbxxgk/xxld_sjb/e10112bf66844d5dac0ba1acb6b23d4d.htm",
+        "title": "北京理工大学官方职业名录"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [
+        {
+          "date": null,
+          "text": "曾任科学技术研究院常务副院长、党政办公室主任。"
+        }
+      ],
+      "career_source": {
+        "url": "https://www.bit.edu.cn/gbxxgk/xxld_sjb/e10112bf66844d5dac0ba1acb6b23d4d.htm",
+        "title": "北京理工大学官方职业名录"
+      },
+      "notes": "公开职业资料；未核院校和授位年月留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "bit-wei-yiming",
+      "school_id": "bit",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "魏一鸣",
+      "role": "党委常委、副校长",
+      "role_date": "2019-09",
+      "role_date_type": "所列职务任职起始月份",
+      "role_source": {
+        "url": "https://www.bit.edu.cn/gbxxgk/xxld_sjb/a3e0e1c0a7914ad8ad8f2cfe15305564.htm",
+        "title": "北京理工大学官方职业名录"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "昆明工学院",
+          "field": "资源工程",
+          "date": "1989-07",
+          "note": null
+        },
+        {
+          "stage": "硕士",
+          "institution": "昆明理工大学",
+          "field": "资源工程",
+          "date": "1991-11",
+          "note": "机构名按来源记载，历史名称未另核。"
+        },
+        {
+          "stage": "博士",
+          "institution": "北京科技大学",
+          "field": "资源工程",
+          "date": "1996-05",
+          "note": null
+        }
+      ],
+      "education_source": {
+        "url": "https://som.bit.edu.cn/gbszdw/gbjxzy/gbsglgcx/b124773.htm",
+        "title": "官方教育经历"
+      },
+      "career": [
+        {
+          "date": null,
+          "text": "曾任中国科学院科技政策与管理科学研究所副所长、管理与经济学院院长。"
+        }
+      ],
+      "career_source": {
+        "url": "https://www.bit.edu.cn/gbxxgk/xxld_sjb/a3e0e1c0a7914ad8ad8f2cfe15305564.htm",
+        "title": "北京理工大学官方职业名录"
+      },
+      "notes": "公开职业资料；未核院校和授位年月留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "bit-wang-bo",
+      "school_id": "bit",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "王博",
+      "role": "党委常委、副校长",
+      "role_date": "2019-09",
+      "role_date_type": "所列职务任职起始月份",
+      "role_source": {
+        "url": "https://www.bit.edu.cn/gbxxgk/xxld_sjb/c62bf0f1fc614ae6ac66ead665a4772a.htm",
+        "title": "北京理工大学官方职业名录"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "北京大学",
+          "field": "化学",
+          "date": "2004",
+          "note": null
+        },
+        {
+          "stage": "硕士",
+          "institution": "密歇根大学",
+          "field": "化学材料学",
+          "date": "2006",
+          "note": null
+        },
+        {
+          "stage": "博士",
+          "institution": "加州大学洛杉矶分校",
+          "field": "化学材料学",
+          "date": "2008",
+          "note": null
+        }
+      ],
+      "education_source": {
+        "url": "https://cce.bit.edu.cn/jsfc/faa1fc292cee4b8da1dd94584158f94f.htm",
+        "title": "官方教育经历"
+      },
+      "career": [
+        {
+          "date": null,
+          "text": "曾任化学与化工学院和前沿交叉科学研究院常务副院长。"
+        }
+      ],
+      "career_source": {
+        "url": "https://www.bit.edu.cn/gbxxgk/xxld_sjb/c62bf0f1fc614ae6ac66ead665a4772a.htm",
+        "title": "北京理工大学官方职业名录"
+      },
+      "notes": "公开职业资料；未核院校和授位年月留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "bit-li-zhenjian",
+      "school_id": "bit",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "李振键",
+      "role": "副校长",
+      "role_date": "2021-10",
+      "role_date_type": "所列职务任职起始月份",
+      "role_source": {
+        "url": "https://www.bit.edu.cn/gbxxgk/xxld_sjb/3c31257f6f604a239e35c171d9f920da.htm",
+        "title": "北京理工大学官方职业名录"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [
+        {
+          "date": null,
+          "text": "曾任实验室设备处长、审计室主任、招生就业工作处长、计划财务部部长。"
+        }
+      ],
+      "career_source": {
+        "url": "https://www.bit.edu.cn/gbxxgk/xxld_sjb/3c31257f6f604a239e35c171d9f920da.htm",
+        "title": "北京理工大学官方职业名录"
+      },
+      "notes": "公开职业资料；未核院校和授位年月留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "bit-wang-bencong",
+      "school_id": "bit",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "汪本聪",
+      "role": "党委常委、副校长",
+      "role_date": "2021-11",
+      "role_date_type": "所列职务任职起始月份",
+      "role_source": {
+        "url": "https://www.bit.edu.cn/gbxxgk/xxld_sjb/f34849eb1aee4f5a8cef94b4c648565b.htm",
+        "title": "北京理工大学官方职业名录"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [
+        {
+          "date": null,
+          "text": "曾任物理学院党委书记兼常务副院长、学校办公室主任。"
+        }
+      ],
+      "career_source": {
+        "url": "https://www.bit.edu.cn/gbxxgk/xxld_sjb/f34849eb1aee4f5a8cef94b4c648565b.htm",
+        "title": "北京理工大学官方职业名录"
+      },
+      "notes": "公开职业资料；未核院校和授位年月留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "bit-pang-siping",
+      "school_id": "bit",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "庞思平",
+      "role": "党委常委、副校长",
+      "role_date": "2025-11",
+      "role_date_type": "所列职务任职起始月份",
+      "role_source": {
+        "url": "https://www.bit.edu.cn/gbxxgk/xxld_sjb/ecf798bc93de4a42a7b54a510157cfb0.htm",
+        "title": "北京理工大学官方职业名录"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "山东轻工业学院",
+          "field": null,
+          "date": "1996-07",
+          "note": null
+        },
+        {
+          "stage": "硕士",
+          "institution": "合肥工业大学",
+          "field": null,
+          "date": "1999-03",
+          "note": null
+        },
+        {
+          "stage": "博士",
+          "institution": "北京理工大学",
+          "field": null,
+          "date": "2002-03",
+          "note": null
+        }
+      ],
+      "education_source": {
+        "url": "https://mse.bit.edu.cn/szdw/jcrc/wrjhkjcxljrcrxz/88e9b54f5ccd48f59f6d3bb518e79c31.htm",
+        "title": "官方教育经历"
+      },
+      "career": [
+        {
+          "date": null,
+          "text": "曾任材料学院院长、党委副书记；2021年起副校长。"
+        }
+      ],
+      "career_source": {
+        "url": "https://www.bit.edu.cn/gbxxgk/xxld_sjb/ecf798bc93de4a42a7b54a510157cfb0.htm",
+        "title": "北京理工大学官方职业名录"
+      },
+      "notes": "公开职业资料；未核院校和授位年月留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "bit-zou-meishuai",
+      "school_id": "bit",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "邹美帅",
+      "role": "党委常委、副校长",
+      "role_date": "2023-12",
+      "role_date_type": "所列职务任职起始月份",
+      "role_source": {
+        "url": "https://www.bit.edu.cn/gbxxgk/xxld_sjb/5eba5e0186e141f6b8685237a4500f41.htm",
+        "title": "北京理工大学官方职业名录"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [
+        {
+          "date": null,
+          "text": "曾任合作与发展部部长、珠海学院院长。"
+        }
+      ],
+      "career_source": {
+        "url": "https://www.bit.edu.cn/gbxxgk/xxld_sjb/5eba5e0186e141f6b8685237a4500f41.htm",
+        "title": "北京理工大学官方职业名录"
+      },
+      "notes": "公开职业资料；未核院校和授位年月留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "bit-dang-hua",
+      "school_id": "bit",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "党华",
+      "role": "党委常委、副校长",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "url": "https://www.bit.edu.cn/gbxxgk/xxld_sjb/9132fc27c9ff421abb02b41b517d2b28.htm",
+        "title": "北京理工大学官方职业名录"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [
+        {
+          "date": null,
+          "text": "曾任后勤基建处处长、计划财务部部长，2025年5月任副校长。"
+        }
+      ],
+      "career_source": {
+        "url": "https://www.bit.edu.cn/gbxxgk/xxld_sjb/9132fc27c9ff421abb02b41b517d2b28.htm",
+        "title": "北京理工大学官方职业名录"
+      },
+      "notes": "公开职业资料；未核院校和授位年月留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "bit-yang-yazheng",
+      "school_id": "bit",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "杨亚政",
+      "role": "校长助理",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "url": "https://www.bit.edu.cn/gbxxgk/xxld_sjb/",
+        "title": "北京理工大学官方职业名录"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未核院校和授位年月留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "bit-yan-yan",
+      "school_id": "bit",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "阎艳",
+      "role": "校长助理、党委常委",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "url": "https://www.bit.edu.cn/gbxxgk/xxld_sjb/",
+        "title": "北京理工大学官方职业名录"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未核院校和授位年月留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "bit-wang-meiling",
+      "school_id": "bit",
+      "campus": "校级",
+      "category": "teaching",
+      "department": "教务部",
+      "name": "王美玲",
+      "role": "部长兼招生办公室主任",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "url": "https://jwb.bit.edu.cn/gywm/bmld/index.htm",
+        "title": "北京理工大学官方职业名录"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未核院校和授位年月留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "bit-xiao-xuan",
+      "school_id": "bit",
+      "campus": "校级",
+      "category": "teaching",
+      "department": "教务部",
+      "name": "肖烜",
+      "role": "副部长",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "url": "https://jwb.bit.edu.cn/gywm/bmld/index.htm",
+        "title": "北京理工大学官方职业名录"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未核院校和授位年月留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "bit-zhao-hao",
+      "school_id": "bit",
+      "campus": "校级",
+      "category": "teaching",
+      "department": "教务部",
+      "name": "赵昊",
+      "role": "副部长",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "url": "https://jwb.bit.edu.cn/gywm/bmld/index.htm",
+        "title": "北京理工大学官方职业名录"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未核院校和授位年月留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "bit-gou-manli",
+      "school_id": "bit",
+      "campus": "校级",
+      "category": "teaching",
+      "department": "教务部",
+      "name": "苟曼莉",
+      "role": "副部长",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "url": "https://jwb.bit.edu.cn/gywm/bmld/index.htm",
+        "title": "北京理工大学官方职业名录"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未核院校和授位年月留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "bit-zhao-lutao",
+      "school_id": "bit",
+      "campus": "校级",
+      "category": "teaching",
+      "department": "教务部",
+      "name": "赵鲁涛",
+      "role": "副部长",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "url": "https://jwb.bit.edu.cn/gywm/bmld/index.htm",
+        "title": "北京理工大学官方职业名录"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未核院校和授位年月留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "bit-hao-jia",
+      "school_id": "bit",
+      "campus": "校级",
+      "category": "teaching",
+      "department": "教务部",
+      "name": "郝佳",
+      "role": "副部长",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "url": "https://jwb.bit.edu.cn/gywm/bmld/index.htm",
+        "title": "北京理工大学官方职业名录"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未核院校和授位年月留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "bit-wang-haoyu",
+      "school_id": "bit",
+      "campus": "校级",
+      "category": "teaching",
+      "department": "招生办公室",
+      "name": "王浩宇",
+      "role": "常务副主任",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "url": "https://jwb.bit.edu.cn/gywm/bmld/index.htm",
+        "title": "北京理工大学官方职业名录"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未核院校和授位年月留空。",
+      "retrieved_at": "2026-12-26"
     }
   ]
 }
