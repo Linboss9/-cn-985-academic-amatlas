@@ -5730,6 +5730,522 @@
       "career_source": null,
       "notes": "公开职业资料；未核院校和授位年月留空。",
       "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "tju-mei-bing",
+      "school_id": "tju",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校级领导",
+      "name": "梅兵",
+      "role": "党委书记",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "天津大学官方现任领导名录",
+        "url": "https://www.tju.edu.cn/tdgk/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业任职；未核教育信息留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "tju-chai-liyuan",
+      "school_id": "tju",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校级领导",
+      "name": "柴立元",
+      "role": "校长、党委副书记",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "天津大学官方现任领导名录",
+        "url": "https://www.tju.edu.cn/tdgk/xrld.htm"
+      },
+      "education": [
+        {
+          "stage": "博士",
+          "institution": "中南工业大学（现中南大学）",
+          "field": null,
+          "date": "1997",
+          "note": "官方院士简介载获工学博士。"
+        }
+      ],
+      "education_source": {
+        "title": "中国工程院柴立元院士简介",
+        "url": "https://www.cae.cn/cae/html/main/colys/59062961.html"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业任职；未核教育信息留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "tju-lei-ming",
+      "school_id": "tju",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校级领导",
+      "name": "雷鸣",
+      "role": "党委常务副书记",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "天津大学官方现任领导名录",
+        "url": "https://www.tju.edu.cn/tdgk/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业任职；未核教育信息留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "tju-wang-tianyou",
+      "school_id": "tju",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校级领导",
+      "name": "王天友",
+      "role": "党委常委、常务副校长",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "天津大学官方现任领导名录",
+        "url": "https://www.tju.edu.cn/tdgk/xrld.htm"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "天津大学",
+          "field": "内燃机",
+          "date": null,
+          "note": "学士及硕士单独年月未披露。"
+        },
+        {
+          "stage": "硕士",
+          "institution": "天津大学",
+          "field": "内燃机",
+          "date": null,
+          "note": "学士及硕士单独年月未披露。"
+        },
+        {
+          "stage": "博士",
+          "institution": "天津大学",
+          "field": "内燃机",
+          "date": "2003-02",
+          "note": "官方教育履历。"
+        }
+      ],
+      "education_source": {
+        "title": "天津大学机械工程学院王天友",
+        "url": "https://me.tju.edu.cn/info/2080/43111.htm"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业任职；未核教育信息留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "tju-li-wei",
+      "school_id": "tju",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校级领导",
+      "name": "李炜",
+      "role": "党委副书记、纪委书记",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "天津大学官方现任领导名录",
+        "url": "https://www.tju.edu.cn/tdgk/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业任职；未核教育信息留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "tju-zheng-gang",
+      "school_id": "tju",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校级领导",
+      "name": "郑刚",
+      "role": "党委常委、副校长",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "天津大学官方现任领导名录",
+        "url": "https://www.tju.edu.cn/tdgk/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业任职；未核教育信息留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "tju-ming-dong",
+      "school_id": "tju",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校级领导",
+      "name": "明东",
+      "role": "副校长",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "天津大学官方现任领导名录",
+        "url": "https://www.tju.edu.cn/tdgk/xrld.htm"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "天津大学",
+          "field": "生物医学工程",
+          "date": null,
+          "note": "官方教师主页明确学位，年月未披露。"
+        },
+        {
+          "stage": "博士",
+          "institution": "天津大学",
+          "field": "生物医学工程",
+          "date": null,
+          "note": "官方教师主页明确学位，年月未披露。"
+        }
+      ],
+      "education_source": {
+        "title": "天津大学教师主页明东",
+        "url": "https://faculty.tju.edu.cn/060082/zh_CN/index.htm"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业任职；未核教育信息留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "tju-han-qinghua",
+      "school_id": "tju",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校级领导",
+      "name": "韩庆华",
+      "role": "党委副书记",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "天津大学官方现任领导名录",
+        "url": "https://www.tju.edu.cn/tdgk/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业任职；未核教育信息留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "tju-li-bin",
+      "school_id": "tju",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校级领导",
+      "name": "李斌",
+      "role": "党委常委、副校长",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "天津大学官方现任领导名录",
+        "url": "https://www.tju.edu.cn/tdgk/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业任职；未核教育信息留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "tju-zhang-peng",
+      "school_id": "tju",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校级领导",
+      "name": "张鹏",
+      "role": "党委常委、副校长、总会计师",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "天津大学官方现任领导名录",
+        "url": "https://www.tju.edu.cn/tdgk/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业任职；未核教育信息留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "tju-xiao-songshan",
+      "school_id": "tju",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校级领导",
+      "name": "肖松山",
+      "role": "校长助理",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "天津大学官方现任领导名录",
+        "url": "https://www.tju.edu.cn/tdgk/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业任职；未核教育信息留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "tju-yang-huan",
+      "school_id": "tju",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校级领导",
+      "name": "杨欢",
+      "role": "党委常委、宣传部部长",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "天津大学官方现任领导名录",
+        "url": "https://www.tju.edu.cn/tdgk/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业任职；未核教育信息留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "tju-zhang-junyan",
+      "school_id": "tju",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校级领导",
+      "name": "张俊艳",
+      "role": "党委常委、统战部部长",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "天津大学官方现任领导名录",
+        "url": "https://www.tju.edu.cn/tdgk/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业任职；未核教育信息留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "tju-liu-xiuguo",
+      "school_id": "tju",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校级领导",
+      "name": "刘秀国",
+      "role": "校长助理",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "天津大学官方现任领导名录",
+        "url": "https://www.tju.edu.cn/tdgk/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业任职；未核教育信息留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "tju-zhao-jinduo",
+      "school_id": "tju",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校级领导",
+      "name": "赵金铎",
+      "role": "党委常委、组织部部长",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "天津大学官方现任领导名录",
+        "url": "https://www.tju.edu.cn/tdgk/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业任职；未核教育信息留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "tju-huang-hui",
+      "school_id": "tju",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校级领导",
+      "name": "黄辉",
+      "role": "校长助理",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "天津大学官方现任领导名录",
+        "url": "https://www.tju.edu.cn/tdgk/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业任职；未核教育信息留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "tju-he-fang",
+      "school_id": "tju",
+      "campus": "校级",
+      "category": "teaching",
+      "department": "教务处",
+      "name": "何芳",
+      "role": "处长",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "天津大学教务处现任领导名录",
+        "url": "https://oaa.tju.edu.cn/bmgk/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业任职；未核教育信息留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "tju-xia-shuqian",
+      "school_id": "tju",
+      "campus": "校级",
+      "category": "teaching",
+      "department": "教务处",
+      "name": "夏淑倩",
+      "role": "副处长、教材建设与管理办公室主任",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "天津大学教务处现任领导名录",
+        "url": "https://oaa.tju.edu.cn/bmgk/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业任职；未核教育信息留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "tju-liu-liping",
+      "school_id": "tju",
+      "campus": "校级",
+      "category": "teaching",
+      "department": "教务处",
+      "name": "刘丽萍",
+      "role": "副处长",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "天津大学教务处现任领导名录",
+        "url": "https://oaa.tju.edu.cn/bmgk/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业任职；未核教育信息留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "tju-yang-guang",
+      "school_id": "tju",
+      "campus": "校级",
+      "category": "teaching",
+      "department": "教务处",
+      "name": "杨光",
+      "role": "副处长",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "天津大学教务处现任领导名录",
+        "url": "https://oaa.tju.edu.cn/bmgk/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业任职；未核教育信息留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "tju-liu-kun",
+      "school_id": "tju",
+      "campus": "校级",
+      "category": "teaching",
+      "department": "教务处",
+      "name": "刘坤",
+      "role": "副处长、招生办公室主任",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "天津大学教务处现任领导名录",
+        "url": "https://oaa.tju.edu.cn/bmgk/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业任职；未核教育信息留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "tju-song-chunfeng",
+      "school_id": "tju",
+      "campus": "校级",
+      "category": "teaching",
+      "department": "教务处",
+      "name": "宋春风",
+      "role": "副处长",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "天津大学教务处现任领导名录",
+        "url": "https://oaa.tju.edu.cn/bmgk/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业任职；未核教育信息留空。",
+      "retrieved_at": "2026-12-26"
     }
   ]
 }

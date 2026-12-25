@@ -170,7 +170,17 @@ def publication_files(root):
         rel = path.relative_to(root)
         if any(part in SKIP_PARTS for part in rel.parts):
             continue
-        if not (rel.parts[0] in PUBLIC_DIRS or rel.as_posix() in ROOT_FILES):
+        # The reviewed contribution protocol admits only bounded data batch files.
+        # Treat them as public metadata, never bypass the lexical checker.
+        if rel.parts[0] == 'contributions':
+            allowed = (rel.as_posix() in {'contributions', 'contributions/batches',
+                                        'contributions/batches/README.md'}
+                       or (len(rel.parts) == 3 and rel.parts[1] == 'batches'
+                           and re.fullmatch(r'[a-z0-9][a-z0-9_-]{0,127}\.json', rel.name)
+                           and path.is_file()))
+            if not allowed:
+                raise ValueError(f'{rel.as_posix()}: outside the reviewed contribution boundary')
+        elif not (rel.parts[0] in PUBLIC_DIRS or rel.as_posix() in ROOT_FILES):
             raise ValueError(f'{rel.as_posix()}: outside the reviewed publication boundary; explicitly review new public entries')
         if path.is_symlink() or not path.resolve().is_relative_to(root):
             raise ValueError(f'{rel.as_posix()}: publication files must not be symlinks')

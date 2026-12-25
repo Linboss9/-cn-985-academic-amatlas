@@ -1,0 +1,1252 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-tju-20261226-roster-pilot",
+  "school_id": "tju",
+  "retrieved_at": "2026-12-26",
+  "base_commit": "33c650d210cf8ede904ca322892b073dba428ff1",
+  "selection": "天津大学物理系名录试点；另核两位国家杰青校领导。",
+  "metrics": {
+    "minutes": 8,
+    "discovered": 67,
+    "reviewed": 9,
+    "pending": 60
+  },
+  "org_units": [
+    {
+      "id": "tju-physics",
+      "name": "理学院物理系",
+      "type": "department",
+      "parent_id": "tju",
+      "school_id": "tju",
+      "campus_ids": [],
+      "source_url": "https://science.tju.edu.cn/szdw/wlx.htm"
+    },
+    {
+      "id": "tju-medical-school",
+      "name": "医学院",
+      "type": "school",
+      "parent_id": "tju",
+      "school_id": "tju",
+      "campus_ids": [],
+      "source_url": "https://mstu.tju.edu.cn/info/1193/1324.htm"
+    }
+  ],
+  "people": [
+    {
+      "person_id": "tju-zhang-chunting",
+      "name": "张春霆",
+      "school_id": "tju",
+      "department_id": "tju-physics",
+      "organization_id": "tju-physics",
+      "department": "理学院物理系",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://science.tju.edu.cn/info/1097/1585.htm",
+      "listed_role": "教授（已退休）、中国科学院院士",
+      "listed_title": "教授（已退休）、中国科学院院士",
+      "education": [
+        {
+          "source_id": "tju-zhang-chunting-s1",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/smkx/200906/t20090624_1803047.html",
+          "event_id": "tju-zhang-chunting-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "复旦大学",
+          "field": "物理学",
+          "start": null,
+          "end": "1961",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": ""
+        },
+        {
+          "source_id": "tju-zhang-chunting-s3",
+          "source_url": "https://news.tju.edu.cn/info/1790/612749.htm",
+          "event_id": "tju-zhang-chunting-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "复旦大学",
+          "field": "理论物理",
+          "start": "1961",
+          "end": "1965",
+          "degree_awarded": true,
+          "degree_awarded_date": "1965",
+          "degree_awarding_institution": "复旦大学",
+          "degree_award_source_url": "https://news.tju.edu.cn/info/1790/612749.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": "学位由科学院及学校明确表述；早期学位制度背景不推断现代学位证。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "tju-zhang-chunting-s2",
+          "source_url": "https://news.tju.edu.cn/info/1003/122969.htm",
+          "institution": "天津大学物理系",
+          "title": "教授（退休）",
+          "start": "1984",
+          "end": null,
+          "status": "historical",
+          "note": "2020年报道已退休，确切退休时间未披露。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "tju-zhang-chunting-s0",
+          "url": "https://science.tju.edu.cn/info/1097/1585.htm",
+          "title": "天津大学理学院张春霆",
+          "note": "院系及历史职业履历",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "tju-zhang-chunting-s1",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/smkx/200906/t20090624_1803047.html",
+          "title": "中国科学院院士简介",
+          "note": "教育及院士荣誉",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "tju-zhang-chunting-s2",
+          "url": "https://news.tju.edu.cn/info/1003/122969.htm",
+          "title": "天津大学新闻网",
+          "note": "2020年报道明确已退休",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "tju-zhang-chunting-s3",
+          "url": "https://news.tju.edu.cn/info/1790/612749.htm",
+          "title": "天津大学2026年报道",
+          "note": "1965年硕士学位及1984年入职",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未披露的学位授予时间、导师及独立论文题录不推断。"
+      ],
+      "research_interests": [
+        "计算生物学",
+        "生物信息学"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "tju-zhang-chunting-s1",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/smkx/200906/t20090624_1803047.html",
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "1995",
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "公开职业资料部分核实",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-tju-20261226-roster-pilot"
+    },
+    {
+      "person_id": "tju-lu-hong",
+      "name": "吕宏",
+      "school_id": "tju",
+      "department_id": "tju-physics",
+      "organization_id": "tju-physics",
+      "department": "理学院物理系",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://cjqs.tju.edu.cn/info/1103/1844.htm",
+      "listed_role": "讲席教授",
+      "listed_title": "讲席教授",
+      "education": [
+        {
+          "source_id": "tju-lu-hong-s0",
+          "source_url": "https://cjqs.tju.edu.cn/info/1103/1844.htm",
+          "event_id": "tju-lu-hong-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "浙江大学",
+          "field": "物理学",
+          "start": "1984",
+          "end": "1988",
+          "degree_awarded": true,
+          "degree_awarded_date": "1988",
+          "degree_awarding_institution": "浙江大学",
+          "degree_award_source_url": "https://cjqs.tju.edu.cn/info/1103/1844.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": ""
+        },
+        {
+          "source_id": "tju-lu-hong-s0",
+          "source_url": "https://cjqs.tju.edu.cn/info/1103/1844.htm",
+          "event_id": "tju-lu-hong-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "Texas A&M University",
+          "field": null,
+          "start": "1988",
+          "end": "1994",
+          "degree_awarded": true,
+          "degree_awarded_date": "1994",
+          "degree_awarding_institution": "Texas A&M University",
+          "degree_award_source_url": "https://cjqs.tju.edu.cn/info/1103/1844.htm",
+          "country": "美国",
+          "region": "overseas",
+          "source_region": "美国",
+          "continent": "北美洲",
+          "continent_code": "north_america",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": ""
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "tju-lu-hong-s0",
+          "source_url": "https://cjqs.tju.edu.cn/info/1103/1844.htm",
+          "institution": "天津大学",
+          "title": "教授",
+          "start": "2017",
+          "end": null,
+          "status": "source_reported",
+          "note": "中心个人资料。"
+        }
+      ],
+      "mentors": [
+        {
+          "source_id": "tju-lu-hong-s0",
+          "source_url": "https://cjqs.tju.edu.cn/info/1103/1844.htm",
+          "name": "C. N. Pope",
+          "type": "博士导师",
+          "education_stage": "博士",
+          "description": "官方职业履历直接列示指导关系。",
+          "employment_status": "unknown",
+          "employment_status_note": "现任状态未核。",
+          "official_url": null,
+          "education_event_id": "tju-lu-hong-edu-2",
+          "education_event_link_basis": "reviewed_explicit_guidance_relation_and_named_institution"
+        }
+      ],
+      "publications": [],
+      "sources": [
+        {
+          "id": "tju-lu-hong-s0",
+          "url": "https://cjqs.tju.edu.cn/info/1103/1844.htm",
+          "title": "天津大学量子交叉研究中心吕宏",
+          "note": "教育、导师及履历",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "tju-lu-hong-s1",
+          "url": "https://science.tju.edu.cn/szdw/wlx.htm",
+          "title": "天津大学理学院物理系名录",
+          "note": "讲席教授",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未披露的学位授予时间、导师及独立论文题录不推断。"
+      ],
+      "research_interests": [
+        "理论物理",
+        "相对论与引力理论"
+      ],
+      "academic_honors": [],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "公开职业资料部分核实",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-tju-20261226-roster-pilot"
+    },
+    {
+      "person_id": "tju-ren-hechen",
+      "name": "任赫辰",
+      "school_id": "tju",
+      "department_id": "tju-physics",
+      "organization_id": "tju-physics",
+      "department": "理学院物理系",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://science.tju.edu.cn/info/1129/3858.htm",
+      "listed_role": "讲席教授",
+      "listed_title": "讲席教授",
+      "education": [
+        {
+          "source_id": "tju-ren-hechen-s0",
+          "source_url": "https://science.tju.edu.cn/info/1129/3858.htm",
+          "event_id": "tju-ren-hechen-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "清华大学",
+          "field": "电子工程",
+          "start": "2006",
+          "end": "2007",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": "来源仅列学习经历，无授位。"
+        },
+        {
+          "source_id": "tju-ren-hechen-s0",
+          "source_url": "https://science.tju.edu.cn/info/1129/3858.htm",
+          "event_id": "tju-ren-hechen-edu-2",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "哥伦比亚大学",
+          "field": "物理、数学",
+          "start": "2007",
+          "end": "2011",
+          "degree_awarded": true,
+          "degree_awarded_date": "2011",
+          "degree_awarding_institution": "哥伦比亚大学",
+          "degree_award_source_url": "https://science.tju.edu.cn/info/1129/3858.htm",
+          "country": "美国",
+          "region": "overseas",
+          "source_region": "美国",
+          "continent": "北美洲",
+          "continent_code": "north_america",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": "官方称学士双学位。"
+        },
+        {
+          "source_id": "tju-ren-hechen-s0",
+          "source_url": "https://science.tju.edu.cn/info/1129/3858.htm",
+          "event_id": "tju-ren-hechen-edu-3",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "哈佛大学",
+          "field": "物理",
+          "start": null,
+          "end": null,
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "哈佛大学",
+          "degree_award_source_url": "https://science.tju.edu.cn/info/1129/3858.htm",
+          "country": "美国",
+          "region": "overseas",
+          "source_region": "美国",
+          "continent": "北美洲",
+          "continent_code": "north_america",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": "2011至2018阶段获硕士及博士，单独硕士年月未知。"
+        },
+        {
+          "source_id": "tju-ren-hechen-s0",
+          "source_url": "https://science.tju.edu.cn/info/1129/3858.htm",
+          "event_id": "tju-ren-hechen-edu-4",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "哈佛大学",
+          "field": "物理",
+          "start": null,
+          "end": null,
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "哈佛大学",
+          "degree_award_source_url": "https://science.tju.edu.cn/info/1129/3858.htm",
+          "country": "美国",
+          "region": "overseas",
+          "source_region": "美国",
+          "continent": "北美洲",
+          "continent_code": "north_america",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": "2011至2018阶段获硕士及博士，单独授位年月未明确。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "tju-ren-hechen-s0",
+          "source_url": "https://science.tju.edu.cn/info/1129/3858.htm",
+          "institution": "天津大学理学院物理系及量子交叉研究中心",
+          "title": "教师",
+          "start": "2022",
+          "end": null,
+          "status": "source_reported",
+          "note": "名录列为讲席教授。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "tju-ren-hechen-s0",
+          "url": "https://science.tju.edu.cn/info/1129/3858.htm",
+          "title": "天津大学理学院任赫辰",
+          "note": "教育、工作及研究方向",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "tju-ren-hechen-s1",
+          "url": "https://science.tju.edu.cn/szdw/wlx.htm",
+          "title": "天津大学理学院物理系名录",
+          "note": "讲席教授",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未披露的学位授予时间、导师及独立论文题录不推断。"
+      ],
+      "research_interests": [
+        "凝聚态物理实验",
+        "拓扑量子计算"
+      ],
+      "academic_honors": [],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "公开职业资料部分核实",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-tju-20261226-roster-pilot"
+    },
+    {
+      "person_id": "tju-dai-haitao",
+      "name": "戴海涛",
+      "school_id": "tju",
+      "department_id": "tju-physics",
+      "organization_id": "tju-physics",
+      "department": "理学院物理系",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://science.tju.edu.cn/info/1130/1752.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "tju-dai-haitao-s0",
+          "source_url": "https://science.tju.edu.cn/info/1130/1752.htm",
+          "event_id": "tju-dai-haitao-edu-1",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "复旦大学",
+          "field": null,
+          "start": "2002-09",
+          "end": "2005-07",
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "复旦大学",
+          "degree_award_source_url": "https://science.tju.edu.cn/info/1130/1752.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": "教育经历明确列博士；区间结束不等于实际授位日。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "tju-dai-haitao-s0",
+          "source_url": "https://science.tju.edu.cn/info/1130/1752.htm",
+          "institution": "天津大学理学院",
+          "title": "教师",
+          "start": "2010-08",
+          "end": null,
+          "status": "source_reported",
+          "note": "院系网页如此列示。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "tju-dai-haitao-s0",
+          "url": "https://science.tju.edu.cn/info/1130/1752.htm",
+          "title": "天津大学理学院戴海涛",
+          "note": "教育和职业经历",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "tju-dai-haitao-s1",
+          "url": "https://science.tju.edu.cn/szdw/wlx.htm",
+          "title": "天津大学理学院物理系名录",
+          "note": "教授/研究员",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未披露的学位授予时间、导师及独立论文题录不推断。"
+      ],
+      "research_interests": [
+        "液晶光电子器件",
+        "能源光子学",
+        "光学超材料"
+      ],
+      "academic_honors": [],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "公开职业资料部分核实",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-tju-20261226-roster-pilot"
+    },
+    {
+      "person_id": "tju-gao-feng",
+      "name": "高峰",
+      "school_id": "tju",
+      "department_id": "tju-physics",
+      "organization_id": "tju-physics",
+      "department": "理学院物理系",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://science.tju.edu.cn/info/1130/1762.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "tju-gao-feng-s0",
+          "source_url": "https://science.tju.edu.cn/info/1130/1762.htm",
+          "event_id": "tju-gao-feng-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "天津大学",
+          "field": "应用物理",
+          "start": "1997-09",
+          "end": "2001-07",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": "本科阶段未明确授位。"
+        },
+        {
+          "source_id": "tju-gao-feng-s0",
+          "source_url": "https://science.tju.edu.cn/info/1130/1762.htm",
+          "event_id": "tju-gao-feng-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "天津大学",
+          "field": "生物物理",
+          "start": "2001-09",
+          "end": "2004-03",
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "天津大学",
+          "degree_award_source_url": "https://science.tju.edu.cn/info/1130/1762.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": "官方教育经历列硕士；时间为学习区间。"
+        },
+        {
+          "source_id": "tju-gao-feng-s0",
+          "source_url": "https://science.tju.edu.cn/info/1130/1762.htm",
+          "event_id": "tju-gao-feng-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "天津大学",
+          "field": "生物物理",
+          "start": "2004-03",
+          "end": "2007-03",
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "天津大学",
+          "degree_award_source_url": "https://science.tju.edu.cn/info/1130/1762.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": "官方教育经历列博士；时间为学习区间。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "tju-gao-feng-s0",
+          "source_url": "https://science.tju.edu.cn/info/1130/1762.htm",
+          "institution": "天津大学理学院应用物理系",
+          "title": "教授",
+          "start": "2015-07",
+          "end": null,
+          "status": "source_reported",
+          "note": "个人资料。"
+        }
+      ],
+      "mentors": [
+        {
+          "source_id": "tju-gao-feng-s0",
+          "source_url": "https://science.tju.edu.cn/info/1130/1762.htm",
+          "name": "张春霆",
+          "type": "硕士导师",
+          "education_stage": "硕士",
+          "description": "官方职业履历直接列示指导关系。",
+          "employment_status": "unknown",
+          "employment_status_note": "现任状态未核。",
+          "official_url": null,
+          "education_event_id": "tju-gao-feng-edu-2",
+          "education_event_link_basis": "reviewed_explicit_guidance_relation_and_named_institution"
+        },
+        {
+          "source_id": "tju-gao-feng-s0",
+          "source_url": "https://science.tju.edu.cn/info/1130/1762.htm",
+          "name": "张春霆",
+          "type": "博士导师",
+          "education_stage": "博士",
+          "description": "官方职业履历直接列示指导关系。",
+          "employment_status": "unknown",
+          "employment_status_note": "现任状态未核。",
+          "official_url": null,
+          "education_event_id": "tju-gao-feng-edu-3",
+          "education_event_link_basis": "reviewed_explicit_guidance_relation_and_named_institution"
+        }
+      ],
+      "publications": [],
+      "sources": [
+        {
+          "id": "tju-gao-feng-s0",
+          "url": "https://science.tju.edu.cn/info/1130/1762.htm",
+          "title": "天津大学理学院高峰",
+          "note": "学习工作履历及直接导师",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "tju-gao-feng-s1",
+          "url": "https://science.tju.edu.cn/szdw/wlx.htm",
+          "title": "天津大学理学院物理系名录",
+          "note": "教授",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未披露的学位授予时间、导师及独立论文题录不推断。"
+      ],
+      "research_interests": [
+        "生物信息学",
+        "微生物基因组学",
+        "生物大数据"
+      ],
+      "academic_honors": [],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "公开职业资料部分核实",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-tju-20261226-roster-pilot"
+    },
+    {
+      "person_id": "tju-lan-jin",
+      "name": "兰金",
+      "school_id": "tju",
+      "department_id": "tju-physics",
+      "organization_id": "tju-physics",
+      "department": "理学院物理系",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://science.tju.edu.cn/info/1130/2830.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "tju-lan-jin-s0",
+          "source_url": "https://science.tju.edu.cn/info/1130/2830.htm",
+          "event_id": "tju-lan-jin-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "浙江大学",
+          "field": "电子科学与技术",
+          "start": "2004-09",
+          "end": "2008-06",
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "浙江大学",
+          "degree_award_source_url": "https://science.tju.edu.cn/info/1130/2830.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": ""
+        },
+        {
+          "source_id": "tju-lan-jin-s0",
+          "source_url": "https://science.tju.edu.cn/info/1130/2830.htm",
+          "event_id": "tju-lan-jin-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "浙江大学",
+          "field": "电子科学与技术",
+          "start": "2008-09",
+          "end": "2013-06",
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "浙江大学",
+          "degree_award_source_url": "https://science.tju.edu.cn/info/1130/2830.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": ""
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "tju-lan-jin-s0",
+          "source_url": "https://science.tju.edu.cn/info/1130/2830.htm",
+          "institution": "天津大学物理系",
+          "title": "英才副教授",
+          "start": "2018-10",
+          "end": "2024-06",
+          "status": "historical",
+          "note": "官网履历。"
+        },
+        {
+          "source_id": "tju-lan-jin-s0",
+          "source_url": "https://science.tju.edu.cn/info/1130/2830.htm",
+          "institution": "天津大学物理系",
+          "title": "教授",
+          "start": "2024-07",
+          "end": null,
+          "status": "source_reported",
+          "note": "官网履历。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "tju-lan-jin-s0",
+          "url": "https://science.tju.edu.cn/info/1130/2830.htm",
+          "title": "天津大学理学院兰金",
+          "note": "学习工作履历",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "tju-lan-jin-s1",
+          "url": "https://science.tju.edu.cn/szdw/wlx.htm",
+          "title": "天津大学理学院物理系名录",
+          "note": "教授",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未披露的学位授予时间、导师及独立论文题录不推断。"
+      ],
+      "research_interests": [
+        "自旋电子学理论",
+        "磁学"
+      ],
+      "academic_honors": [],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "公开职业资料部分核实",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-tju-20261226-roster-pilot"
+    },
+    {
+      "person_id": "tju-pang-yi",
+      "name": "庞毅",
+      "school_id": "tju",
+      "department_id": "tju-physics",
+      "organization_id": "tju-physics",
+      "department": "理学院物理系",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://science.tju.edu.cn/info/1130/2290.htm",
+      "listed_role": "长聘教授",
+      "listed_title": "长聘教授",
+      "education": [
+        {
+          "source_id": "tju-pang-yi-s1",
+          "source_url": "https://faculty.tju.edu.cn/206065/zh_CN/index.htm",
+          "event_id": "tju-pang-yi-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "中国科学技术大学",
+          "field": "理论物理",
+          "start": "2002-09",
+          "end": "2006-07",
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "中国科学技术大学",
+          "degree_award_source_url": "https://faculty.tju.edu.cn/206065/zh_CN/index.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": ""
+        },
+        {
+          "source_id": "tju-pang-yi-s1",
+          "source_url": "https://faculty.tju.edu.cn/206065/zh_CN/index.htm",
+          "event_id": "tju-pang-yi-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "中国科学院理论物理研究所",
+          "field": "理论物理",
+          "start": "2006-09",
+          "end": "2011-07",
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "中国科学院理论物理研究所",
+          "degree_award_source_url": "https://faculty.tju.edu.cn/206065/zh_CN/index.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": ""
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "tju-pang-yi-s0",
+          "source_url": "https://science.tju.edu.cn/info/1130/2290.htm",
+          "institution": "天津大学理学院",
+          "title": "长聘教授",
+          "start": "2020",
+          "end": null,
+          "status": "source_reported",
+          "note": "官方个人页。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "tju-pang-yi-s0",
+          "url": "https://science.tju.edu.cn/info/1130/2290.htm",
+          "title": "天津大学理学院庞毅",
+          "note": "教育和职业经历",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "tju-pang-yi-s1",
+          "url": "https://faculty.tju.edu.cn/206065/zh_CN/index.htm",
+          "title": "天津大学教师主页庞毅",
+          "note": "专业与年月",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "tju-pang-yi-s2",
+          "url": "https://science.tju.edu.cn/szdw/wlx.htm",
+          "title": "天津大学理学院物理系名录",
+          "note": "教授",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未披露的学位授予时间、导师及独立论文题录不推断。"
+      ],
+      "research_interests": [
+        "理论物理",
+        "量子引力与超引力"
+      ],
+      "academic_honors": [],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "公开职业资料部分核实",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-tju-20261226-roster-pilot"
+    },
+    {
+      "person_id": "tju-wang-tianyou",
+      "name": "王天友",
+      "school_id": "tju",
+      "department_id": "tju-mechanical-engineering",
+      "organization_id": "tju-mechanical-engineering",
+      "department": "机械工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://me.tju.edu.cn/info/2080/43111.htm",
+      "listed_role": "讲席教授、常务副校长",
+      "listed_title": "讲席教授、常务副校长",
+      "education": [
+        {
+          "source_id": "tju-wang-tianyou-s0",
+          "source_url": "https://me.tju.edu.cn/info/2080/43111.htm",
+          "event_id": "tju-wang-tianyou-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "天津大学",
+          "field": "内燃机",
+          "start": null,
+          "end": null,
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "天津大学",
+          "degree_award_source_url": "https://me.tju.edu.cn/info/2080/43111.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": "1989.09至1996.04阶段获学士及硕士，分段未披露。"
+        },
+        {
+          "source_id": "tju-wang-tianyou-s0",
+          "source_url": "https://me.tju.edu.cn/info/2080/43111.htm",
+          "event_id": "tju-wang-tianyou-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "天津大学",
+          "field": "内燃机",
+          "start": null,
+          "end": null,
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "天津大学",
+          "degree_award_source_url": "https://me.tju.edu.cn/info/2080/43111.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": "同一阶段获学士及硕士；独立日期未披露。"
+        },
+        {
+          "source_id": "tju-wang-tianyou-s0",
+          "source_url": "https://me.tju.edu.cn/info/2080/43111.htm",
+          "event_id": "tju-wang-tianyou-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "天津大学",
+          "field": "内燃机燃烧学",
+          "start": "2000-02",
+          "end": "2003-02",
+          "degree_awarded": true,
+          "degree_awarded_date": "2003-02",
+          "degree_awarding_institution": "天津大学",
+          "degree_award_source_url": "https://me.tju.edu.cn/info/2080/43111.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": ""
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "tju-wang-tianyou-s0",
+          "source_url": "https://me.tju.edu.cn/info/2080/43111.htm",
+          "institution": "天津大学机械工程学院",
+          "title": "教授",
+          "start": "2011",
+          "end": null,
+          "status": "source_reported",
+          "note": "官网列教授。"
+        },
+        {
+          "source_id": "tju-wang-tianyou-s1",
+          "source_url": "https://www.tju.edu.cn/tdgk/xrld.htm",
+          "institution": "天津大学",
+          "title": "常务副校长",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "当前官方领导名录；起始未核。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "tju-wang-tianyou-s0",
+          "url": "https://me.tju.edu.cn/info/2080/43111.htm",
+          "title": "天津大学机械工程学院王天友",
+          "note": "教育、学术任职及杰青",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "tju-wang-tianyou-s1",
+          "url": "https://www.tju.edu.cn/tdgk/xrld.htm",
+          "title": "天津大学现任领导",
+          "note": "现任常务副校长",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未披露的学位授予时间、导师及独立论文题录不推断。"
+      ],
+      "research_interests": [
+        "燃烧与能源工程"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "tju-wang-tianyou-s0",
+          "source_url": "https://me.tju.edu.cn/info/2080/43111.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金",
+          "year": null,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "公开职业资料部分核实",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-tju-20261226-roster-pilot"
+    },
+    {
+      "person_id": "tju-ming-dong",
+      "name": "明东",
+      "school_id": "tju",
+      "department_id": "tju-medical-school",
+      "organization_id": "tju-medical-school",
+      "department": "医学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://mstu.tju.edu.cn/info/1193/1324.htm",
+      "listed_role": "讲席教授、副校长",
+      "listed_title": "讲席教授、副校长",
+      "education": [
+        {
+          "source_id": "tju-ming-dong-s1",
+          "source_url": "https://faculty.tju.edu.cn/060082/zh_CN/index.htm",
+          "event_id": "tju-ming-dong-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "天津大学",
+          "field": "生物医学工程",
+          "start": null,
+          "end": null,
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "天津大学",
+          "degree_award_source_url": "https://faculty.tju.edu.cn/060082/zh_CN/index.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": ""
+        },
+        {
+          "source_id": "tju-ming-dong-s1",
+          "source_url": "https://faculty.tju.edu.cn/060082/zh_CN/index.htm",
+          "event_id": "tju-ming-dong-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "天津大学",
+          "field": "生物医学工程",
+          "start": null,
+          "end": null,
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "天津大学",
+          "degree_award_source_url": "https://faculty.tju.edu.cn/060082/zh_CN/index.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": ""
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "tju-ming-dong-s0",
+          "source_url": "https://mstu.tju.edu.cn/info/1193/1324.htm",
+          "institution": "天津大学医学院",
+          "title": "讲席教授",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "医学院个人资料。"
+        },
+        {
+          "source_id": "tju-ming-dong-s2",
+          "source_url": "https://www.tju.edu.cn/tdgk/xrld.htm",
+          "institution": "天津大学",
+          "title": "副校长",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "当前官方领导名录。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "tju-ming-dong-s0",
+          "url": "https://mstu.tju.edu.cn/info/1193/1324.htm",
+          "title": "天津大学医学院明东",
+          "note": "职业与国家杰青",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "tju-ming-dong-s1",
+          "url": "https://faculty.tju.edu.cn/060082/zh_CN/index.htm",
+          "title": "天津大学教师个人主页",
+          "note": "学士及博士学位",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "tju-ming-dong-s2",
+          "url": "https://www.tju.edu.cn/tdgk/xrld.htm",
+          "title": "天津大学现任领导",
+          "note": "副校长",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未披露的学位授予时间、导师及独立论文题录不推断。"
+      ],
+      "research_interests": [
+        "生物医学工程",
+        "脑机接口"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "tju-ming-dong-s0",
+          "source_url": "https://mstu.tju.edu.cn/info/1193/1324.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金",
+          "year": null,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "公开职业资料部分核实",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-tju-20261226-roster-pilot"
+    }
+  ],
+  "revisions": []
+}
