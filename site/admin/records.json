@@ -2934,6 +2934,430 @@
       },
       "notes": "仅公开职业履历；未明确的学历机构及授位时间留空。",
       "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "sdu-lizhongjun",
+      "school_id": "sdu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "李忠军",
+      "role": "党委书记",
+      "role_date": null,
+      "role_date_type": "官网现任名录；任命日期未核",
+      "role_source": {
+        "title": "山东大学现任领导及职业简介",
+        "url": "https://www.sdu.edu.cn/info/1071/1006.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [
+        {
+          "date": null,
+          "text": "曾任吉林大学党委副书记、纪委书记，陕西师范大学及东北师范大学党委书记。"
+        }
+      ],
+      "career_source": {
+        "title": "山东大学职业简介",
+        "url": "https://www.sdu.edu.cn/info/1071/1006.htm"
+      },
+      "notes": "公开职业履历，未核部分留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "sdu-lishucai",
+      "school_id": "sdu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "李术才",
+      "role": "校长、党委副书记",
+      "role_date": null,
+      "role_date_type": "官网现任名录；任命日期未核",
+      "role_source": {
+        "title": "山东大学现任领导及职业简介",
+        "url": "https://www.sdu.edu.cn/info/1072/1032.htm"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "山东矿业学院",
+          "field": "矿井建设",
+          "date": "1987-07",
+          "note": null
+        },
+        {
+          "stage": "硕士",
+          "institution": "山东矿业学院",
+          "field": "岩石力学",
+          "date": "1990-07",
+          "note": null
+        },
+        {
+          "stage": "博士",
+          "institution": "中国科学院武汉岩土力学研究所",
+          "field": "岩土力学",
+          "date": "1996-08",
+          "note": null
+        }
+      ],
+      "education_source": {
+        "title": "公开学历履历",
+        "url": "https://faculty.sdu.edu.cn/lishucai/zh_CN/index/432947/list/index.htm"
+      },
+      "career": [
+        {
+          "date": null,
+          "text": "曾任山东大学土建与水利学院院长、副校长。"
+        }
+      ],
+      "career_source": {
+        "title": "山东大学职业简介",
+        "url": "https://www.sdu.edu.cn/info/1072/1032.htm"
+      },
+      "notes": "公开职业履历，未核部分留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "sdu-chenhongwei",
+      "school_id": "sdu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "陈宏伟",
+      "role": "党委副书记",
+      "role_date": null,
+      "role_date_type": "官网现任名录；任命日期未核",
+      "role_source": {
+        "title": "山东大学现任领导及职业简介",
+        "url": "https://www.sdu.edu.cn/info/1077/69229.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业履历，未核部分留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "sdu-lixiangyang",
+      "school_id": "sdu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "李向阳",
+      "role": "党委副书记",
+      "role_date": null,
+      "role_date_type": "官网现任名录；任命日期未核",
+      "role_source": {
+        "title": "山东大学现任领导及职业简介",
+        "url": "https://www.sdu.edu.cn/info/1077/69231.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业履历，未核部分留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "sdu-weimingshan",
+      "school_id": "sdu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "魏名山",
+      "role": "党委副书记、纪委书记",
+      "role_date": null,
+      "role_date_type": "官网现任名录；任命日期未核",
+      "role_source": {
+        "title": "山东大学现任领导及职业简介",
+        "url": "https://www.sdu.edu.cn/info/1077/70403.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业履历，未核部分留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "sdu-zhangshuai",
+      "school_id": "sdu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "张帅",
+      "role": "党委副书记",
+      "role_date": null,
+      "role_date_type": "官网现任名录；任命日期未核",
+      "role_source": {
+        "title": "山东大学现任领导及职业简介",
+        "url": "https://www.sdu.edu.cn/info/1077/69230.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业履历，未核部分留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "sdu-zhudejian",
+      "school_id": "sdu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "朱德建",
+      "role": "副校长",
+      "role_date": null,
+      "role_date_type": "官网现任名录；任命日期未核",
+      "role_source": {
+        "title": "山东大学现任领导及职业简介",
+        "url": "https://www.sdu.edu.cn/info/1076/69225.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业履历，未核部分留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "sdu-caoxianqiang",
+      "school_id": "sdu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "曹现强",
+      "role": "副校长",
+      "role_date": null,
+      "role_date_type": "官网现任名录；任命日期未核",
+      "role_source": {
+        "title": "山东大学现任领导及职业简介",
+        "url": "https://www.sdu.edu.cn/info/1076/69227.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业履历，未核部分留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "sdu-huangfayou",
+      "school_id": "sdu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "黄发有",
+      "role": "副校长",
+      "role_date": null,
+      "role_date_type": "官网现任名录；任命日期未核",
+      "role_source": {
+        "title": "山东大学现任领导及职业简介",
+        "url": "https://www.sdu.edu.cn/info/1076/69224.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业履历，未核部分留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "sdu-liuzhaojun",
+      "school_id": "sdu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "刘兆军",
+      "role": "副校长",
+      "role_date": null,
+      "role_date_type": "官网现任名录；任命日期未核",
+      "role_source": {
+        "title": "山东大学现任领导及职业简介",
+        "url": "https://www.sdu.edu.cn/info/1076/69226.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业履历，未核部分留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "sdu-xingzhanjun",
+      "school_id": "sdu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "邢占军",
+      "role": "校长助理",
+      "role_date": null,
+      "role_date_type": "官网现任名录；任命日期未核",
+      "role_source": {
+        "title": "山东大学现任领导及职业简介",
+        "url": "https://www.sdu.edu.cn/info/1079/70406.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业履历，未核部分留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "sdu-maxiaolin",
+      "school_id": "sdu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "马晓琳",
+      "role": "党委常委",
+      "role_date": null,
+      "role_date_type": "官网现任名录；任命日期未核",
+      "role_source": {
+        "title": "山东大学现任领导及职业简介",
+        "url": "https://www.sdu.edu.cn/info/1078/69240.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业履历，未核部分留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "sdu-wuzhen",
+      "school_id": "sdu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "吴臻",
+      "role": "常务副校长",
+      "role_date": null,
+      "role_date_type": "官网现任名录；任命日期未核",
+      "role_source": {
+        "title": "山东大学现任领导及职业简介",
+        "url": "https://www.sdu.edu.cn/info/1074/1034.htm"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "山东大学",
+          "field": "运筹学与控制论",
+          "date": "1991-07",
+          "note": null
+        },
+        {
+          "stage": "硕士",
+          "institution": "山东大学",
+          "field": "运筹学与控制论",
+          "date": "1994-07",
+          "note": null
+        },
+        {
+          "stage": "博士",
+          "institution": "山东大学",
+          "field": "应用数学",
+          "date": "1997-07",
+          "note": null
+        }
+      ],
+      "education_source": {
+        "title": "公开学历履历",
+        "url": "https://faculty.sdu.edu.cn/wuzhen1/en/index.htm"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业履历，未核部分留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "sdu-wangmeiqin",
+      "school_id": "sdu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "王美琴",
+      "role": "副校长",
+      "role_date": null,
+      "role_date_type": "官网现任名录；任命日期未核",
+      "role_source": {
+        "title": "山东大学现任领导及职业简介",
+        "url": "https://www.sdu.edu.cn/info/1076/69228.htm"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "西安交通大学",
+          "field": null,
+          "date": "1996-07",
+          "note": null
+        },
+        {
+          "stage": "硕士",
+          "institution": "西安交通大学",
+          "field": null,
+          "date": "1999-07",
+          "note": null
+        },
+        {
+          "stage": "博士",
+          "institution": "山东大学",
+          "field": null,
+          "date": "2007-07",
+          "note": null
+        }
+      ],
+      "education_source": {
+        "title": "公开学历履历",
+        "url": "https://infosec.sdu.edu.cn/info/1030/1086.htm"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业履历，未核部分留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "sdu-sunjinpeng",
+      "school_id": "sdu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "孙金鹏",
+      "role": "校长助理",
+      "role_date": null,
+      "role_date_type": "官网现任名录；任命日期未核",
+      "role_source": {
+        "title": "山东大学现任领导及职业简介",
+        "url": "https://www.sdu.edu.cn/info/1079/70600.htm"
+      },
+      "education": [
+        {
+          "stage": "双学位",
+          "institution": "中国科学技术大学",
+          "field": "生物学、计算机科学",
+          "date": "1998",
+          "note": null
+        },
+        {
+          "stage": "博士",
+          "institution": "阿尔伯特·爱因斯坦医学院",
+          "field": "分子药理学",
+          "date": "2007",
+          "note": null
+        }
+      ],
+      "education_source": {
+        "title": "公开学历履历",
+        "url": "https://www.amri.sdu.edu.cn/info/1034/1111.htm"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业履历，未核部分留空。",
+      "retrieved_at": "2026-12-25"
     }
   ]
 }
