@@ -4094,6 +4094,607 @@
       },
       "notes": "职业履历按官网；未核字段留空。",
       "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "xmu-zhang-rong",
+      "school_id": "xmu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "张荣",
+      "role": "党委书记",
+      "role_date": "2022-03",
+      "role_date_type": "任职起始月份",
+      "role_source": {
+        "title": "厦门大学现任领导",
+        "url": "https://www.xmu.edu.cn/sdgl/xrld.htm"
+      },
+      "education": [
+        {
+          "stage": "本科毕业",
+          "institution": "南京大学",
+          "field": "物理学",
+          "date": "1983",
+          "note": "未核授位"
+        },
+        {
+          "stage": "硕士",
+          "institution": "南京大学",
+          "field": "半导体",
+          "date": "1986",
+          "note": null
+        },
+        {
+          "stage": "博士",
+          "institution": "南京大学",
+          "field": "半导体",
+          "date": "1995",
+          "note": null
+        }
+      ],
+      "education_source": {
+        "title": "厦门大学现任领导：张荣",
+        "url": "https://www.xmu.edu.cn/sdgl/xrld.htm"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "仅采用现任领导顶部名录；下方历史遗留简介不作为当前任职依据。任职月份见厦门大学历任领导：https://www.xmu.edu.cn/sdgl/lrld.htm",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "xmu-hu-wenping",
+      "school_id": "xmu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "胡文平",
+      "role": "校长、党委副书记",
+      "role_date": "2025-11",
+      "role_date_type": "任职起始月份",
+      "role_source": {
+        "title": "厦门大学现任领导",
+        "url": "https://www.xmu.edu.cn/sdgl/xrld.htm"
+      },
+      "education": [
+        {
+          "stage": "本科毕业",
+          "institution": "湖南大学",
+          "field": "化学化工",
+          "date": "1993",
+          "note": "未核授位"
+        },
+        {
+          "stage": "硕士",
+          "institution": "中国科学院金属研究所",
+          "field": null,
+          "date": "1996",
+          "note": null
+        },
+        {
+          "stage": "博士",
+          "institution": "中国科学院化学研究所",
+          "field": null,
+          "date": "1999",
+          "note": null
+        }
+      ],
+      "education_source": {
+        "title": "厦门大学现任领导：胡文平",
+        "url": "https://www.xmu.edu.cn/sdgl/xrld.htm"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "仅采用现任领导顶部名录；下方历史遗留简介不作为当前任职依据。任职月份见厦门大学历任领导：https://www.xmu.edu.cn/sdgl/lrld.htm",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "xmu-lin-dongwei",
+      "school_id": "xmu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "林东伟",
+      "role": "党委常务副书记",
+      "role_date": null,
+      "role_date_type": "名录查阅日期（任命日期未核）",
+      "role_source": {
+        "title": "厦门大学现任领导",
+        "url": "https://www.xmu.edu.cn/sdgl/xrld.htm"
+      },
+      "education": [
+        {
+          "stage": "本科毕业",
+          "institution": "厦门大学",
+          "field": "法律",
+          "date": "1992-07",
+          "note": "未核授位"
+        },
+        {
+          "stage": "硕士",
+          "institution": "厦门大学",
+          "field": "财政学",
+          "date": "2000-06",
+          "note": null
+        }
+      ],
+      "education_source": {
+        "title": "厦门大学现任领导：林东伟",
+        "url": "https://www.xmu.edu.cn/sdgl/xrld.htm"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "仅采用现任领导顶部名录；下方历史遗留简介不作为当前任职依据。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "xmu-huang-shenyong",
+      "school_id": "xmu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "黄身勇",
+      "role": "党委副书记、纪委书记",
+      "role_date": null,
+      "role_date_type": "名录查阅日期（任命日期未核）",
+      "role_source": {
+        "title": "厦门大学现任领导",
+        "url": "https://www.xmu.edu.cn/sdgl/xrld.htm"
+      },
+      "education": [
+        {
+          "stage": "本科毕业",
+          "institution": "福建师范大学",
+          "field": "政教",
+          "date": "1994-08",
+          "note": "未核授位"
+        },
+        {
+          "stage": "研究生学习",
+          "institution": "中央党校研究生院",
+          "field": "经济学（经济管理）",
+          "date": "2012-07",
+          "note": "仅学习学历，未核学位"
+        }
+      ],
+      "education_source": {
+        "title": "厦门大学现任领导：黄身勇",
+        "url": "https://www.xmu.edu.cn/sdgl/xrld.htm"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "仅采用现任领导顶部名录；下方历史遗留简介不作为当前任职依据。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "xmu-sun-li",
+      "school_id": "xmu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "孙理",
+      "role": "党委副书记",
+      "role_date": null,
+      "role_date_type": "名录查阅日期（任命日期未核）",
+      "role_source": {
+        "title": "厦门大学现任领导",
+        "url": "https://www.xmu.edu.cn/sdgl/xrld.htm"
+      },
+      "education": [
+        {
+          "stage": "本科毕业",
+          "institution": "厦门大学",
+          "field": "人类学",
+          "date": "1993-07",
+          "note": "未核授位"
+        },
+        {
+          "stage": "硕士",
+          "institution": "厦门大学",
+          "field": "金融学",
+          "date": "2001-07",
+          "note": null
+        }
+      ],
+      "education_source": {
+        "title": "厦门大学现任领导：孙理",
+        "url": "https://www.xmu.edu.cn/sdgl/xrld.htm"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "仅采用现任领导顶部名录；下方历史遗留简介不作为当前任职依据。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "xmu-fang-ying",
+      "school_id": "xmu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "方颖",
+      "role": "副校长",
+      "role_date": null,
+      "role_date_type": "名录查阅日期（任命日期未核）",
+      "role_source": {
+        "title": "厦门大学现任领导",
+        "url": "https://www.xmu.edu.cn/sdgl/xrld.htm"
+      },
+      "education": [
+        {
+          "stage": "本科毕业",
+          "institution": "复旦大学",
+          "field": "经济学",
+          "date": "1996",
+          "note": "未核授位"
+        },
+        {
+          "stage": "硕士",
+          "institution": "复旦大学",
+          "field": "经济学",
+          "date": "1999",
+          "note": null
+        },
+        {
+          "stage": "博士",
+          "institution": "匹兹堡大学",
+          "field": "经济学",
+          "date": "2006",
+          "note": null
+        }
+      ],
+      "education_source": {
+        "title": "厦门大学现任领导：方颖",
+        "url": "https://www.xmu.edu.cn/sdgl/xrld.htm"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "仅采用现任领导顶部名录；下方历史遗留简介不作为当前任职依据。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "xmu-shi-dalin",
+      "school_id": "xmu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "史大林",
+      "role": "副校长",
+      "role_date": null,
+      "role_date_type": "名录查阅日期（任命日期未核）",
+      "role_source": {
+        "title": "厦门大学现任领导",
+        "url": "https://www.xmu.edu.cn/sdgl/xrld.htm"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "厦门大学",
+          "field": "生物学",
+          "date": "2000",
+          "note": null
+        },
+        {
+          "stage": "硕士",
+          "institution": "香港科技大学",
+          "field": "生物学",
+          "date": "2003",
+          "note": null
+        },
+        {
+          "stage": "硕士",
+          "institution": "加州大学河滨分校",
+          "field": "环境科学",
+          "date": "2005",
+          "note": null
+        },
+        {
+          "stage": "博士",
+          "institution": "普林斯顿大学",
+          "field": "地球科学",
+          "date": "2011",
+          "note": null
+        }
+      ],
+      "education_source": {
+        "title": "厦门大学现任领导：史大林",
+        "url": "https://www.xmu.edu.cn/sdgl/xrld.htm"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "仅采用现任领导顶部名录；下方历史遗留简介不作为当前任职依据。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "xmu-you-yancheng",
+      "school_id": "xmu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "尤延铖",
+      "role": "副校长",
+      "role_date": null,
+      "role_date_type": "名录查阅日期（任命日期未核）",
+      "role_source": {
+        "title": "厦门大学现任领导",
+        "url": "https://www.xmu.edu.cn/sdgl/xrld.htm"
+      },
+      "education": [
+        {
+          "stage": "本科毕业",
+          "institution": "南京航空航天大学",
+          "field": "飞行器动力工程",
+          "date": "2003",
+          "note": "未核授位"
+        },
+        {
+          "stage": "博士",
+          "institution": "南京航空航天大学",
+          "field": "航空宇航推进理论与工程",
+          "date": "2008",
+          "note": null
+        }
+      ],
+      "education_source": {
+        "title": "厦门大学现任领导：尤延铖",
+        "url": "https://www.xmu.edu.cn/sdgl/xrld.htm"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "仅采用现任领导顶部名录；下方历史遗留简介不作为当前任职依据。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "xmu-wu-chaopeng",
+      "school_id": "xmu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "吴超鹏",
+      "role": "副校长",
+      "role_date": null,
+      "role_date_type": "名录查阅日期（任命日期未核）",
+      "role_source": {
+        "title": "厦门大学现任领导",
+        "url": "https://www.xmu.edu.cn/sdgl/xrld.htm"
+      },
+      "education": [
+        {
+          "stage": "本科毕业",
+          "institution": "华侨大学",
+          "field": "化学",
+          "date": "2001",
+          "note": "未核授位"
+        },
+        {
+          "stage": "硕士",
+          "institution": "厦门大学",
+          "field": "财务管理",
+          "date": "2004",
+          "note": null
+        },
+        {
+          "stage": "博士",
+          "institution": "厦门大学",
+          "field": "管理学",
+          "date": "2009",
+          "note": null
+        }
+      ],
+      "education_source": {
+        "title": "厦门大学现任领导：吴超鹏",
+        "url": "https://www.xmu.edu.cn/sdgl/xrld.htm"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "仅采用现任领导顶部名录；下方历史遗留简介不作为当前任职依据。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "xmu-li-zhiyong",
+      "school_id": "xmu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "李智勇",
+      "role": "副校长",
+      "role_date": null,
+      "role_date_type": "名录查阅日期（任命日期未核）",
+      "role_source": {
+        "title": "厦门大学现任领导",
+        "url": "https://www.xmu.edu.cn/sdgl/xrld.htm"
+      },
+      "education": [
+        {
+          "stage": "本科毕业",
+          "institution": "厦门大学",
+          "field": "生物",
+          "date": "1995-07",
+          "note": "未核授位"
+        },
+        {
+          "stage": "硕士",
+          "institution": "厦门大学",
+          "field": "法律",
+          "date": "2002-07",
+          "note": null
+        }
+      ],
+      "education_source": {
+        "title": "厦门大学现任领导：李智勇",
+        "url": "https://www.xmu.edu.cn/sdgl/xrld.htm"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "仅采用现任领导顶部名录；下方历史遗留简介不作为当前任职依据。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "xmu-chen-huaifeng",
+      "school_id": "xmu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "陈怀锋",
+      "role": "副校长",
+      "role_date": null,
+      "role_date_type": "名录查阅日期（任命日期未核）",
+      "role_source": {
+        "title": "厦门大学现任领导",
+        "url": "https://www.xmu.edu.cn/sdgl/xrld.htm"
+      },
+      "education": [
+        {
+          "stage": "本科毕业",
+          "institution": "厦门大学",
+          "field": "社会学",
+          "date": "2001-07",
+          "note": "未核授位"
+        },
+        {
+          "stage": "硕士",
+          "institution": "厦门大学",
+          "field": "行政管理",
+          "date": "2010-06",
+          "note": null
+        }
+      ],
+      "education_source": {
+        "title": "厦门大学现任领导：陈怀锋",
+        "url": "https://www.xmu.edu.cn/sdgl/xrld.htm"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "仅采用现任领导顶部名录；下方历史遗留简介不作为当前任职依据。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "xmu-gao-herong",
+      "school_id": "xmu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "高和荣",
+      "role": "党委常委",
+      "role_date": null,
+      "role_date_type": "名录查阅日期（任命日期未核）",
+      "role_source": {
+        "title": "厦门大学现任领导",
+        "url": "https://www.xmu.edu.cn/sdgl/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅采用现任领导顶部名录；下方历史遗留简介不作为当前任职依据。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "xmu-li-yongqiang",
+      "school_id": "xmu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "黎永强",
+      "role": "党委常委",
+      "role_date": null,
+      "role_date_type": "名录查阅日期（任命日期未核）",
+      "role_source": {
+        "title": "厦门大学现任领导",
+        "url": "https://www.xmu.edu.cn/sdgl/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅采用现任领导顶部名录；下方历史遗留简介不作为当前任职依据。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "xmu-yang-liu",
+      "school_id": "xmu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "杨柳",
+      "role": "党委常委",
+      "role_date": null,
+      "role_date_type": "名录查阅日期（任命日期未核）",
+      "role_source": {
+        "title": "厦门大学现任领导",
+        "url": "https://www.xmu.edu.cn/sdgl/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅采用现任领导顶部名录；下方历史遗留简介不作为当前任职依据。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "xmu-xie-zhaoxiong",
+      "school_id": "xmu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "谢兆雄",
+      "role": "校长助理",
+      "role_date": null,
+      "role_date_type": "名录查阅日期（任命日期未核）",
+      "role_source": {
+        "title": "厦门大学现任领导",
+        "url": "https://www.xmu.edu.cn/sdgl/xrld.htm"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "厦门大学",
+          "field": null,
+          "date": "1987",
+          "note": null
+        },
+        {
+          "stage": "硕士",
+          "institution": "厦门大学",
+          "field": null,
+          "date": "1990",
+          "note": null
+        },
+        {
+          "stage": "博士",
+          "institution": "厦门大学",
+          "field": null,
+          "date": "1995",
+          "note": null
+        }
+      ],
+      "education_source": {
+        "title": "谢兆雄｜厦门大学化学化工学院",
+        "url": "https://chem.xmu.edu.cn/info/1422/1295.htm"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "仅采用现任领导顶部名录；下方历史遗留简介不作为当前任职依据。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "xmu-ji-rongrong",
+      "school_id": "xmu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "纪荣嵘",
+      "role": "校长助理",
+      "role_date": null,
+      "role_date_type": "名录查阅日期（任命日期未核）",
+      "role_source": {
+        "title": "厦门大学现任领导",
+        "url": "https://www.xmu.edu.cn/sdgl/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅采用现任领导顶部名录；下方历史遗留简介不作为当前任职依据。",
+      "retrieved_at": "2026-12-25"
     }
   ]
 }
