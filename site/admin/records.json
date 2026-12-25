@@ -6246,6 +6246,323 @@
       "career_source": null,
       "notes": "仅公开职业任职；未核教育信息留空。",
       "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "tongji-zheng-qinghua",
+      "school_id": "tongji",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "郑庆华",
+      "role": "党委书记",
+      "role_date": "2025-04",
+      "role_date_type": "官方履历任职时间",
+      "role_source": {
+        "title": "同济大学职务官方资料",
+        "url": "https://www.tongji.edu.cn/info/2101/1461.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未披露信息不推断。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "tongji-zhu-xiaojie",
+      "school_id": "tongji",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "朱小杰",
+      "role": "党委常务副书记",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "同济大学职务官方资料",
+        "url": "https://www.tongji.edu.cn/xxgk/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未披露信息不推断。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "tongji-xu-tiefeng",
+      "school_id": "tongji",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "许铁峰",
+      "role": "党委副书记、纪委书记",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "同济大学职务官方资料",
+        "url": "https://www.tongji.edu.cn/xxgk/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未披露信息不推断。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "tongji-liu-run",
+      "school_id": "tongji",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "刘润",
+      "role": "党委副书记",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "同济大学职务官方资料",
+        "url": "https://www.tongji.edu.cn/xxgk/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未披露信息不推断。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "tongji-cao-jing",
+      "school_id": "tongji",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "曹静",
+      "role": "党委副书记",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "同济大学职务官方资料",
+        "url": "https://www.tongji.edu.cn/xxgk/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未披露信息不推断。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "tongji-yang-jinlong",
+      "school_id": "tongji",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "杨金龙",
+      "role": "校长",
+      "role_date": "2025-06",
+      "role_date_type": "官方履历任职时间",
+      "role_source": {
+        "title": "同济大学职务官方资料",
+        "url": "https://www.tongji.edu.cn/info/2141/1521.htm"
+      },
+      "education": [
+        {
+          "stage": "博士",
+          "institution": "中国科学技术大学",
+          "field": "",
+          "date": "1991",
+          "note": ""
+        }
+      ],
+      "education_source": {
+        "title": "学位公开履历",
+        "url": "https://casad.cas.cn/ysxx2022/ysmd/hxb/201911/t20191121_4724671.html"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未披露信息不推断。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "tongji-lv-peiming",
+      "school_id": "tongji",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "吕培明",
+      "role": "常务副校长",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "同济大学职务官方资料",
+        "url": "https://www.tongji.edu.cn/xxgk/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未披露信息不推断。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "tongji-tong-xiaohua",
+      "school_id": "tongji",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "童小华",
+      "role": "副校长",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "同济大学职务官方资料",
+        "url": "https://www.tongji.edu.cn/xxgk/xrld.htm"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "同济大学",
+          "field": "",
+          "date": "1993",
+          "note": ""
+        },
+        {
+          "stage": "硕士",
+          "institution": "同济大学",
+          "field": "",
+          "date": "1996",
+          "note": ""
+        },
+        {
+          "stage": "博士",
+          "institution": "同济大学",
+          "field": "",
+          "date": "1999",
+          "note": ""
+        }
+      ],
+      "education_source": {
+        "title": "学位公开履历",
+        "url": "https://www.tongji.edu.cn/info/1124/29406.htm"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未披露信息不推断。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "tongji-zhao-xianzhong",
+      "school_id": "tongji",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "赵宪忠",
+      "role": "副校长",
+      "role_date": "2023-05",
+      "role_date_type": "官方履历任职时间",
+      "role_source": {
+        "title": "同济大学职务官方资料",
+        "url": "https://www.tongji.edu.cn/info/2161/1571.htm"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "同济大学",
+          "field": "工业与民用建筑",
+          "date": "1994",
+          "note": ""
+        },
+        {
+          "stage": "博士",
+          "institution": "同济大学",
+          "field": "结构工程",
+          "date": "2000",
+          "note": ""
+        }
+      ],
+      "education_source": {
+        "title": "学位公开履历",
+        "url": "https://www.tongji.edu.cn/info/2161/1571.htm"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未披露信息不推断。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "tongji-shi-zhenming",
+      "school_id": "tongji",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "石振明",
+      "role": "副校长",
+      "role_date": "2023-11",
+      "role_date_type": "官方履历任职时间",
+      "role_source": {
+        "title": "同济大学职务官方资料",
+        "url": "https://www.tongji.edu.cn/info/2161/1561.htm"
+      },
+      "education": [
+        {
+          "stage": "博士",
+          "institution": "同济大学",
+          "field": "地下结构",
+          "date": "2006",
+          "note": ""
+        }
+      ],
+      "education_source": {
+        "title": "学位公开履历",
+        "url": "https://www.tongji.edu.cn/info/2161/1561.htm"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未披露信息不推断。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "tongji-xu-xuejun",
+      "school_id": "tongji",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "许学军",
+      "role": "副校长",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "同济大学职务官方资料",
+        "url": "https://www.tongji.edu.cn/xxgk/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未披露信息不推断。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "tongji-li-xiangning",
+      "school_id": "tongji",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "李翔宁",
+      "role": "副校长",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "同济大学职务官方资料",
+        "url": "https://www.tongji.edu.cn/xxgk/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未披露信息不推断。",
+      "retrieved_at": "2026-12-26"
     }
   ]
 }

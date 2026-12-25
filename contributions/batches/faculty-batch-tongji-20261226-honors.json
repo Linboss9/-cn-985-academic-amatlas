@@ -1,0 +1,743 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-tongji-20261226-honors",
+  "school_id": "tongji",
+  "retrieved_at": "2026-12-26",
+  "base_commit": "7546ca3938021c43bcfc7878b0d4b897a350e63d",
+  "selection": "同济物理国家级人才及荣休名录、测绘学院及院士名单交叉核实，共5位。",
+  "metrics": {
+    "minutes": 3,
+    "discovered": 5,
+    "reviewed": 5,
+    "pending": 0
+  },
+  "org_units": [
+    {
+      "id": "tongji-surveying",
+      "school_id": "tongji",
+      "name": "测绘与地理信息学院",
+      "type": "school",
+      "parent_id": "tongji",
+      "campus_ids": [],
+      "source_url": "https://celiang.tongji.edu.cn/info/1300/2397.htm"
+    }
+  ],
+  "people": [
+    {
+      "person_id": "tongji-ren-zhongzhou",
+      "name": "任中洲",
+      "school_id": "tongji",
+      "department_id": "tongji-physics",
+      "organization_id": "tongji-physics",
+      "department": "物理科学与工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://physics.tongji.edu.cn/info/1122/3282.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "tongji-ren-zhongzhou-s0",
+          "source_url": "https://physics.tongji.edu.cn/info/1122/3282.htm",
+          "event_id": "tongji-ren-zhongzhou-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "兰州大学",
+          "field": "现代物理系",
+          "start": "1979-09",
+          "end": "1983-07",
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "兰州大学",
+          "degree_award_source_url": "https://physics.tongji.edu.cn/info/1122/3282.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": "本科教育时期，明确获学士。"
+        },
+        {
+          "source_id": "tongji-ren-zhongzhou-s0",
+          "source_url": "https://physics.tongji.edu.cn/info/1122/3282.htm",
+          "event_id": "tongji-ren-zhongzhou-edu-2",
+          "event_kind": "degree_study",
+          "degree": "硕士",
+          "institution": "兰州大学",
+          "field": "现代物理系",
+          "start": "1983-09",
+          "end": "1985-07",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": "硕士研究生提前攻博，未称获得硕士学位。"
+        },
+        {
+          "source_id": "tongji-ren-zhongzhou-s0",
+          "source_url": "https://physics.tongji.edu.cn/info/1122/3282.htm",
+          "event_id": "tongji-ren-zhongzhou-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "南京大学",
+          "field": "物理系",
+          "start": "1985-09",
+          "end": "1988-06",
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "南京大学",
+          "degree_award_source_url": "https://physics.tongji.edu.cn/info/1122/3282.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": "明确获博士。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "tongji-ren-zhongzhou-s0",
+          "source_url": "https://physics.tongji.edu.cn/info/1122/3282.htm",
+          "institution": "同济大学物理科学与工程学院",
+          "title": "教授",
+          "start": "2017-10",
+          "end": null,
+          "status": "source_reported",
+          "note": "官网职业履历。"
+        },
+        {
+          "source_id": "tongji-ren-zhongzhou-s0",
+          "source_url": "https://physics.tongji.edu.cn/info/1122/3282.htm",
+          "institution": "南京大学物理系",
+          "title": "教授",
+          "start": "1996-04",
+          "end": null,
+          "status": "source_reported",
+          "note": "历史任职，终止日期未披露。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "tongji-ren-zhongzhou-s0",
+          "url": "https://physics.tongji.edu.cn/info/1122/3282.htm",
+          "title": "同济大学物理科学与工程学院任中洲",
+          "note": "学位、职业、杰青",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未披露的授位日期、指导关系及论文题录不推断。"
+      ],
+      "research_interests": [
+        "理论物理",
+        "原子核结构"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "tongji-ren-zhongzhou-s0",
+          "source_url": "https://physics.tongji.edu.cn/info/1122/3282.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金",
+          "year": 2001,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "公开职业资料部分核实",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-tongji-20261226-honors"
+    },
+    {
+      "person_id": "tongji-cheng-xinbin",
+      "name": "程鑫彬",
+      "school_id": "tongji",
+      "department_id": "tongji-physics",
+      "organization_id": "tongji-physics",
+      "department": "物理科学与工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://faculty.tongji.edu.cn/chengxinbin/zh_CN/",
+      "listed_role": "教授、院长",
+      "listed_title": "教授、院长",
+      "education": [
+        {
+          "source_id": "tongji-cheng-xinbin-s0",
+          "source_url": "https://faculty.tongji.edu.cn/chengxinbin/zh_CN/",
+          "event_id": "tongji-cheng-xinbin-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "同济大学",
+          "field": "应用物理学",
+          "start": "2000-09",
+          "end": "2004-06",
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "同济大学",
+          "degree_award_source_url": "https://faculty.tongji.edu.cn/chengxinbin/zh_CN/",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": "教育经历明确学士。"
+        },
+        {
+          "source_id": "tongji-cheng-xinbin-s0",
+          "source_url": "https://faculty.tongji.edu.cn/chengxinbin/zh_CN/",
+          "event_id": "tongji-cheng-xinbin-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "同济大学",
+          "field": "光学",
+          "start": "2004-09",
+          "end": null,
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "同济大学",
+          "degree_award_source_url": "https://faculty.tongji.edu.cn/chengxinbin/zh_CN/",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": "个人主页结束2008年1月，研究所页面2008年5月；月分不确定。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "tongji-cheng-xinbin-s0",
+          "source_url": "https://faculty.tongji.edu.cn/chengxinbin/zh_CN/",
+          "institution": "同济大学物理科学与工程学院",
+          "title": "教授",
+          "start": "2015-12",
+          "end": null,
+          "status": "source_reported",
+          "note": "教师个人主页"
+        },
+        {
+          "source_id": "tongji-cheng-xinbin-s0",
+          "source_url": "https://faculty.tongji.edu.cn/chengxinbin/zh_CN/",
+          "institution": "同济大学物理科学与工程学院",
+          "title": "院长",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "教师个人主页"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "tongji-cheng-xinbin-s0",
+          "url": "https://faculty.tongji.edu.cn/chengxinbin/zh_CN/",
+          "title": "同济大学教师主页程鑫彬",
+          "note": "学士博士、教授院长",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "tongji-cheng-xinbin-s1",
+          "url": "https://ipoe.tongji.edu.cn/info/1471/1205.htm",
+          "title": "同济大学精密光学工程技术研究所程鑫彬",
+          "note": "杰青2019年；博士结束月份与个人主页不同",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未披露的授位日期、指导关系及论文题录不推断。"
+      ],
+      "research_interests": [
+        "微纳光学",
+        "纳米计量",
+        "计算成像"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "tongji-cheng-xinbin-s1",
+          "source_url": "https://ipoe.tongji.edu.cn/info/1471/1205.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金",
+          "year": 2019,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "公开职业资料部分核实",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-tongji-20261226-honors"
+    },
+    {
+      "person_id": "tongji-chen-hong",
+      "name": "陈鸿",
+      "school_id": "tongji",
+      "department_id": "tongji-physics",
+      "organization_id": "tongji-physics",
+      "department": "物理科学与工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://physics.tongji.edu.cn/info/1124/3110.htm",
+      "listed_role": "荣休特聘教授",
+      "listed_title": "荣休特聘教授",
+      "education": [
+        {
+          "source_id": "tongji-chen-hong-s0",
+          "source_url": "https://physics.tongji.edu.cn/info/1124/3110.htm",
+          "event_id": "tongji-chen-hong-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": "本科",
+          "institution": "复旦大学",
+          "field": "物理系",
+          "start": null,
+          "end": "1982",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": "本科毕业，未明示学士。"
+        },
+        {
+          "source_id": "tongji-chen-hong-s0",
+          "source_url": "https://physics.tongji.edu.cn/info/1124/3110.htm",
+          "event_id": "tongji-chen-hong-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "上海交通大学",
+          "field": "应用物理系",
+          "start": null,
+          "end": "1986",
+          "degree_awarded": true,
+          "degree_awarded_date": "1986",
+          "degree_awarding_institution": "上海交通大学",
+          "degree_award_source_url": "https://physics.tongji.edu.cn/info/1124/3110.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": "1986年底取得理学博士。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "tongji-chen-hong-s0",
+          "source_url": "https://physics.tongji.edu.cn/info/1124/3110.htm",
+          "institution": "同济大学物理科学与工程学院",
+          "title": "荣休特聘教授",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "来源归于荣休国家级人才；休退时间未披露。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "tongji-chen-hong-s0",
+          "url": "https://physics.tongji.edu.cn/info/1124/3110.htm",
+          "title": "同济大学物理科学与工程学院荣休国家级人才陈鸿",
+          "note": "学历、职业、杰青1997",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未披露的授位日期、指导关系及论文题录不推断。"
+      ],
+      "research_interests": [
+        "光子人工微结构材料"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "tongji-chen-hong-s0",
+          "source_url": "https://physics.tongji.edu.cn/info/1124/3110.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金",
+          "year": 1997,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "公开职业资料部分核实",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-tongji-20261226-honors"
+    },
+    {
+      "person_id": "tongji-wang-zhanshan",
+      "name": "王占山",
+      "school_id": "tongji",
+      "department_id": "tongji-physics",
+      "organization_id": "tongji-physics",
+      "department": "物理科学与工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://physics.tongji.edu.cn/info/1122/3280.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "tongji-wang-zhanshan-s0",
+          "source_url": "https://physics.tongji.edu.cn/info/1122/3280.htm",
+          "event_id": "tongji-wang-zhanshan-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "南开大学",
+          "field": "物理",
+          "start": "1981-09",
+          "end": "1985-07",
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "南开大学",
+          "degree_award_source_url": "https://physics.tongji.edu.cn/info/1122/3280.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": "明确学士。"
+        },
+        {
+          "source_id": "tongji-wang-zhanshan-s0",
+          "source_url": "https://physics.tongji.edu.cn/info/1122/3280.htm",
+          "event_id": "tongji-wang-zhanshan-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "中国科学院长春光学精密机械研究所",
+          "field": "光学",
+          "start": "1985-08",
+          "end": "1988-07",
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "中国科学院长春光学精密机械研究所",
+          "degree_award_source_url": "https://physics.tongji.edu.cn/info/1122/3280.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": "按来源历史机构名称记录。"
+        },
+        {
+          "source_id": "tongji-wang-zhanshan-s0",
+          "source_url": "https://physics.tongji.edu.cn/info/1122/3280.htm",
+          "event_id": "tongji-wang-zhanshan-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "中国科学院上海光学精密机械研究所",
+          "field": "光学",
+          "start": "1991-09",
+          "end": "1996-04",
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "中国科学院上海光学精密机械研究所",
+          "degree_award_source_url": "https://physics.tongji.edu.cn/info/1122/3280.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": "按来源历史机构名称记录。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "tongji-wang-zhanshan-s0",
+          "source_url": "https://physics.tongji.edu.cn/info/1122/3280.htm",
+          "institution": "同济大学物理科学与工程学院",
+          "title": "教授",
+          "start": "2001-04",
+          "end": null,
+          "status": "source_reported",
+          "note": "官网职业履历"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "tongji-wang-zhanshan-s0",
+          "url": "https://physics.tongji.edu.cn/info/1122/3280.htm",
+          "title": "同济大学物理科学与工程学院王占山",
+          "note": "学士、硕士、博士及职业，2008杰青",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "tongji-wang-zhanshan-s1",
+          "url": "https://physics.tongji.edu.cn/info/1077/3613.htm",
+          "title": "同济大学物理科学与工程学院2024年讲座",
+          "note": "基金委杰出青年基金",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未披露的授位日期、指导关系及论文题录不推断。"
+      ],
+      "research_interests": [
+        "光学薄膜",
+        "精密成像",
+        "X射线光学"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "tongji-wang-zhanshan-s0",
+          "source_url": "https://physics.tongji.edu.cn/info/1122/3280.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金",
+          "year": 2008,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "公开职业资料部分核实",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-tongji-20261226-honors"
+    },
+    {
+      "person_id": "tongji-tong-xiaohua",
+      "name": "童小华",
+      "school_id": "tongji",
+      "department_id": "tongji-surveying",
+      "organization_id": "tongji-surveying",
+      "department": "测绘与地理信息学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://celiang.tongji.edu.cn/info/1300/2397.htm",
+      "listed_role": "教授、副校长",
+      "listed_title": "教授、副校长",
+      "education": [
+        {
+          "source_id": "tongji-tong-xiaohua-s1",
+          "source_url": "https://www.tongji.edu.cn/info/1124/29406.htm",
+          "event_id": "tongji-tong-xiaohua-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "同济大学",
+          "field": null,
+          "start": null,
+          "end": "1993",
+          "degree_awarded": true,
+          "degree_awarded_date": "1993",
+          "degree_awarding_institution": "同济大学",
+          "degree_award_source_url": "https://www.tongji.edu.cn/info/1124/29406.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": "学校院士介绍明确获学位。"
+        },
+        {
+          "source_id": "tongji-tong-xiaohua-s1",
+          "source_url": "https://www.tongji.edu.cn/info/1124/29406.htm",
+          "event_id": "tongji-tong-xiaohua-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "同济大学",
+          "field": null,
+          "start": null,
+          "end": "1996",
+          "degree_awarded": true,
+          "degree_awarded_date": "1996",
+          "degree_awarding_institution": "同济大学",
+          "degree_award_source_url": "https://www.tongji.edu.cn/info/1124/29406.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": "学校院士介绍明确获学位。"
+        },
+        {
+          "source_id": "tongji-tong-xiaohua-s1",
+          "source_url": "https://www.tongji.edu.cn/info/1124/29406.htm",
+          "event_id": "tongji-tong-xiaohua-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "同济大学",
+          "field": null,
+          "start": null,
+          "end": "1999",
+          "degree_awarded": true,
+          "degree_awarded_date": "1999",
+          "degree_awarding_institution": "同济大学",
+          "degree_award_source_url": "https://www.tongji.edu.cn/info/1124/29406.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": "学校院士介绍明确获学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "tongji-tong-xiaohua-s0",
+          "source_url": "https://celiang.tongji.edu.cn/info/1300/2397.htm",
+          "institution": "同济大学测绘与地理信息学院",
+          "title": "教授",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "学院师资介绍。"
+        },
+        {
+          "source_id": "tongji-tong-xiaohua-s0",
+          "source_url": "https://celiang.tongji.edu.cn/info/1300/2397.htm",
+          "institution": "同济大学",
+          "title": "副校长",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "学院师资介绍与现任名录。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "tongji-tong-xiaohua-s0",
+          "url": "https://celiang.tongji.edu.cn/info/1300/2397.htm",
+          "title": "同济大学测绘学院童小华",
+          "note": "教授及副校长、杰青、长江",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "tongji-tong-xiaohua-s1",
+          "url": "https://www.tongji.edu.cn/info/1124/29406.htm",
+          "title": "同济大学院士童小华",
+          "note": "1993、1996、1999年学士硕士博士",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "tongji-tong-xiaohua-s2",
+          "url": "https://www.cae.cn/cae/sites/main/jump.jsp?columnid1=0&oid=20231127173435061253180",
+          "title": "中国工程院童小华院士百科",
+          "note": "2023年院士，1999博士",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未披露的授位日期、指导关系及论文题录不推断。"
+      ],
+      "research_interests": [
+        "测绘遥感",
+        "空间信息质量"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "tongji-tong-xiaohua-s2",
+          "source_url": "https://www.cae.cn/cae/sites/main/jump.jsp?columnid1=0&oid=20231127173435061253180",
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": 2023,
+          "verification_status": "verified_award"
+        },
+        {
+          "source_id": "tongji-tong-xiaohua-s0",
+          "source_url": "https://celiang.tongji.edu.cn/info/1300/2397.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金",
+          "year": null,
+          "verification_status": "verified_award"
+        },
+        {
+          "source_id": "tongji-tong-xiaohua-s0",
+          "source_url": "https://celiang.tongji.edu.cn/info/1300/2397.htm",
+          "kind": "changjiang",
+          "label": "教育部“长江学者”特聘教授",
+          "year": null,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "公开职业资料部分核实",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-tongji-20261226-honors"
+    }
+  ],
+  "revisions": []
+}
