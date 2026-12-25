@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-26",
   "records": [
     {
       "id": "thu-qiu-yong",
@@ -4695,6 +4695,440 @@
       "career_source": null,
       "notes": "仅采用现任领导顶部名录；下方历史遗留简介不作为当前任职依据。",
       "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "dlut-xiang-changle",
+      "school_id": "dlut",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "项昌乐",
+      "role": "党委书记",
+      "role_date": null,
+      "role_date_type": "名录查阅日期（任命日期未核）",
+      "role_source": {
+        "title": "大连理工大学官方职业名录",
+        "url": "https://www.dlut.edu.cn/xxgk/xrld.htm"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "北京工业学院",
+          "field": null,
+          "date": "1984",
+          "note": null
+        },
+        {
+          "stage": "硕士",
+          "institution": "北京工业学院",
+          "field": null,
+          "date": "1987",
+          "note": null
+        },
+        {
+          "stage": "博士",
+          "institution": "北京理工大学",
+          "field": null,
+          "date": "2001",
+          "note": null
+        }
+      ],
+      "education_source": {
+        "title": "项昌乐｜官方职业资料",
+        "url": "https://edf.dlut.edu.cn/gywo_men/zzjg.htm"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未核字段留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "dlut-gao-xiang",
+      "school_id": "dlut",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "高翔",
+      "role": "校长、党委副书记",
+      "role_date": null,
+      "role_date_type": "名录查阅日期（任命日期未核）",
+      "role_source": {
+        "title": "大连理工大学官方职业名录",
+        "url": "https://www.dlut.edu.cn/xxgk/xrld.htm"
+      },
+      "education": [
+        {
+          "stage": "博士",
+          "institution": "浙江大学",
+          "field": null,
+          "date": "1995",
+          "note": null
+        }
+      ],
+      "education_source": {
+        "title": "高翔｜官方职业资料",
+        "url": "https://www.cae.cn/cae/html/main/colys/27266128.html"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未核字段留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "dlut-song-dan",
+      "school_id": "dlut",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "宋丹",
+      "role": "党委常务副书记",
+      "role_date": null,
+      "role_date_type": "名录查阅日期（任命日期未核）",
+      "role_source": {
+        "title": "大连理工大学官方职业名录",
+        "url": "https://www.dlut.edu.cn/xxgk/xrld.htm"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "大连理工大学",
+          "field": "生产过程自动化",
+          "date": "1991-07",
+          "note": null
+        },
+        {
+          "stage": "硕士",
+          "institution": "大连理工大学",
+          "field": "系统工程",
+          "date": "1999-04",
+          "note": null
+        },
+        {
+          "stage": "博士",
+          "institution": "大连理工大学",
+          "field": "管理科学与工程",
+          "date": "2007-04",
+          "note": null
+        }
+      ],
+      "education_source": {
+        "title": "宋丹｜官方职业资料",
+        "url": "https://gdjyyjzx.dlut.edu.cn/info/1039/1402.htm"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未核字段留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "dlut-li-chengen",
+      "school_id": "dlut",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "李成恩",
+      "role": "党委常委、副校长",
+      "role_date": null,
+      "role_date_type": "名录查阅日期（任命日期未核）",
+      "role_source": {
+        "title": "大连理工大学官方职业名录",
+        "url": "https://www.dlut.edu.cn/xxgk/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未核字段留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "dlut-zhang-chi",
+      "school_id": "dlut",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "张弛",
+      "role": "党委常委、副校长",
+      "role_date": "2022-05",
+      "role_date_type": "任职起始月份",
+      "role_source": {
+        "title": "大连理工大学官方职业名录",
+        "url": "https://www.dlut.edu.cn/xxgk/xrld.htm"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "大连理工大学",
+          "field": "港口工程",
+          "date": "1998-07",
+          "note": null
+        },
+        {
+          "stage": "博士",
+          "institution": "大连理工大学",
+          "field": "水文学及水资源",
+          "date": "2006-03",
+          "note": null
+        }
+      ],
+      "education_source": {
+        "title": "张弛｜官方职业资料",
+        "url": "https://faculty.dlut.edu.cn/chizhang/zh_CN/index/717287/list/index.htm"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未核字段留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "dlut-wu-haowei",
+      "school_id": "dlut",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "吴豪伟",
+      "role": "党委副书记、纪委书记、国家监委驻大连理工大学监察专员",
+      "role_date": null,
+      "role_date_type": "名录查阅日期（任命日期未核）",
+      "role_source": {
+        "title": "大连理工大学官方职业名录",
+        "url": "https://www.dlut.edu.cn/xxgk/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未核字段留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "dlut-wang-bo",
+      "school_id": "dlut",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "王博",
+      "role": "党委常委、副校长",
+      "role_date": null,
+      "role_date_type": "名录查阅日期（任命日期未核）",
+      "role_source": {
+        "title": "大连理工大学官方职业名录",
+        "url": "https://www.dlut.edu.cn/xxgk/xrld.htm"
+      },
+      "education": [
+        {
+          "stage": "博士",
+          "institution": "大连理工大学",
+          "field": null,
+          "date": null,
+          "note": null
+        }
+      ],
+      "education_source": {
+        "title": "王博｜官方职业资料",
+        "url": "https://faculty.dlut.edu.cn/wangbo/zh_CN/index.htm"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未核字段留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "dlut-kang-xudong",
+      "school_id": "dlut",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "康旭东",
+      "role": "党委常委、副校长",
+      "role_date": null,
+      "role_date_type": "名录查阅日期（任命日期未核）",
+      "role_source": {
+        "title": "大连理工大学官方职业名录",
+        "url": "https://www.dlut.edu.cn/xxgk/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未核字段留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "dlut-wang-zhiwei",
+      "school_id": "dlut",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "王志伟",
+      "role": "党委副书记、组织部部长、统战部部长",
+      "role_date": null,
+      "role_date_type": "名录查阅日期（任命日期未核）",
+      "role_source": {
+        "title": "大连理工大学官方职业名录",
+        "url": "https://www.dlut.edu.cn/xxgk/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未核字段留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "dlut-liu-wei",
+      "school_id": "dlut",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "刘巍",
+      "role": "党委常委、副校长",
+      "role_date": null,
+      "role_date_type": "名录查阅日期（任命日期未核）",
+      "role_source": {
+        "title": "大连理工大学官方职业名录",
+        "url": "https://www.dlut.edu.cn/xxgk/xrld.htm"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "华北电力大学",
+          "field": "机械工程及自动化",
+          "date": "2001-06",
+          "note": null
+        },
+        {
+          "stage": "硕士",
+          "institution": "大连理工大学",
+          "field": "机械电子工程",
+          "date": "2003-09",
+          "note": null
+        },
+        {
+          "stage": "博士",
+          "institution": "大连理工大学",
+          "field": "机械电子工程",
+          "date": "2007-04",
+          "note": null
+        }
+      ],
+      "education_source": {
+        "title": "刘巍｜官方职业资料",
+        "url": "https://faculty.dlut.edu.cn/WeiLiuDUT/zh_CN/index.htm"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未核字段留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "dlut-han-yi",
+      "school_id": "dlut",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "韩轶",
+      "role": "党委常委、宣传部部长",
+      "role_date": null,
+      "role_date_type": "名录查阅日期（任命日期未核）",
+      "role_source": {
+        "title": "大连理工大学官方职业名录",
+        "url": "https://www.dlut.edu.cn/xxgk/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未核字段留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "dlut-zhan-jingjing",
+      "school_id": "dlut",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "占敬敬",
+      "role": "校长助理",
+      "role_date": null,
+      "role_date_type": "名录查阅日期（任命日期未核）",
+      "role_source": {
+        "title": "大连理工大学官方职业名录",
+        "url": "https://www.dlut.edu.cn/xxgk/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未核字段留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "dlut-zhang-jiyong",
+      "school_id": "dlut",
+      "campus": "校级",
+      "category": "finance",
+      "department": "财务处",
+      "name": "张积勇",
+      "role": "处长、内控办公室主任",
+      "role_date": null,
+      "role_date_type": "名录查阅日期（任命日期未核）",
+      "role_source": {
+        "title": "大连理工大学官方职业名录",
+        "url": "https://edf.dlut.edu.cn/gywo_men/zzjg.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未核字段留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "dlut-li-xiaodan",
+      "school_id": "dlut",
+      "campus": "校级",
+      "category": "other",
+      "department": "国内合作与联络处",
+      "name": "李晓丹",
+      "role": "处长",
+      "role_date": "2025-09",
+      "role_date_type": "任职起始月份",
+      "role_source": {
+        "title": "大连理工大学官方职业名录",
+        "url": "https://edf.dlut.edu.cn/gywo_men/zzjg.htm"
+      },
+      "education": [
+        {
+          "stage": "本科毕业",
+          "institution": "大连理工大学",
+          "field": null,
+          "date": null,
+          "note": "未核授位"
+        },
+        {
+          "stage": "硕士研究生毕业",
+          "institution": "大连理工大学",
+          "field": null,
+          "date": null,
+          "note": "未核授位"
+        },
+        {
+          "stage": "博士研究生毕业",
+          "institution": "大连理工大学",
+          "field": null,
+          "date": null,
+          "note": "未核授位"
+        }
+      ],
+      "education_source": {
+        "title": "李晓丹｜官方职业资料",
+        "url": "https://edf.dlut.edu.cn/gywo_men/zzjg.htm"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未核字段留空。",
+      "retrieved_at": "2026-12-26"
     }
   ]
 }
