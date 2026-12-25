@@ -3358,6 +3358,360 @@
       "career_source": null,
       "notes": "公开职业履历，未核部分留空。",
       "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "scu-ganlin",
+      "school_id": "scu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "甘霖",
+      "role": "党委书记",
+      "role_date": "2022-05",
+      "role_date_type": "官网历史任职起始月份",
+      "role_source": {
+        "title": "四川大学领导架构",
+        "url": "https://www.scu.edu.cn/xxgk/ldjg.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业资料，未核字段留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "scu-wangjinsong",
+      "school_id": "scu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "汪劲松",
+      "role": "校长、党委副书记",
+      "role_date": "2023-02",
+      "role_date_type": "官网历史任职起始月份",
+      "role_source": {
+        "title": "四川大学领导架构",
+        "url": "https://www.scu.edu.cn/xxgk/ldjg.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [
+        {
+          "date": null,
+          "text": "曾任清华大学副校长、电子科技大学校长、西北工业大学校长"
+        }
+      ],
+      "career_source": {
+        "title": "四川大学现任领导：汪劲松",
+        "url": "https://www.scu.edu.cn/info/1802/33254.htm"
+      },
+      "notes": "仅公开职业资料，未核字段留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "scu-chuliangyin",
+      "school_id": "scu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "褚良银",
+      "role": "常务副校长",
+      "role_date": null,
+      "role_date_type": "官网现任名录；任命日期未核",
+      "role_source": {
+        "title": "四川大学领导架构",
+        "url": "https://www.scu.edu.cn/xxgk/ldjg.htm"
+      },
+      "education": [
+        {
+          "stage": "博士",
+          "institution": "东北大学",
+          "field": null,
+          "date": null,
+          "note": "系名录明确博士学位学校。"
+        }
+      ],
+      "education_source": {
+        "title": "化学工程系教学科研岗",
+        "url": "https://ce.scu.edu.cn/info/1089/12062.htm"
+      },
+      "career": [
+        {
+          "date": null,
+          "text": "曾任化学工程学院院长、科学技术发展研究院院长、副校长"
+        }
+      ],
+      "career_source": {
+        "title": "四川大学现任领导：褚良银",
+        "url": "https://www.scu.edu.cn/info/1804/33256.htm"
+      },
+      "notes": "仅公开职业资料，未核字段留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "scu-zhangzhuo",
+      "school_id": "scu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "张卓",
+      "role": "党委副书记、纪委书记",
+      "role_date": null,
+      "role_date_type": "官网现任名录；任命日期未核",
+      "role_source": {
+        "title": "四川大学领导架构",
+        "url": "https://www.scu.edu.cn/xxgk/ldjg.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业资料，未核字段留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "scu-lizhengchi",
+      "school_id": "scu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "李正赤",
+      "role": "党委副书记",
+      "role_date": null,
+      "role_date_type": "官网现任名录；任命日期未核",
+      "role_source": {
+        "title": "四川大学领导架构",
+        "url": "https://www.scu.edu.cn/xxgk/ldjg.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业资料，未核字段留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "scu-liuxiaohu",
+      "school_id": "scu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "刘晓虎",
+      "role": "党委副书记",
+      "role_date": null,
+      "role_date_type": "官网现任名录；任命日期未核",
+      "role_source": {
+        "title": "四川大学领导架构",
+        "url": "https://www.scu.edu.cn/xxgk/ldjg.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业资料，未核字段留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "scu-huangyuan",
+      "school_id": "scu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "黄园",
+      "role": "党委副书记",
+      "role_date": null,
+      "role_date_type": "官网现任名录；任命日期未核",
+      "role_source": {
+        "title": "四川大学领导架构",
+        "url": "https://www.scu.edu.cn/xxgk/ldjg.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业资料，未核字段留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "scu-yeling",
+      "school_id": "scu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "叶玲",
+      "role": "副校长",
+      "role_date": null,
+      "role_date_type": "官网现任名录；任命日期未核",
+      "role_source": {
+        "title": "四川大学领导架构",
+        "url": "https://www.scu.edu.cn/xxgk/ldjg.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业资料，未核字段留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "scu-youjinsong",
+      "school_id": "scu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "游劲松",
+      "role": "副校长",
+      "role_date": null,
+      "role_date_type": "官网现任名录；任命日期未核",
+      "role_source": {
+        "title": "四川大学领导架构",
+        "url": "https://www.scu.edu.cn/xxgk/ldjg.htm"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "重庆大学",
+          "field": "应用化学",
+          "date": "1989-06",
+          "note": null
+        },
+        {
+          "stage": "硕士",
+          "institution": "四川大学",
+          "field": "有机化学",
+          "date": "1995-06",
+          "note": null
+        },
+        {
+          "stage": "博士",
+          "institution": "四川大学",
+          "field": "有机化学",
+          "date": "1998-06",
+          "note": null
+        }
+      ],
+      "education_source": {
+        "title": "游劲松｜化学学院学习经历",
+        "url": "https://chem.scu.edu.cn/info/1242/4431.htm"
+      },
+      "career": [
+        {
+          "date": "2017-06",
+          "text": "化学学院院长（历史）"
+        }
+      ],
+      "career_source": {
+        "title": "四川大学现任领导：游劲松",
+        "url": "https://www.scu.edu.cn/info/1806/33266.htm"
+      },
+      "notes": "仅公开职业资料，未核字段留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "scu-liuchao",
+      "school_id": "scu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "刘超",
+      "role": "副校长",
+      "role_date": null,
+      "role_date_type": "官网现任名录；任命日期未核",
+      "role_source": {
+        "title": "四川大学领导架构",
+        "url": "https://www.scu.edu.cn/xxgk/ldjg.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业资料，未核字段留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "scu-hanfang",
+      "school_id": "scu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "韩芳",
+      "role": "副校长",
+      "role_date": null,
+      "role_date_type": "官网现任名录；任命日期未核",
+      "role_source": {
+        "title": "四川大学领导架构",
+        "url": "https://www.scu.edu.cn/xxgk/ldjg.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业资料，未核字段留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "scu-xionglin",
+      "school_id": "scu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "熊林",
+      "role": "副校长",
+      "role_date": null,
+      "role_date_type": "官网现任名录；任命日期未核",
+      "role_source": {
+        "title": "四川大学领导架构",
+        "url": "https://www.scu.edu.cn/xxgk/ldjg.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业资料，未核字段留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "scu-wangjinyou",
+      "school_id": "scu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "王金友",
+      "role": "党委常委",
+      "role_date": null,
+      "role_date_type": "官网现任名录；任命日期未核",
+      "role_source": {
+        "title": "四川大学领导架构",
+        "url": "https://www.scu.edu.cn/xxgk/ldjg.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业资料，未核字段留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "scu-xuhaixin",
+      "school_id": "scu",
+      "campus": "校区未细分",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "徐海鑫",
+      "role": "党委常委",
+      "role_date": null,
+      "role_date_type": "官网现任名录；任命日期未核",
+      "role_source": {
+        "title": "四川大学领导架构",
+        "url": "https://www.scu.edu.cn/xxgk/ldjg.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业资料，未核字段留空。",
+      "retrieved_at": "2026-12-25"
     }
   ]
 }
