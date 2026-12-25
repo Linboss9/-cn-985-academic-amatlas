@@ -1624,6 +1624,268 @@
       },
       "notes": "仅公开职业履历；未明确授位机构留空。",
       "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "whu-zhu-kongjun",
+      "school_id": "whu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校行政",
+      "name": "朱孔军",
+      "role": "党委书记",
+      "role_date": "2025-09",
+      "role_date_type": "官网明确任职年月",
+      "role_source": {
+        "title": "武汉大学现任领导或历任领导",
+        "url": "https://www.whu.edu.cn/xxgk/lrld.htm?urltype=tree.TreeTempUrl&wbtreeid=1155"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [
+        {
+          "date": "2024-09",
+          "text": "任中山大学党委书记。"
+        }
+      ],
+      "career_source": {
+        "title": "学校公开职业履历",
+        "url": "https://www.whu.edu.cn/info/5861/258404.htm"
+      },
+      "notes": "仅公开职业履历；未明确授位机构留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "whu-zhang-pingwen",
+      "school_id": "whu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校行政",
+      "name": "张平文",
+      "role": "校长、党委副书记",
+      "role_date": "2022-12",
+      "role_date_type": "官网明确任职年月",
+      "role_source": {
+        "title": "武汉大学现任领导或历任领导",
+        "url": "https://www.whu.edu.cn/info/5871/201274.htm"
+      },
+      "education": [
+        {
+          "stage": "本科阶段",
+          "institution": "北京大学",
+          "field": "数学",
+          "date": "1988",
+          "note": "来源仅说明毕业，未明确授位。"
+        },
+        {
+          "stage": "博士",
+          "institution": "北京大学",
+          "field": null,
+          "date": "1992",
+          "note": null
+        }
+      ],
+      "education_source": {
+        "title": "院士官方简介",
+        "url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201512/t20151224_4502104.html"
+      },
+      "career": [
+        {
+          "date": "2023-11",
+          "text": "任武汉数学与智能研究院院长。"
+        }
+      ],
+      "career_source": {
+        "title": "学校公开职业履历",
+        "url": "https://news.whu.edu.cn/info/2301/504727.htm"
+      },
+      "notes": "仅公开职业履历；未明确授位机构留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "whu-song-baoliang",
+      "school_id": "whu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校行政",
+      "name": "宋保亮",
+      "role": "党委常委、常务副校长",
+      "role_date": null,
+      "role_date_type": "官网当前名录，起始日期未核实",
+      "role_source": {
+        "title": "武汉大学现任领导或历任领导",
+        "url": "https://www.whu.edu.cn/info/9751/256404.htm"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "南京大学",
+          "field": null,
+          "date": "1997",
+          "note": null
+        },
+        {
+          "stage": "博士",
+          "institution": "中国科学院上海生命科学研究院生物化学与细胞生物学研究所",
+          "field": null,
+          "date": "2002",
+          "note": null
+        }
+      ],
+      "education_source": {
+        "title": "院士官方简介",
+        "url": "https://www.whu.edu.cn/info/7231/202074.htm"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业履历；未明确授位机构留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "whu-shen-zhuanghai",
+      "school_id": "whu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校行政",
+      "name": "沈壮海",
+      "role": "党委常务副书记",
+      "role_date": null,
+      "role_date_type": "官网当前名录，起始日期未核实",
+      "role_source": {
+        "title": "武汉大学现任领导或历任领导",
+        "url": "https://www.whu.edu.cn/info/5901/201364.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业履历；未明确授位机构留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "whu-qu-wenqian",
+      "school_id": "whu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校行政",
+      "name": "屈文谦",
+      "role": "党委副书记",
+      "role_date": null,
+      "role_date_type": "官网当前名录，起始日期未核实",
+      "role_source": {
+        "title": "武汉大学现任领导或历任领导",
+        "url": "https://news.whu.edu.cn/info/1002/503717.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业履历；未明确授位机构留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "whu-wang-han",
+      "school_id": "whu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校行政",
+      "name": "王晗",
+      "role": "党委副书记、纪委书记、国家监委驻武汉大学监察专员",
+      "role_date": null,
+      "role_date_type": "官网当前名录，起始日期未核实",
+      "role_source": {
+        "title": "武汉大学现任领导或历任领导",
+        "url": "https://news.whu.edu.cn/info/1002/503717.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业履历；未明确授位机构留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "whu-zhu-deyou",
+      "school_id": "whu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校行政",
+      "name": "朱德友",
+      "role": "党委副书记、副校长",
+      "role_date": null,
+      "role_date_type": "官网当前名录，起始日期未核实",
+      "role_source": {
+        "title": "武汉大学现任领导或历任领导",
+        "url": "https://news.whu.edu.cn/info/1002/503717.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业履历；未明确授位机构留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "whu-yuan-yufeng",
+      "school_id": "whu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校行政",
+      "name": "袁玉峰",
+      "role": "副校长",
+      "role_date": null,
+      "role_date_type": "官网当前名录，起始日期未核实",
+      "role_source": {
+        "title": "武汉大学现任领导或历任领导",
+        "url": "https://news.whu.edu.cn/info/2341/509267.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业履历；未明确授位机构留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "whu-he-lian",
+      "school_id": "whu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校行政",
+      "name": "何莲",
+      "role": "副校长",
+      "role_date": null,
+      "role_date_type": "官网当前名录，起始日期未核实",
+      "role_source": {
+        "title": "武汉大学现任领导或历任领导",
+        "url": "https://news.whu.edu.cn/info/2341/509267.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业履历；未明确授位机构留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "whu-zhou-wei",
+      "school_id": "whu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校行政",
+      "name": "周伟",
+      "role": "副校长",
+      "role_date": null,
+      "role_date_type": "官网当前名录，起始日期未核实",
+      "role_source": {
+        "title": "武汉大学现任领导或历任领导",
+        "url": "https://news.whu.edu.cn/info/2341/509267.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业履历；未明确授位机构留空。",
+      "retrieved_at": "2026-12-25"
     }
   ]
 }
