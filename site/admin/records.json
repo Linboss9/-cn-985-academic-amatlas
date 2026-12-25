@@ -1886,6 +1886,616 @@
       "career_source": null,
       "notes": "仅公开职业履历；未明确授位机构留空。",
       "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "sysu-liu-chenggong",
+      "school_id": "sysu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校行政",
+      "name": "刘承功",
+      "role": "党委书记",
+      "role_date": "2025-11",
+      "role_date_type": "官网明确任职年月",
+      "role_source": {
+        "title": "中山大学现任领导或职务公告",
+        "url": "https://www.sysu.edu.cn/news/info/1881/1394311.htm"
+      },
+      "education": [
+        {
+          "stage": "博士",
+          "institution": "复旦大学",
+          "date": "2001",
+          "field": "马克思主义哲学",
+          "note": null
+        }
+      ],
+      "education_source": {
+        "title": "中山大学官方个人履历",
+        "url": "https://www.sysu.edu.cn/info/5532/53952.htm"
+      },
+      "career": [
+        {
+          "date": "1993–2019",
+          "text": "曾在复旦大学任教及任党委副书记等职。"
+        }
+      ],
+      "career_source": {
+        "title": "中山大学官方个人履历",
+        "url": "https://www.sysu.edu.cn/info/5532/53952.htm"
+      },
+      "notes": "仅公开职业履历；未明确授位机构留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "sysu-tang-hongwu",
+      "school_id": "sysu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校行政",
+      "name": "唐洪武",
+      "role": "校长、党委副书记",
+      "role_date": "2026-07",
+      "role_date_type": "官网明确任职年月",
+      "role_source": {
+        "title": "中山大学唐洪武履历",
+        "url": "https://www.sysu.edu.cn/info/5542/59092.htm"
+      },
+      "education": [
+        {
+          "stage": "本科阶段",
+          "institution": "河海大学",
+          "date": "1988",
+          "field": null,
+          "note": "本科毕业，未明示学位"
+        },
+        {
+          "stage": "硕士阶段",
+          "institution": "河海大学",
+          "date": "1991",
+          "field": null,
+          "note": "硕士毕业，未明示授位"
+        },
+        {
+          "stage": "博士",
+          "institution": "河海大学",
+          "date": "1996",
+          "field": null,
+          "note": null
+        }
+      ],
+      "education_source": {
+        "title": "中山大学官方个人履历",
+        "url": "https://www.sysu.edu.cn/info/5542/59092.htm"
+      },
+      "career": [
+        {
+          "date": null,
+          "text": "曾任河海大学党委书记、华南理工大学校长及党委书记。"
+        }
+      ],
+      "career_source": {
+        "title": "中山大学官方个人履历",
+        "url": "https://www.sysu.edu.cn/info/5542/59092.htm"
+      },
+      "notes": "仅公开职业履历；未明确授位机构留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "sysu-guo-yaping",
+      "school_id": "sysu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校行政",
+      "name": "国亚萍",
+      "role": "党委常务副书记",
+      "role_date": null,
+      "role_date_type": "官网当前名录，起始日期未核实",
+      "role_source": {
+        "title": "中山大学现任领导或职务公告",
+        "url": "https://www.sysu.edu.cn/xxg/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业履历；未明确授位机构留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "sysu-diao-zhenqiang",
+      "school_id": "sysu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校行政",
+      "name": "刁振强",
+      "role": "党委副书记、纪委书记、国家监委驻中山大学监察专员",
+      "role_date": null,
+      "role_date_type": "官网当前名录，起始日期未核实",
+      "role_source": {
+        "title": "中山大学现任领导或职务公告",
+        "url": "https://www.sysu.edu.cn/xxg/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业履历；未明确授位机构留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "sysu-wang-fan",
+      "school_id": "sysu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校行政",
+      "name": "王帆",
+      "role": "党委副书记",
+      "role_date": null,
+      "role_date_type": "官网当前名录，起始日期未核实",
+      "role_source": {
+        "title": "中山大学现任领导或职务公告",
+        "url": "https://www.sysu.edu.cn/xxg/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业履历；未明确授位机构留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "sysu-zhang-qi",
+      "school_id": "sysu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校行政",
+      "name": "张琪",
+      "role": "党委副书记",
+      "role_date": null,
+      "role_date_type": "官网当前名录，起始日期未核实",
+      "role_source": {
+        "title": "中山大学现任领导或职务公告",
+        "url": "https://www.sysu.edu.cn/xxg/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业履历；未明确授位机构留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "sysu-tai-zhongzhi",
+      "school_id": "sysu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校行政",
+      "name": "邰忠智",
+      "role": "副校长",
+      "role_date": null,
+      "role_date_type": "官网当前名录，起始日期未核实",
+      "role_source": {
+        "title": "中山大学现任领导或职务公告",
+        "url": "https://www.sysu.edu.cn/xxg/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业履历；未明确授位机构留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "sysu-liu-jike",
+      "school_id": "sysu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校行政",
+      "name": "刘济科",
+      "role": "副校长",
+      "role_date": null,
+      "role_date_type": "官网当前名录，起始日期未核实",
+      "role_source": {
+        "title": "中山大学现任领导或职务公告",
+        "url": "https://www.sysu.edu.cn/xxg/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业履历；未明确授位机构留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "sysu-yang-donghua",
+      "school_id": "sysu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校行政",
+      "name": "杨东华",
+      "role": "副校长",
+      "role_date": null,
+      "role_date_type": "官网当前名录，起始日期未核实",
+      "role_source": {
+        "title": "中山大学现任领导或职务公告",
+        "url": "https://www.sysu.edu.cn/xxg/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业履历；未明确授位机构留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "sysu-zheng-yue",
+      "school_id": "sysu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校行政",
+      "name": "郑跃",
+      "role": "副校长",
+      "role_date": null,
+      "role_date_type": "官网当前名录，起始日期未核实",
+      "role_source": {
+        "title": "中山大学现任领导或职务公告",
+        "url": "https://www.sysu.edu.cn/xxg/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业履历；未明确授位机构留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "sysu-lin-tianxin",
+      "school_id": "sysu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校行政",
+      "name": "林天歆",
+      "role": "副校长",
+      "role_date": null,
+      "role_date_type": "官网当前名录，起始日期未核实",
+      "role_source": {
+        "title": "中山大学现任领导或职务公告",
+        "url": "https://www.sysu.edu.cn/xxg/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业履历；未明确授位机构留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "sysu-kuang-ming",
+      "school_id": "sysu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校行政",
+      "name": "匡铭",
+      "role": "校长助理",
+      "role_date": null,
+      "role_date_type": "官网当前名录，起始日期未核实",
+      "role_source": {
+        "title": "中山大学现任领导或职务公告",
+        "url": "https://www.sysu.edu.cn/xxg/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业履历；未明确授位机构留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "sysu-fan-yuanban",
+      "school_id": "sysu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校行政",
+      "name": "范元办",
+      "role": "校长助理",
+      "role_date": null,
+      "role_date_type": "官网当前名录，起始日期未核实",
+      "role_source": {
+        "title": "中山大学现任领导或职务公告",
+        "url": "https://www.sysu.edu.cn/xxg/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业履历；未明确授位机构留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "sysu-xie-shi",
+      "school_id": "sysu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校行政",
+      "name": "谢湜",
+      "role": "副校长",
+      "role_date": "2023-01",
+      "role_date_type": "官网明确任职年月",
+      "role_source": {
+        "title": "中山大学现任领导或职务公告",
+        "url": "https://www.sysu.edu.cn/info/5542/43712.htm"
+      },
+      "education": [
+        {
+          "stage": "本科阶段",
+          "institution": "中山大学",
+          "date": null,
+          "field": "历史学",
+          "note": "本科毕业，未明示授位"
+        },
+        {
+          "stage": "博士",
+          "institution": "复旦大学",
+          "date": "2009",
+          "field": "历史地理",
+          "note": null
+        }
+      ],
+      "education_source": {
+        "title": "中山大学官方个人履历",
+        "url": "https://www.sysu.edu.cn/info/5542/43712.htm"
+      },
+      "career": [
+        {
+          "date": "2017",
+          "text": "此后先后任历史学系主任、博雅学院院长、人文高等研究院院长。"
+        }
+      ],
+      "career_source": {
+        "title": "中山大学官方个人履历",
+        "url": "https://www.sysu.edu.cn/info/5542/43712.htm"
+      },
+      "notes": "仅公开职业履历；未明确授位机构留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "sysu-zeng-musheng",
+      "school_id": "sysu",
+      "campus": "校区未细分",
+      "category": "other",
+      "department": "中山医学院",
+      "name": "曾木圣",
+      "role": "院长",
+      "role_date": "2026-05",
+      "role_date_type": "官网明确任职年月",
+      "role_source": {
+        "title": "中山大学现任领导或职务公告",
+        "url": "https://zssom.sysu.edu.cn/node/72"
+      },
+      "education": [
+        {
+          "stage": "本科阶段",
+          "institution": "江西医学院抚州分院",
+          "date": "1988",
+          "field": null,
+          "note": "毕业，未明确学位"
+        },
+        {
+          "stage": "硕士",
+          "institution": "中山医科大学",
+          "date": "1994",
+          "field": null,
+          "note": null
+        },
+        {
+          "stage": "博士",
+          "institution": "中山医科大学",
+          "date": "1998",
+          "field": null,
+          "note": null
+        }
+      ],
+      "education_source": {
+        "title": "中国科学院院士简介",
+        "url": "https://casad.cas.cn/ysxx2022/ysmd/smkx/202602/t20260209_5100161.html"
+      },
+      "career": [
+        {
+          "date": "2013-06",
+          "text": "任肿瘤防治中心副主任、副院长。"
+        }
+      ],
+      "career_source": {
+        "title": "中山大学官方个人履历",
+        "url": "https://zssom.sysu.edu.cn/node/72"
+      },
+      "notes": "仅公开职业履历；未明确授位机构留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "sysu-hao-yajuan",
+      "school_id": "sysu",
+      "campus": "校区未细分",
+      "category": "other",
+      "department": "中山医学院",
+      "name": "郝雅娟",
+      "role": "党委书记",
+      "role_date": "2024-01",
+      "role_date_type": "官网明确任职年月",
+      "role_source": {
+        "title": "中山大学现任领导或职务公告",
+        "url": "https://zssom.sysu.edu.cn/node/72"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "中山大学",
+          "date": "1995",
+          "field": "文学",
+          "note": null
+        },
+        {
+          "stage": "硕士",
+          "institution": "中山大学",
+          "date": "1999",
+          "field": "经济学",
+          "note": null
+        }
+      ],
+      "education_source": {
+        "title": "中山大学官方个人履历",
+        "url": "https://zssom.sysu.edu.cn/node/72"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业履历；未明确授位机构留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "sysu-zhou-jiaguo",
+      "school_id": "sysu",
+      "campus": "校区未细分",
+      "category": "other",
+      "department": "中山医学院",
+      "name": "周家国",
+      "role": "副院长",
+      "role_date": "2018-07",
+      "role_date_type": "官网明确任职年月",
+      "role_source": {
+        "title": "中山大学现任领导或职务公告",
+        "url": "https://zssom.sysu.edu.cn/node/72"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "皖南医学院",
+          "date": "1994",
+          "field": null,
+          "note": null
+        },
+        {
+          "stage": "博士",
+          "institution": "中山大学",
+          "date": "2004",
+          "field": null,
+          "note": null
+        }
+      ],
+      "education_source": {
+        "title": "中山大学官方个人履历",
+        "url": "https://zssom.sysu.edu.cn/node/72"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业履历；未明确授位机构留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "sysu-deng-kai",
+      "school_id": "sysu",
+      "campus": "校区未细分",
+      "category": "other",
+      "department": "中山医学院",
+      "name": "邓凯",
+      "role": "副院长",
+      "role_date": "2020-01",
+      "role_date_type": "官网明确任职年月",
+      "role_source": {
+        "title": "中山大学现任领导或职务公告",
+        "url": "https://zssom.sysu.edu.cn/node/72"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "中山大学",
+          "date": "2005",
+          "field": null,
+          "note": null
+        },
+        {
+          "stage": "硕士",
+          "institution": "中山大学",
+          "date": "2008",
+          "field": null,
+          "note": null
+        },
+        {
+          "stage": "博士",
+          "institution": "约翰霍普金斯大学",
+          "date": "2014",
+          "field": "分子生物学和遗传学",
+          "note": null
+        }
+      ],
+      "education_source": {
+        "title": "中山大学官方个人履历",
+        "url": "https://zssom.sysu.edu.cn/node/72"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业履历；未明确授位机构留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "sysu-tian-guobao",
+      "school_id": "sysu",
+      "campus": "校区未细分",
+      "category": "other",
+      "department": "中山医学院",
+      "name": "田国宝",
+      "role": "副院长",
+      "role_date": "2026-05",
+      "role_date_type": "官网明确任职年月",
+      "role_source": {
+        "title": "中山大学现任领导或职务公告",
+        "url": "https://zssom.sysu.edu.cn/node/72"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业履历；未明确授位机构留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "sysu-li-shiyang",
+      "school_id": "sysu",
+      "campus": "校区未细分",
+      "category": "other",
+      "department": "中山医学院",
+      "name": "李世阳",
+      "role": "党委副书记",
+      "role_date": "2026-05",
+      "role_date_type": "官网明确任职年月",
+      "role_source": {
+        "title": "中山大学现任领导或职务公告",
+        "url": "https://zssom.sysu.edu.cn/node/72"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "中山大学",
+          "date": "2007",
+          "field": "医学",
+          "note": null
+        },
+        {
+          "stage": "硕士",
+          "institution": "中山大学",
+          "date": "2010",
+          "field": "医学",
+          "note": null
+        }
+      ],
+      "education_source": {
+        "title": "中山大学官方个人履历",
+        "url": "https://zssom.sysu.edu.cn/node/72"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "仅公开职业履历；未明确授位机构留空。",
+      "retrieved_at": "2026-12-25"
     }
   ]
 }
