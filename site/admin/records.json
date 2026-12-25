@@ -1219,6 +1219,411 @@
       "career_source": null,
       "notes": "官网2008报道确认1998获博士学位但未明示授位机构；本轮仅录现职。",
       "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "uestc-cao-ping",
+      "school_id": "uestc",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校行政",
+      "name": "曹萍",
+      "role": "党委书记",
+      "role_date": "2024-01",
+      "role_date_type": "官网明确任职年月",
+      "role_source": {
+        "title": "电子科技大学现任领导",
+        "url": "https://www.uestc.edu.cn/xxgk/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [
+        {
+          "date": null,
+          "text": "曾任四川大学党委常务副书记。"
+        }
+      ],
+      "career_source": {
+        "title": "电子科技大学现任领导",
+        "url": "https://www.uestc.edu.cn/xxgk/xrld.htm"
+      },
+      "notes": "仅公开职业履历；未明确授位机构留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "uestc-hu-jun",
+      "school_id": "uestc",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校行政",
+      "name": "胡俊",
+      "role": "校长、党委副书记",
+      "role_date": "2024-01",
+      "role_date_type": "官网明确任职年月",
+      "role_source": {
+        "title": "电子科技大学现任领导",
+        "url": "https://www.uestc.edu.cn/xxgk/xrld.htm"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "电子科技大学",
+          "field": "电磁场与微波技术",
+          "date": "1995",
+          "note": null
+        },
+        {
+          "stage": "硕士",
+          "institution": "电子科技大学",
+          "field": "电磁场与微波技术",
+          "date": "1998",
+          "note": null
+        },
+        {
+          "stage": "博士",
+          "institution": "电子科技大学",
+          "field": "电磁场与微波技术",
+          "date": "2000",
+          "note": null
+        }
+      ],
+      "education_source": {
+        "title": "校方公开个人履历",
+        "url": "https://faculty.uestc.edu.cn/hujun/zh_CN/index.htm"
+      },
+      "career": [
+        {
+          "date": null,
+          "text": "曾任电子科技大学副校长。"
+        }
+      ],
+      "career_source": {
+        "title": "电子科技大学现任领导",
+        "url": "https://www.uestc.edu.cn/xxgk/xrld.htm"
+      },
+      "notes": "仅公开职业履历；未明确授位机构留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "uestc-peng-lan",
+      "school_id": "uestc",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校行政",
+      "name": "彭岚",
+      "role": "党委副书记、纪委书记",
+      "role_date": "2017-08",
+      "role_date_type": "官网明确任职年月",
+      "role_source": {
+        "title": "电子科技大学现任领导",
+        "url": "https://www.uestc.edu.cn/xxgk/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [
+        {
+          "date": null,
+          "text": "曾任重庆大学动力工程学院党委书记、伊犁师范学院副院长。"
+        }
+      ],
+      "career_source": {
+        "title": "电子科技大学现任领导",
+        "url": "https://www.uestc.edu.cn/xxgk/xrld.htm"
+      },
+      "notes": "仅公开职业履历；未明确授位机构留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "uestc-yu-xianting",
+      "school_id": "uestc",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校行政",
+      "name": "余先亭",
+      "role": "党委副书记",
+      "role_date": "2026-05",
+      "role_date_type": "官网明确任职年月",
+      "role_source": {
+        "title": "电子科技大学现任领导",
+        "url": "https://www.uestc.edu.cn/xxgk/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [
+        {
+          "date": null,
+          "text": "曾任教育部思想政治工作司副司长。"
+        }
+      ],
+      "career_source": {
+        "title": "电子科技大学现任领导",
+        "url": "https://www.uestc.edu.cn/xxgk/xrld.htm"
+      },
+      "notes": "仅公开职业履历；未明确授位机构留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "uestc-han-xudong",
+      "school_id": "uestc",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校行政",
+      "name": "韩旭东",
+      "role": "党委副书记",
+      "role_date": "2025-02",
+      "role_date_type": "官网明确任职年月",
+      "role_source": {
+        "title": "电子科技大学现任领导",
+        "url": "https://www.uestc.edu.cn/xxgk/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [
+        {
+          "date": null,
+          "text": "曾任西南大学副校长。"
+        }
+      ],
+      "career_source": {
+        "title": "电子科技大学现任领导",
+        "url": "https://www.uestc.edu.cn/xxgk/xrld.htm"
+      },
+      "notes": "仅公开职业履历；未明确授位机构留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "uestc-li-huiyong",
+      "school_id": "uestc",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校行政",
+      "name": "李会勇",
+      "role": "党委副书记、副校长",
+      "role_date": "2025-04",
+      "role_date_type": "官网明确任职年月",
+      "role_source": {
+        "title": "电子科技大学现任领导",
+        "url": "https://www.uestc.edu.cn/xxgk/xrld.htm"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "电子科技大学",
+          "field": "应用物理",
+          "date": "1997-07",
+          "note": null
+        },
+        {
+          "stage": "硕士",
+          "institution": "电子科技大学",
+          "field": "信息工程",
+          "date": "2000-07",
+          "note": null
+        },
+        {
+          "stage": "博士",
+          "institution": "电子科技大学",
+          "field": "电子工程",
+          "date": "2009-12",
+          "note": null
+        }
+      ],
+      "education_source": {
+        "title": "校方公开个人履历",
+        "url": "https://www.sice.uestc.edu.cn/info/1096/6180.htm"
+      },
+      "career": [
+        {
+          "date": null,
+          "text": "曾任电子科技大学人力资源部部长。"
+        }
+      ],
+      "career_source": {
+        "title": "电子科技大学现任领导",
+        "url": "https://www.uestc.edu.cn/xxgk/xrld.htm"
+      },
+      "notes": "仅公开职业履历；未明确授位机构留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "uestc-xu-hongbing",
+      "school_id": "uestc",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校行政",
+      "name": "徐红兵",
+      "role": "党委常委、副校长",
+      "role_date": "2017-08",
+      "role_date_type": "官网明确任职年月",
+      "role_source": {
+        "title": "电子科技大学现任领导",
+        "url": "https://www.uestc.edu.cn/xxgk/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [
+        {
+          "date": null,
+          "text": "曾任电子科技大学人事处处长、校长助理。"
+        }
+      ],
+      "career_source": {
+        "title": "电子科技大学现任领导",
+        "url": "https://www.uestc.edu.cn/xxgk/xrld.htm"
+      },
+      "notes": "仅公开职业履历；未明确授位机构留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "uestc-kong-lingjiang",
+      "school_id": "uestc",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校行政",
+      "name": "孔令讲",
+      "role": "党委常委、副校长",
+      "role_date": "2022-05",
+      "role_date_type": "官网明确任职年月",
+      "role_source": {
+        "title": "电子科技大学现任领导",
+        "url": "https://www.uestc.edu.cn/xxgk/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [
+        {
+          "date": null,
+          "text": "曾任信息与通信工程学院院长。"
+        }
+      ],
+      "career_source": {
+        "title": "电子科技大学现任领导",
+        "url": "https://www.uestc.edu.cn/xxgk/xrld.htm"
+      },
+      "notes": "仅公开职业履历；未明确授位机构留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "uestc-luo-guangchun",
+      "school_id": "uestc",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校行政",
+      "name": "罗光春",
+      "role": "党委常委、副校长",
+      "role_date": "2022-05",
+      "role_date_type": "官网明确任职年月",
+      "role_source": {
+        "title": "电子科技大学现任领导",
+        "url": "https://www.uestc.edu.cn/xxgk/xrld.htm"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "电子科技大学",
+          "field": null,
+          "date": "1995",
+          "note": null
+        },
+        {
+          "stage": "硕士",
+          "institution": "电子科技大学",
+          "field": null,
+          "date": "1999",
+          "note": null
+        },
+        {
+          "stage": "博士",
+          "institution": "电子科技大学",
+          "field": null,
+          "date": "2004",
+          "note": null
+        }
+      ],
+      "education_source": {
+        "title": "校方公开个人履历",
+        "url": "https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/10361?yxsh=08"
+      },
+      "career": [
+        {
+          "date": null,
+          "text": "曾任研究生院院长。"
+        }
+      ],
+      "career_source": {
+        "title": "电子科技大学现任领导",
+        "url": "https://www.uestc.edu.cn/xxgk/xrld.htm"
+      },
+      "notes": "仅公开职业履历；未明确授位机构留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "uestc-cheng-yuhua",
+      "school_id": "uestc",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校行政",
+      "name": "程玉华",
+      "role": "党委常委、副校长",
+      "role_date": "2024-06",
+      "role_date_type": "官网明确任职年月",
+      "role_source": {
+        "title": "电子科技大学现任领导",
+        "url": "https://www.uestc.edu.cn/xxgk/xrld.htm"
+      },
+      "education": [
+        {
+          "stage": "博士",
+          "institution": "四川大学",
+          "field": null,
+          "date": "2007-06",
+          "note": null
+        }
+      ],
+      "education_source": {
+        "title": "校方公开个人履历",
+        "url": "https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/10888?yxsh=06"
+      },
+      "career": [
+        {
+          "date": null,
+          "text": "曾任自动化工程学院院长。"
+        }
+      ],
+      "career_source": {
+        "title": "电子科技大学现任领导",
+        "url": "https://www.uestc.edu.cn/xxgk/xrld.htm"
+      },
+      "notes": "仅公开职业履历；未明确授位机构留空。",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "id": "uestc-zhao-zhiqin",
+      "school_id": "uestc",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校行政",
+      "name": "赵志钦",
+      "role": "党委常委、副校长",
+      "role_date": "2024-06",
+      "role_date_type": "官网明确任职年月",
+      "role_source": {
+        "title": "电子科技大学现任领导",
+        "url": "https://www.uestc.edu.cn/xxgk/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [
+        {
+          "date": null,
+          "text": "曾任研究生院院长、发展规划与学科建设处处长。"
+        }
+      ],
+      "career_source": {
+        "title": "电子科技大学现任领导",
+        "url": "https://www.uestc.edu.cn/xxgk/xrld.htm"
+      },
+      "notes": "仅公开职业履历；未明确授位机构留空。",
+      "retrieved_at": "2026-12-25"
     }
   ]
 }
