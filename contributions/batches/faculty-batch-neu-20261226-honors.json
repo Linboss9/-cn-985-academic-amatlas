@@ -1,0 +1,997 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-neu-20261226-honors",
+  "school_id": "neu",
+  "retrieved_at": "2026-12-26",
+  "base_commit": "899a3e40c17fa0ce4e13e8982d17e91742848e57",
+  "selection": "东北大学官方院士风采（11人）及院系人才资料；历史和外校归属未明的暂缓。额外两位杰青来源于校领导及院系资料。",
+  "metrics": {
+    "minutes": 10,
+    "discovered": 13,
+    "reviewed": 7,
+    "pending": 6
+  },
+  "org_units": [
+    {
+      "id": "neu-information-science-engineering",
+      "school_id": "neu",
+      "name": "信息科学与工程学院",
+      "type": "school",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://www.ise.neu.edu.cn/2019/0109/c1432a8406/page.htm"
+    },
+    {
+      "id": "neu-resources-civil",
+      "school_id": "neu",
+      "name": "资源与土木工程学院",
+      "type": "school",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://www.zitu.neu.edu.cn/2019/0109/c1105a13325/pagem.htm"
+    },
+    {
+      "id": "neu-materials-science-engineering",
+      "school_id": "neu",
+      "name": "材料科学与工程学院",
+      "type": "school",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://www.mse.neu.edu.cn/9512/list.htm"
+    }
+  ],
+  "people": [
+    {
+      "person_id": "neu-wen-bangchun",
+      "name": "闻邦椿",
+      "school_id": "neu",
+      "department_id": "neu-mechanical-engineering-automation",
+      "organization_id": "neu-mechanical-engineering-automation",
+      "department": "机械工程与自动化学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www.neu.edu.cn/info/2401/8191.htm",
+      "listed_role": "教授、名誉所长（官网列示）",
+      "listed_title": "教授、名誉所长（官网列示）",
+      "education": [
+        {
+          "source_id": "neu-wen-bangchun-s0",
+          "source_url": "https://www.neu.edu.cn/info/2401/8191.htm",
+          "event_id": "neu-wen-bangchun-edu-1",
+          "event_kind": "degree_study",
+          "degree": "研究生",
+          "institution": "东北工学院",
+          "field": "机械",
+          "start": null,
+          "end": "1957",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "教育机构所在地。",
+          "note": "教育阶段按公开来源；未明确授位日期不推定。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "neu-wen-bangchun-s0",
+          "source_url": "https://www.neu.edu.cn/info/2401/8191.htm",
+          "institution": "东北大学",
+          "title": "教授、名誉所长（官网列示）",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方院系或职业履历；非招生状态证明。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "neu-wen-bangchun-s0",
+          "url": "https://www.neu.edu.cn/info/2401/8191.htm",
+          "title": "东北大学院士闻邦椿",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "1957年研究生毕业，未推定硕士授位；招生及人事状态未核。"
+      ],
+      "research_interests": [
+        "机械振动"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "neu-wen-bangchun-s0",
+          "source_url": "https://www.neu.edu.cn/info/2401/8191.htm",
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": 1991,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "公开职业资料部分核实",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-neu-20261226-honors"
+    },
+    {
+      "person_id": "neu-chai-tianyou",
+      "name": "柴天佑",
+      "school_id": "neu",
+      "department_id": "neu-information-science-engineering",
+      "organization_id": "neu-information-science-engineering",
+      "department": "信息科学与工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www.ise.neu.edu.cn/2019/0109/c1432a8406/page.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "neu-chai-tianyou-s2",
+          "source_url": "https://neu.edu.cn/info/2191/5301.htm",
+          "event_id": "neu-chai-tianyou-edu-1",
+          "event_kind": "degree_study",
+          "degree": "硕士",
+          "institution": "东北工学院",
+          "field": "自动控制",
+          "start": "1980",
+          "end": "1982",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "教育机构所在地。",
+          "note": "教育阶段按公开来源；未明确授位日期不推定。"
+        },
+        {
+          "source_id": "neu-chai-tianyou-s1",
+          "source_url": "https://www.cae.cn/cae/html/main/colys/56107454.html",
+          "event_id": "neu-chai-tianyou-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "东北工学院",
+          "field": "自动控制",
+          "start": "1982",
+          "end": "1985",
+          "degree_awarded": true,
+          "degree_awarded_date": "1985",
+          "degree_awarding_institution": "东北工学院",
+          "degree_award_source_url": "https://www.cae.cn/cae/html/main/colys/56107454.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "教育机构所在地。",
+          "note": "教育阶段按公开来源；未明确授位日期不推定。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "neu-chai-tianyou-s0",
+          "source_url": "https://www.ise.neu.edu.cn/2019/0109/c1432a8406/page.htm",
+          "institution": "东北大学",
+          "title": "教授",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方院系或职业履历；非招生状态证明。"
+        }
+      ],
+      "mentors": [
+        {
+          "source_id": "neu-chai-tianyou-s2",
+          "source_url": "https://neu.edu.cn/info/2191/5301.htm",
+          "name": "郎世俊",
+          "type": "硕士导师",
+          "education_stage": "硕士",
+          "description": "学校官方报道明确导师及培养阶段。",
+          "employment_status": "unknown",
+          "employment_status_note": "现任职状态未核。",
+          "official_url": null,
+          "education_event_id": "neu-chai-tianyou-edu-1",
+          "education_event_link_basis": "reviewed_explicit_guidance_relation_and_named_institution"
+        },
+        {
+          "source_id": "neu-chai-tianyou-s2",
+          "source_url": "https://neu.edu.cn/info/2191/5301.htm",
+          "name": "郎世俊",
+          "type": "博士导师",
+          "education_stage": "博士",
+          "description": "学校官方报道明确导师及培养阶段。",
+          "employment_status": "unknown",
+          "employment_status_note": "现任职状态未核。",
+          "official_url": null,
+          "education_event_id": "neu-chai-tianyou-edu-2",
+          "education_event_link_basis": "reviewed_explicit_guidance_relation_and_named_institution"
+        }
+      ],
+      "publications": [],
+      "sources": [
+        {
+          "id": "neu-chai-tianyou-s0",
+          "url": "https://www.ise.neu.edu.cn/2019/0109/c1432a8406/page.htm",
+          "title": "信息学院柴天佑",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "neu-chai-tianyou-s1",
+          "url": "https://www.cae.cn/cae/html/main/colys/56107454.html",
+          "title": "中国工程院柴天佑",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "neu-chai-tianyou-s2",
+          "url": "https://neu.edu.cn/info/2191/5301.htm",
+          "title": "东北大学校史职业报道",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "硕士阶段明确毕业，未核独立授位；本科教育未核。"
+      ],
+      "research_interests": [
+        "工业过程控制"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "neu-chai-tianyou-s1",
+          "source_url": "https://www.cae.cn/cae/html/main/colys/56107454.html",
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": 2003,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "公开职业资料部分核实",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-neu-20261226-honors"
+    },
+    {
+      "person_id": "neu-tang-lixin",
+      "name": "唐立新",
+      "school_id": "neu",
+      "department_id": "neu-information-science-engineering",
+      "organization_id": "neu-information-science-engineering",
+      "department": "信息科学与工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www.ise.neu.edu.cn/2019/0108/c216a4603/pagem.htm",
+      "listed_role": "教授、副校长",
+      "listed_title": "教授、副校长",
+      "education": [
+        {
+          "source_id": "neu-tang-lixin-s1",
+          "source_url": "https://www.sapi.neu.edu.cn/2019/0402/c4648a91290/pagem.htm",
+          "event_id": "neu-tang-lixin-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": "本科",
+          "institution": "东北工学院",
+          "field": "自动控制",
+          "start": null,
+          "end": "1988",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "教育机构所在地。",
+          "note": "教育阶段按公开来源；未明确授位日期不推定。"
+        },
+        {
+          "source_id": "neu-tang-lixin-s1",
+          "source_url": "https://www.sapi.neu.edu.cn/2019/0402/c4648a91290/pagem.htm",
+          "event_id": "neu-tang-lixin-edu-2",
+          "event_kind": "degree_study",
+          "degree": "硕士",
+          "institution": "东北工学院",
+          "field": "系统工程",
+          "start": null,
+          "end": "1991",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "教育机构所在地。",
+          "note": "教育阶段按公开来源；未明确授位日期不推定。"
+        },
+        {
+          "source_id": "neu-tang-lixin-s2",
+          "source_url": "https://www.cae.cn/cae/sites/main/jump.jsp?columnid1=0&oid=20191125192626474454811",
+          "event_id": "neu-tang-lixin-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "东北大学",
+          "field": "控制理论与应用",
+          "start": null,
+          "end": "1996",
+          "degree_awarded": true,
+          "degree_awarded_date": "1996",
+          "degree_awarding_institution": "东北大学",
+          "degree_award_source_url": "https://www.cae.cn/cae/sites/main/jump.jsp?columnid1=0&oid=20191125192626474454811",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "教育机构所在地。",
+          "note": "教育阶段按公开来源；未明确授位日期不推定。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "neu-tang-lixin-s0",
+          "source_url": "https://www.ise.neu.edu.cn/2019/0108/c216a4603/pagem.htm",
+          "institution": "东北大学",
+          "title": "教授、副校长",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方院系或职业履历；非招生状态证明。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "neu-tang-lixin-s0",
+          "url": "https://www.ise.neu.edu.cn/2019/0108/c216a4603/pagem.htm",
+          "title": "信息学院唐立新",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "neu-tang-lixin-s1",
+          "url": "https://www.sapi.neu.edu.cn/2019/0402/c4648a91290/pagem.htm",
+          "title": "过程工业自动化实验室唐立新",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "neu-tang-lixin-s2",
+          "url": "https://www.cae.cn/cae/sites/main/jump.jsp?columnid1=0&oid=20191125192626474454811",
+          "title": "中国工程院唐立新",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "1988及1991来源用现校名记毕业，按历史校名记录；未推定学士、硕士授位。"
+      ],
+      "research_interests": [
+        "工业智能与系统优化"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "neu-tang-lixin-s2",
+          "source_url": "https://www.cae.cn/cae/sites/main/jump.jsp?columnid1=0&oid=20191125192626474454811",
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": 2019,
+          "verification_status": "verified_award"
+        },
+        {
+          "source_id": "neu-tang-lixin-s1",
+          "source_url": "https://www.sapi.neu.edu.cn/2019/0402/c4648a91290/pagem.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": null,
+          "verification_status": "verified_award"
+        },
+        {
+          "source_id": "neu-tang-lixin-s1",
+          "source_url": "https://www.sapi.neu.edu.cn/2019/0402/c4648a91290/pagem.htm",
+          "kind": "changjiang",
+          "label": "教育部长江学者特聘教授",
+          "year": null,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "公开职业资料部分核实",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-neu-20261226-honors"
+    },
+    {
+      "person_id": "neu-feng-xiating",
+      "name": "冯夏庭",
+      "school_id": "neu",
+      "department_id": "neu-resources-civil",
+      "organization_id": "neu-resources-civil",
+      "department": "资源与土木工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www.zitu.neu.edu.cn/2019/0109/c1105a13325/pagem.htm",
+      "listed_role": "教授、校长",
+      "listed_title": "教授、校长",
+      "education": [
+        {
+          "source_id": "neu-feng-xiating-s2",
+          "source_url": "https://www.neu.edu.cn/info/2401/8221.htm",
+          "event_id": "neu-feng-xiating-edu-1",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "东北工学院",
+          "field": "矿山建设工程",
+          "start": null,
+          "end": "1992",
+          "degree_awarded": true,
+          "degree_awarded_date": "1992",
+          "degree_awarding_institution": "东北工学院",
+          "degree_award_source_url": "https://www.neu.edu.cn/info/2401/8221.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "教育机构所在地。",
+          "note": "教育阶段按公开来源；未明确授位日期不推定。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "neu-feng-xiating-s0",
+          "source_url": "https://www.zitu.neu.edu.cn/2019/0109/c1105a13325/pagem.htm",
+          "institution": "东北大学",
+          "title": "教授、校长",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方院系或职业履历；非招生状态证明。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "neu-feng-xiating-s0",
+          "url": "https://www.zitu.neu.edu.cn/2019/0109/c1105a13325/pagem.htm",
+          "title": "资源与土木工程学院冯夏庭",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "neu-feng-xiating-s1",
+          "url": "https://www.cae.cn/cae/sites/main/jump.jsp?columnid1=0&oid=20191125191826627979733",
+          "title": "中国工程院冯夏庭",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "neu-feng-xiating-s2",
+          "url": "https://www.neu.edu.cn/info/2401/8221.htm",
+          "title": "东北大学院士冯夏庭",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未核具体师承、论文题录及未披露的授位日期。"
+      ],
+      "research_interests": [
+        "岩土工程"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "neu-feng-xiating-s1",
+          "source_url": "https://www.cae.cn/cae/sites/main/jump.jsp?columnid1=0&oid=20191125191826627979733",
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": 2019,
+          "verification_status": "verified_award"
+        },
+        {
+          "source_id": "neu-feng-xiating-s2",
+          "source_url": "https://www.neu.edu.cn/info/2401/8221.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": null,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "公开职业资料部分核实",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-neu-20261226-honors"
+    },
+    {
+      "person_id": "neu-wang-guodong",
+      "name": "王国栋",
+      "school_id": "neu",
+      "department_id": "neu-materials-science-engineering",
+      "organization_id": "neu-materials-science-engineering",
+      "department": "材料科学与工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www.mse.neu.edu.cn/9512/list.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "neu-wang-guodong-s1",
+          "source_url": "https://neu.edu.cn/info/2401/8211.htm",
+          "event_id": "neu-wang-guodong-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": "本科",
+          "institution": "东北工学院",
+          "field": null,
+          "start": null,
+          "end": "1966-09",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "教育机构所在地。",
+          "note": "教育阶段按公开来源；未明确授位日期不推定。"
+        },
+        {
+          "source_id": "neu-wang-guodong-s1",
+          "source_url": "https://neu.edu.cn/info/2401/8211.htm",
+          "event_id": "neu-wang-guodong-edu-2",
+          "event_kind": "degree_study",
+          "degree": "硕士",
+          "institution": "北京钢铁研究总院",
+          "field": null,
+          "start": "1978-10",
+          "end": "1981-12",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "教育机构所在地。",
+          "note": "教育阶段按公开来源；未明确授位日期不推定。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "neu-wang-guodong-s0",
+          "source_url": "https://www.mse.neu.edu.cn/9512/list.htm",
+          "institution": "东北大学",
+          "title": "教授",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方院系或职业履历；非招生状态证明。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "neu-wang-guodong-s0",
+          "url": "https://www.mse.neu.edu.cn/9512/list.htm",
+          "title": "材料科学与工程学院两院院士",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "neu-wang-guodong-s1",
+          "url": "https://neu.edu.cn/info/2401/8211.htm",
+          "title": "东北大学院士王国栋",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "来源只记毕业与硕士阶段学习，未推定独立授位。"
+      ],
+      "research_interests": [
+        "材料轧制"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "neu-wang-guodong-s1",
+          "source_url": "https://neu.edu.cn/info/2401/8211.htm",
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": 2005,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "公开职业资料部分核实",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-neu-20261226-honors"
+    },
+    {
+      "person_id": "neu-wang-qiang",
+      "name": "王强",
+      "school_id": "neu",
+      "department_id": "neu-materials-science-engineering",
+      "organization_id": "neu-materials-science-engineering",
+      "department": "材料科学与工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www.mse.neu.edu.cn/2019/1024/c10276a263128/page.htm",
+      "listed_role": "教授、副校长",
+      "listed_title": "教授、副校长",
+      "education": [
+        {
+          "source_id": "neu-wang-qiang-s1",
+          "source_url": "https://www.neu.edu.cn/info/1012/3231.htm",
+          "event_id": "neu-wang-qiang-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "东北大学",
+          "field": "热能工程",
+          "start": null,
+          "end": "1995-07",
+          "degree_awarded": true,
+          "degree_awarded_date": "1995-07",
+          "degree_awarding_institution": "东北大学",
+          "degree_award_source_url": "https://www.neu.edu.cn/info/1012/3231.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "教育机构所在地。",
+          "note": "教育阶段按公开来源；未明确授位日期不推定。"
+        },
+        {
+          "source_id": "neu-wang-qiang-s1",
+          "source_url": "https://www.neu.edu.cn/info/1012/3231.htm",
+          "event_id": "neu-wang-qiang-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "东北大学",
+          "field": "热能工程",
+          "start": null,
+          "end": "1997-03",
+          "degree_awarded": true,
+          "degree_awarded_date": "1997-03",
+          "degree_awarding_institution": "东北大学",
+          "degree_award_source_url": "https://www.neu.edu.cn/info/1012/3231.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "教育机构所在地。",
+          "note": "教育阶段按公开来源；未明确授位日期不推定。"
+        },
+        {
+          "source_id": "neu-wang-qiang-s1",
+          "source_url": "https://www.neu.edu.cn/info/1012/3231.htm",
+          "event_id": "neu-wang-qiang-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "名古屋大学",
+          "field": null,
+          "start": null,
+          "end": "2001-03",
+          "degree_awarded": true,
+          "degree_awarded_date": "2001-03",
+          "degree_awarding_institution": "名古屋大学",
+          "degree_award_source_url": "https://www.neu.edu.cn/info/1012/3231.htm",
+          "country": "日本",
+          "region": "overseas",
+          "source_region": "日本",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "教育机构所在地。",
+          "note": "教育阶段按公开来源；未明确授位日期不推定。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "neu-wang-qiang-s0",
+          "source_url": "https://www.mse.neu.edu.cn/2019/1024/c10276a263128/page.htm",
+          "institution": "东北大学",
+          "title": "教授、副校长",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方院系或职业履历；非招生状态证明。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "neu-wang-qiang-s0",
+          "url": "https://www.mse.neu.edu.cn/2019/1024/c10276a263128/page.htm",
+          "title": "材料学院王强",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "neu-wang-qiang-s1",
+          "url": "https://www.neu.edu.cn/info/1012/3231.htm",
+          "title": "东北大学副校长王强",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "neu-wang-qiang-s2",
+          "url": "https://www.epm.neu.edu.cn/2020/0928/c8318a179875/page.htm",
+          "title": "材料电磁过程实验室王强",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未核具体师承、论文题录及未披露的授位日期。"
+      ],
+      "research_interests": [
+        "材料科学"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "neu-wang-qiang-s2",
+          "source_url": "https://www.epm.neu.edu.cn/2020/0928/c8318a179875/page.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": 2014,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "公开职业资料部分核实",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-neu-20261226-honors"
+    },
+    {
+      "person_id": "neu-wang-xingwei",
+      "name": "王兴伟",
+      "school_id": "neu",
+      "department_id": "neu-cse",
+      "organization_id": "neu-cse",
+      "department": "计算机科学与工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www.cse.neu.edu.cn/6323/",
+      "listed_role": "教授、副校长",
+      "listed_title": "教授、副校长",
+      "education": [
+        {
+          "source_id": "neu-wang-xingwei-s1",
+          "source_url": "https://neu.edu.cn/info/1012/3221.htm",
+          "event_id": "neu-wang-xingwei-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "东北工学院",
+          "field": "计算机及应用",
+          "start": "1985-08",
+          "end": "1989-07",
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "东北工学院",
+          "degree_award_source_url": "https://neu.edu.cn/info/1012/3221.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "教育机构所在地。",
+          "note": "教育阶段按公开来源；未明确授位日期不推定。"
+        },
+        {
+          "source_id": "neu-wang-xingwei-s1",
+          "source_url": "https://neu.edu.cn/info/1012/3221.htm",
+          "event_id": "neu-wang-xingwei-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "东北工学院",
+          "field": "计算机应用",
+          "start": "1989-08",
+          "end": "1992-03",
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "东北工学院",
+          "degree_award_source_url": "https://neu.edu.cn/info/1012/3221.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "教育机构所在地。",
+          "note": "教育阶段按公开来源；未明确授位日期不推定。"
+        },
+        {
+          "source_id": "neu-wang-xingwei-s1",
+          "source_url": "https://neu.edu.cn/info/1012/3221.htm",
+          "event_id": "neu-wang-xingwei-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "东北大学",
+          "field": "计算机应用技术",
+          "start": "1995-03",
+          "end": "1998-08",
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "东北大学",
+          "degree_award_source_url": "https://neu.edu.cn/info/1012/3221.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "教育机构所在地。",
+          "note": "教育阶段按公开来源；未明确授位日期不推定。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "neu-wang-xingwei-s0",
+          "source_url": "https://www.cse.neu.edu.cn/6323/",
+          "institution": "东北大学",
+          "title": "教授、副校长",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方院系或职业履历；非招生状态证明。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "neu-wang-xingwei-s0",
+          "url": "https://www.cse.neu.edu.cn/6323/",
+          "title": "计算机学院国家杰青名录",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "neu-wang-xingwei-s1",
+          "url": "https://neu.edu.cn/info/1012/3221.htm",
+          "title": "东北大学副校长王兴伟",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "neu-wang-xingwei-s2",
+          "url": "https://www.ise.neu.edu.cn/_upload/tpl/02/3d/573/template573/ys3.htm",
+          "title": "信息学院历史人才展厅",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "教育履历所列三段学习时间与学位，未推定具体授位日期。"
+      ],
+      "research_interests": [
+        "计算机网络"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "neu-wang-xingwei-s2",
+          "source_url": "https://www.ise.neu.edu.cn/_upload/tpl/02/3d/573/template573/ys3.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": 2012,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "公开职业资料部分核实",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-neu-20261226-honors"
+    }
+  ],
+  "revisions": []
+}

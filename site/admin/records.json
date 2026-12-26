@@ -7567,6 +7567,404 @@
       "career_source": null,
       "notes": "截至所引官方报道的职务；任职起止及更新状态未另核。",
       "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "neu-leader-gh",
+      "school_id": "neu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "郭海",
+      "role": "党委书记",
+      "role_date": null,
+      "role_date_type": "官方名录或报道列示（任命日期未核）",
+      "role_source": {
+        "title": "东北大学官方职业任职来源",
+        "url": "https://www.neu.edu.cn/xygk/zljg/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公布的职业职务；旧目录与较新报道冲突时暂缓。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "neu-leader-fxt",
+      "school_id": "neu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "冯夏庭",
+      "role": "校长、党委副书记",
+      "role_date": null,
+      "role_date_type": "官方名录或报道列示（任命日期未核）",
+      "role_source": {
+        "title": "东北大学官方职业任职来源",
+        "url": "https://www.neu.edu.cn/info/1012/3311.htm"
+      },
+      "education": [
+        {
+          "stage": "博士",
+          "institution": "东北工学院",
+          "field": "矿山建设工程",
+          "date": "1992",
+          "note": "公开教育履历。"
+        }
+      ],
+      "education_source": {
+        "title": "官方职业教育履历",
+        "url": "https://www.neu.edu.cn/info/2401/8221.htm"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "公布的职业职务；旧目录与较新报道冲突时暂缓。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "neu-leader-cty",
+      "school_id": "neu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "柴天佑",
+      "role": "学术委员会主任",
+      "role_date": null,
+      "role_date_type": "官方名录或报道列示（任命日期未核）",
+      "role_source": {
+        "title": "东北大学官方职业任职来源",
+        "url": "https://www.neu.edu.cn/xygk/xrld.htm"
+      },
+      "education": [
+        {
+          "stage": "博士",
+          "institution": "东北工学院",
+          "field": "自动控制",
+          "date": "1985",
+          "note": "公开教育履历。"
+        }
+      ],
+      "education_source": {
+        "title": "官方职业教育履历",
+        "url": "https://www.cae.cn/cae/html/main/colys/56107454.html"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "公布的职业职务；旧目录与较新报道冲突时暂缓。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "neu-leader-whw",
+      "school_id": "neu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "吴豪伟",
+      "role": "党委副书记、纪委书记",
+      "role_date": null,
+      "role_date_type": "官方名录或报道列示（任命日期未核）",
+      "role_source": {
+        "title": "东北大学官方职业任职来源",
+        "url": "https://neunews.neu.edu.cn/info/1002/982911.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公布的职业职务；旧目录与较新报道冲突时暂缓。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "neu-leader-zh",
+      "school_id": "neu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "张皓",
+      "role": "党委副书记",
+      "role_date": null,
+      "role_date_type": "官方名录或报道列示（任命日期未核）",
+      "role_source": {
+        "title": "东北大学官方职业任职来源",
+        "url": "https://www.neu.edu.cn/xygk/zljg/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公布的职业职务；旧目录与较新报道冲突时暂缓。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "neu-leader-tlx",
+      "school_id": "neu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "唐立新",
+      "role": "党委副书记、副校长",
+      "role_date": null,
+      "role_date_type": "官方名录或报道列示（任命日期未核）",
+      "role_source": {
+        "title": "东北大学官方职业任职来源",
+        "url": "https://www.neu.edu.cn/xygk/zljg/xrld.htm"
+      },
+      "education": [
+        {
+          "stage": "博士",
+          "institution": "东北大学",
+          "field": "控制理论与应用",
+          "date": "1996",
+          "note": "公开教育履历。"
+        }
+      ],
+      "education_source": {
+        "title": "官方职业教育履历",
+        "url": "https://www.cae.cn/cae/sites/main/jump.jsp?columnid1=0&oid=20191125192626474454811"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "公布的职业职务；旧目录与较新报道冲突时暂缓。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "neu-leader-zyb",
+      "school_id": "neu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "张玉宝",
+      "role": "党委副书记、秦皇岛分校党委书记",
+      "role_date": null,
+      "role_date_type": "官方名录或报道列示（任命日期未核）",
+      "role_source": {
+        "title": "东北大学官方职业任职来源",
+        "url": "https://www.neu.edu.cn/info/2971/64871.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公布的职业职务；旧目录与较新报道冲突时暂缓。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "neu-leader-wq",
+      "school_id": "neu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "王强",
+      "role": "党委常委、副校长",
+      "role_date": null,
+      "role_date_type": "官方名录或报道列示（任命日期未核）",
+      "role_source": {
+        "title": "东北大学官方职业任职来源",
+        "url": "https://www.neu.edu.cn/info/1012/3231.htm"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "东北大学",
+          "field": "热能工程",
+          "date": "1995-07",
+          "note": "公开教育履历。"
+        },
+        {
+          "stage": "硕士",
+          "institution": "东北大学",
+          "field": "热能工程",
+          "date": "1997-03",
+          "note": "公开教育履历。"
+        },
+        {
+          "stage": "博士",
+          "institution": "名古屋大学",
+          "field": null,
+          "date": "2001-03",
+          "note": "公开教育履历。"
+        }
+      ],
+      "education_source": {
+        "title": "官方职业教育履历",
+        "url": "https://www.neu.edu.cn/info/1012/3231.htm"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "公布的职业职务；旧目录与较新报道冲突时暂缓。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "neu-leader-wxw",
+      "school_id": "neu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "王兴伟",
+      "role": "党委常委、副校长",
+      "role_date": null,
+      "role_date_type": "官方名录或报道列示（任命日期未核）",
+      "role_source": {
+        "title": "东北大学官方职业任职来源",
+        "url": "https://neu.edu.cn/info/1012/3221.htm"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "东北工学院",
+          "field": "计算机及应用",
+          "date": null,
+          "note": "公开教育履历。"
+        },
+        {
+          "stage": "硕士",
+          "institution": "东北工学院",
+          "field": "计算机应用",
+          "date": null,
+          "note": "公开教育履历。"
+        },
+        {
+          "stage": "博士",
+          "institution": "东北大学",
+          "field": "计算机应用技术",
+          "date": null,
+          "note": "公开教育履历。"
+        }
+      ],
+      "education_source": {
+        "title": "官方职业教育履历",
+        "url": "https://neu.edu.cn/info/1012/3221.htm"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "公布的职业职务；旧目录与较新报道冲突时暂缓。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "neu-leader-wh",
+      "school_id": "neu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "王辉",
+      "role": "党委常委、副校长",
+      "role_date": null,
+      "role_date_type": "官方名录或报道列示（任命日期未核）",
+      "role_source": {
+        "title": "东北大学官方职业任职来源",
+        "url": "https://neunews.neu.edu.cn/info/1002/982911.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公布的职业职务；旧目录与较新报道冲突时暂缓。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "neu-leader-xw",
+      "school_id": "neu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "徐伟",
+      "role": "党委常委、副校长",
+      "role_date": null,
+      "role_date_type": "官方名录或报道列示（任命日期未核）",
+      "role_source": {
+        "title": "东北大学官方职业任职来源",
+        "url": "https://www.neu.edu.cn/xygk/zljg/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公布的职业职务；旧目录与较新报道冲突时暂缓。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "neu-leader-lcj",
+      "school_id": "neu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "刘承军",
+      "role": "党委常委、副校长",
+      "role_date": null,
+      "role_date_type": "官方名录或报道列示（任命日期未核）",
+      "role_source": {
+        "title": "东北大学官方职业任职来源",
+        "url": "https://www.neu.edu.cn/xygk/zljg/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公布的职业职务；旧目录与较新报道冲突时暂缓。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "neu-leader-jyy",
+      "school_id": "neu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "姜玉原",
+      "role": "党委常委、组织部部长",
+      "role_date": null,
+      "role_date_type": "官方名录或报道列示（任命日期未核）",
+      "role_source": {
+        "title": "东北大学官方职业任职来源",
+        "url": "https://neunews.neu.edu.cn/info/1002/987051.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公布的职业职务；旧目录与较新报道冲突时暂缓。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "neu-leader-zy",
+      "school_id": "neu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "赵勇",
+      "role": "校长助理",
+      "role_date": null,
+      "role_date_type": "官方名录或报道列示（任命日期未核）",
+      "role_source": {
+        "title": "东北大学官方职业任职来源",
+        "url": "https://www.neu.edu.cn/xygk/zljg/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公布的职业职务；旧目录与较新报道冲突时暂缓。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "neu-leader-lyh",
+      "school_id": "neu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "刘延晖",
+      "role": "校长助理",
+      "role_date": null,
+      "role_date_type": "官方名录或报道列示（任命日期未核）",
+      "role_source": {
+        "title": "东北大学官方职业任职来源",
+        "url": "https://www.neu.edu.cn/xygk/zljg/xrld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公布的职业职务；旧目录与较新报道冲突时暂缓。",
+      "retrieved_at": "2026-12-26"
     }
   ]
 }
