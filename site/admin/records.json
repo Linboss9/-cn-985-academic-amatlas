@@ -10053,6 +10053,346 @@
       "career_source": null,
       "notes": "公开职业任职及已核教育信息。",
       "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "ecnu-gu-hongliang",
+      "school_id": "ecnu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "顾红亮",
+      "role": "党委书记",
+      "role_date": "2026-09-30",
+      "role_date_type": "官方宣布任命日期",
+      "role_source": {
+        "title": "华东师范大学学校领导",
+        "url": "https://www.ecnu.edu.cn/wzcd/xxgk/xxld.htm"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "杭州大学",
+          "field": "哲学",
+          "date": "1994",
+          "note": "明确学位"
+        },
+        {
+          "stage": "博士",
+          "institution": "华东师范大学",
+          "field": "哲学",
+          "date": "1999",
+          "note": "明确学位"
+        }
+      ],
+      "education_source": {
+        "title": "华东师大2021年顾红亮履历（现任网页正文存在混入旧人履历的情况，使用可交叉确认的历史页面）",
+        "url": "https://www.ecnu.edu.cn/info/1067/58655.htm"
+      },
+      "career": [
+        {
+          "date": "2026-09-30",
+          "text": "宣布任党委书记"
+        }
+      ],
+      "career_source": {
+        "title": "华东师大官方任命报道",
+        "url": "https://www.ecnu.edu.cn/info/1094/73258.htm"
+      },
+      "notes": "公开职业任职；未核教育及任命时间不推断。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "ecnu-ma-yugang",
+      "school_id": "ecnu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "马余刚",
+      "role": "校长、党委副书记",
+      "role_date": "2025-12-30",
+      "role_date_type": "官方宣布任命日期",
+      "role_source": {
+        "title": "华东师范大学学校领导",
+        "url": "https://www.ecnu.edu.cn/wzcd/xxgk/xxld.htm"
+      },
+      "education": [
+        {
+          "stage": "本科毕业",
+          "institution": "杭州大学",
+          "field": "物理",
+          "date": "1989",
+          "note": "不推授位年份"
+        },
+        {
+          "stage": "博士",
+          "institution": "中国科学院上海原子核研究所",
+          "field": null,
+          "date": "1994",
+          "note": "明确学位"
+        }
+      ],
+      "education_source": {
+        "title": "中国科学院上海应用物理研究所：马余刚",
+        "url": "https://www.sinap.cas.cn/xwzx/zhxw/201510/t20151012_4436677.html"
+      },
+      "career": [
+        {
+          "date": "2025-12-30",
+          "text": "宣布任校长、党委副书记"
+        }
+      ],
+      "career_source": {
+        "title": "华东师大官方任命报道",
+        "url": "https://www.ecnu.edu.cn/info/1094/71375.htm"
+      },
+      "notes": "公开职业任职；未核教育及任命时间不推断。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "ecnu-shen-haitao",
+      "school_id": "ecnu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "沈海涛",
+      "role": "党委副书记、纪委书记",
+      "role_date": null,
+      "role_date_type": "官方现任名录，任命日期待核",
+      "role_source": {
+        "title": "华东师范大学学校领导",
+        "url": "https://www.ecnu.edu.cn/wzcd/xxgk/xxld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业任职；未核教育及任命时间不推断。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "ecnu-zhu-junwen",
+      "school_id": "ecnu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "朱军文",
+      "role": "党委副书记",
+      "role_date": null,
+      "role_date_type": "官方现任名录，任命日期待核",
+      "role_source": {
+        "title": "华东师范大学学校领导",
+        "url": "https://www.ecnu.edu.cn/wzcd/xxgk/xxld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业任职；未核教育及任命时间不推断。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "ecnu-zhang-huihong",
+      "school_id": "ecnu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "张惠虹",
+      "role": "党委副书记",
+      "role_date": null,
+      "role_date_type": "官方现任名录，任命日期待核",
+      "role_source": {
+        "title": "华东师范大学学校领导",
+        "url": "https://www.ecnu.edu.cn/wzcd/xxgk/xxld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业任职；未核教育及任命时间不推断。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "ecnu-dai-liyi",
+      "school_id": "ecnu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "戴立益",
+      "role": "副校长",
+      "role_date": null,
+      "role_date_type": "官方现任名录，任命日期待核",
+      "role_source": {
+        "title": "华东师范大学学校领导",
+        "url": "https://www.ecnu.edu.cn/wzcd/xxgk/xxld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业任职；未核教育及任命时间不推断。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "ecnu-lei-qili",
+      "school_id": "ecnu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "雷启立",
+      "role": "副校长",
+      "role_date": null,
+      "role_date_type": "官方现任名录，任命日期待核",
+      "role_source": {
+        "title": "华东师范大学学校领导",
+        "url": "https://www.ecnu.edu.cn/wzcd/xxgk/xxld.htm"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "华东师范大学",
+          "field": "文学",
+          "date": "1989",
+          "note": "明确学位"
+        },
+        {
+          "stage": "博士",
+          "institution": "华东师范大学",
+          "field": "文学",
+          "date": "2008",
+          "note": "明确学位"
+        }
+      ],
+      "education_source": {
+        "title": "华东师大副校长任命报道",
+        "url": "https://www.ecnu.edu.cn/info/1095/57575.htm"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业任职；未核教育及任命时间不推断。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "ecnu-shi-guoyue",
+      "school_id": "ecnu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "施国跃",
+      "role": "副校长",
+      "role_date": null,
+      "role_date_type": "官方现任名录，任命日期待核",
+      "role_source": {
+        "title": "华东师范大学学校领导",
+        "url": "https://www.ecnu.edu.cn/wzcd/xxgk/xxld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业任职；未核教育及任命时间不推断。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "ecnu-cheng-jing",
+      "school_id": "ecnu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "程静",
+      "role": "副校长",
+      "role_date": null,
+      "role_date_type": "官方现任名录，任命日期待核",
+      "role_source": {
+        "title": "华东师范大学学校领导",
+        "url": "https://www.ecnu.edu.cn/wzcd/xxgk/xxld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业任职；未核教育及任命时间不推断。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "ecnu-wu-jian",
+      "school_id": "ecnu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "吴健",
+      "role": "副校长",
+      "role_date": null,
+      "role_date_type": "官方现任名录，任命日期待核",
+      "role_source": {
+        "title": "华东师范大学学校领导",
+        "url": "https://www.ecnu.edu.cn/wzcd/xxgk/xxld.htm"
+      },
+      "education": [
+        {
+          "stage": "本科毕业",
+          "institution": "华东师范大学",
+          "field": "物理",
+          "date": "2002",
+          "note": "未明授位"
+        },
+        {
+          "stage": "博士",
+          "institution": "华东师范大学",
+          "field": "光学",
+          "date": "2007",
+          "note": "明确学位"
+        }
+      ],
+      "education_source": {
+        "title": "华东师大人事处：吴健",
+        "url": "https://hr.ecnu.edu.cn/0c/32/c13008a199730/page.htm"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业任职；未核教育及任命时间不推断。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "ecnu-wang-qinghua",
+      "school_id": "ecnu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "王庆华",
+      "role": "党委常委",
+      "role_date": null,
+      "role_date_type": "官方现任名录，任命日期待核",
+      "role_source": {
+        "title": "华东师范大学学校领导",
+        "url": "https://www.ecnu.edu.cn/wzcd/xxgk/xxld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业任职；未核教育及任命时间不推断。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "ecnu-lv-changhong",
+      "school_id": "ecnu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "吕长虹",
+      "role": "校长助理",
+      "role_date": null,
+      "role_date_type": "官方现任名录，任命日期待核",
+      "role_source": {
+        "title": "华东师范大学学校领导",
+        "url": "https://www.ecnu.edu.cn/wzcd/xxgk/xxld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业任职；未核教育及任命时间不推断。",
+      "retrieved_at": "2026-12-27"
     }
   ]
 }
