@@ -44,6 +44,18 @@ class BatchIngestTest(unittest.TestCase):
             b=self.fixture();b['people'][0][key]=value
             with self.assertRaises(ValueError):stage(self.atlas,b)
 
+    def test_reviewed_distinct_requires_exact_record_pair(self):
+        b=self.fixture();p=b['people'][0];p['name']=self.old['name']
+        decision=(p['person_id'],digest(p),self.old['person_id'],digest(self.old))
+        a,report=stage(self.atlas,b,reviewed_distinct=[decision])
+        self.assertEqual(report['added'],1)
+        self.assertEqual(a['people'][:-1],self.atlas['people'])
+        p['listed_title']='changed after review'
+        with self.assertRaisesRegex(ValueError,'Same-name'):
+            stage(self.atlas,b,reviewed_distinct=[decision])
+        with self.assertRaisesRegex(ValueError,'Same-name'):
+            stage(self.atlas,b)
+
     def test_source_binding_and_privacy(self):
         b=self.fixture();b['people'][0]['education'][0]['source_url']='https://example.invalid/'
         with self.assertRaisesRegex(ValueError,'Source mismatch'):stage(self.atlas,b)

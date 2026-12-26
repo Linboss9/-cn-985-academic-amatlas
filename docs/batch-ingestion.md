@@ -39,7 +39,7 @@
 python scripts/batch_ingest.py contributions/batches/<batch_id>.json
 ```
 
-默认只预检，不修改 canonical。预检只做结构、ID、来源引用、敏感字段和本地数据冲突检查，不等价于事实验证。来源需逐条审查；同名候选必须独立处理。发现冲突时不进行部分写入。主维护者核对 PR 精确 head、完整差异、来源和批准范围，先在隔离工作副本运行预检，再用 `--apply` 导入；只有本地 canonical 数据改变，网站及 Excel 仍须由维护者构建并核验。不得自动运行贡献者代码或直接部署 PR。
+默认只预检，不修改 canonical。预检只做结构、ID、来源引用、敏感字段和本地数据冲突检查，不等价于事实验证。来源需逐条审查；同名候选必须独立处理。发现冲突时不进行部分写入。若多个官方职业来源确认同名而非同一人，维护者可在独立本地审查中通过 Python 调用 `stage(..., reviewed_distinct=[(新增ID, 新增记录摘要, 既有ID, 既有记录摘要)])`，仅对双方精确摘要匹配的逐对裁决生效；贡献批次无此字段，CLI 默认不放行，任一记录变化或出现其他同名均重新复核。主维护者核对 PR 精确 head、完整差异、来源和批准范围，先在隔离工作副本运行预检，再用 `--apply` 导入；只有本地 canonical 数据改变，网站及 Excel 仍须由维护者构建并核验。不得自动运行贡献者代码或直接部署 PR。
 
 ```sh
 python scripts/batch_ingest.py contributions/batches/<batch_id>.json --apply

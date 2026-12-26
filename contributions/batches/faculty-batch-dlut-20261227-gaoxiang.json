@@ -1,0 +1,257 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-dlut-20261227-gaoxiang",
+  "school_id": "dlut",
+  "retrieved_at": "2026-12-27",
+  "base_commit": "6ef0388ff8237f7fe5eba82c7b965ab0acd66ba8",
+  "selection": "大连理工现任校长及院士名录核验。与西北农林科技大学种子科学系同名教师（农学方向、2005年博士）为不同人物，证据：https://nxy.nwafu.edu.cn/szdw/zjrc/a2294b2ef6b6447581ce4206b23cbfa9.htm；与中国工程院官方1995年浙大博士不同。",
+  "metrics": {
+    "minutes": 8,
+    "discovered": 1,
+    "reviewed": 1,
+    "pending": 0
+  },
+  "org_units": [
+    {
+      "id": "dlut-energy-power",
+      "name": "能源与动力学院",
+      "type": "school",
+      "school_id": "dlut",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://power.dlut.edu.cn/szdw/lyys.htm"
+    }
+  ],
+  "people": [
+    {
+      "person_id": "dlut-gao-xiang",
+      "name": "高翔",
+      "school_id": "dlut",
+      "department_id": "dlut-energy-power",
+      "organization_id": "dlut-energy-power",
+      "department": "能源与动力学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://power.dlut.edu.cn/info/4805/25629.htm",
+      "listed_role": "中国工程院院士、校长、党委副书记",
+      "listed_title": "中国工程院院士、校长、党委副书记",
+      "education": [
+        {
+          "source_id": "dlut-gao-xiang-s5",
+          "source_url": "https://www.eppei.ceec.net.cn/art/2021/12/21/art_56307_2512384.html",
+          "event_id": "dlut-gao-xiang-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "浙江大学",
+          "field": null,
+          "start": "1986",
+          "end": null,
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "浙江大学",
+          "degree_award_source_url": "https://www.eppei.ceec.net.cn/art/2021/12/21/art_56307_2512384.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "明确学位，授位年份未核。"
+        },
+        {
+          "source_id": "dlut-gao-xiang-s1",
+          "source_url": "https://www.cae.cn/cae/html/main/colys/27266128.html",
+          "event_id": "dlut-gao-xiang-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "浙江大学",
+          "field": "工学",
+          "start": "1990",
+          "end": "1995",
+          "degree_awarded": true,
+          "degree_awarded_date": "1995",
+          "degree_awarding_institution": "浙江大学",
+          "degree_award_source_url": "https://www.cae.cn/cae/html/main/colys/27266128.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "院士官网确认1995博士；起始年据浙大2021报道。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "dlut-gao-xiang-s3",
+          "source_url": "https://news.dlut.edu.cn/info/1022/128374.htm",
+          "title": "校长、党委副书记",
+          "institution": "大连理工大学",
+          "start": "2025-10-21",
+          "end": null,
+          "status": "source_reported",
+          "note": "2025-10-21官方宣布任命，现任名录确认。"
+        },
+        {
+          "source_id": "dlut-gao-xiang-s2",
+          "source_url": "https://www.zju.edu.cn/2021/1118/c32862a2442909/page.htm",
+          "title": "教授",
+          "institution": "浙江大学",
+          "start": "2000-12",
+          "end": null,
+          "status": "historical_source_reported",
+          "note": "历史资料报道；未核现任或确切离任日期。"
+        },
+        {
+          "source_id": "dlut-gao-xiang-s2",
+          "source_url": "https://www.zju.edu.cn/2021/1118/c32862a2442909/page.htm",
+          "title": "能源工程学院院长、党委副书记",
+          "institution": "浙江大学",
+          "start": null,
+          "end": null,
+          "status": "historical_source_reported",
+          "note": "历史资料报道；未核现任或确切离任日期。"
+        },
+        {
+          "source_id": "dlut-gao-xiang-s3",
+          "source_url": "https://news.dlut.edu.cn/info/1022/128374.htm",
+          "title": "校长、党委副书记",
+          "institution": "浙江工业大学",
+          "start": null,
+          "end": null,
+          "status": "historical_source_reported",
+          "note": "历史资料报道；未核现任或确切离任日期。"
+        }
+      ],
+      "mentors": [
+        {
+          "name": "岑可法",
+          "type": "博士导师",
+          "education_stage": "博士",
+          "description": "浙江大学2021年报道确认博士阶段从师。",
+          "employment_status": "unknown",
+          "employment_status_note": "现任职状态未核。",
+          "official_url": null,
+          "source_id": "dlut-gao-xiang-s6",
+          "source_url": "https://www.zju.edu.cn/2021/0830/c41533a2416565/pagem.htm",
+          "education_event_id": "dlut-gao-xiang-edu-2",
+          "education_event_link_basis": "reviewed_explicit_guidance_relation_and_named_institution"
+        }
+      ],
+      "publications": [],
+      "sources": [
+        {
+          "id": "dlut-gao-xiang-s0",
+          "url": "https://power.dlut.edu.cn/info/4805/25629.htm",
+          "title": "大连理工大学能源与动力学院：高翔",
+          "note": "校长、能源环境研究及2021院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "dlut-gao-xiang-s1",
+          "url": "https://www.cae.cn/cae/html/main/colys/27266128.html",
+          "title": "中国工程院：高翔",
+          "note": "1995年浙江大学工学博士、2021年院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "dlut-gao-xiang-s2",
+          "url": "https://www.zju.edu.cn/2021/1118/c32862a2442909/page.htm",
+          "title": "浙江大学2021年院士当选公告",
+          "note": "2000年12月晋升教授，2021年任能源工程学院院长、党委副书记；2009年长江特聘、2011年杰青。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "dlut-gao-xiang-s3",
+          "url": "https://news.dlut.edu.cn/info/1022/128374.htm",
+          "title": "大连理工大学校长任命公告",
+          "note": "2025年10月21日宣布任校长、党委副书记，曾任浙江工业大学校长、党委副书记。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "dlut-gao-xiang-s4",
+          "url": "https://www.dlut.edu.cn/xxgk/xrld.htm",
+          "title": "大连理工大学现任领导",
+          "note": "现任校长、党委副书记。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "dlut-gao-xiang-s5",
+          "url": "https://www.eppei.ceec.net.cn/art/2021/12/21/art_56307_2512384.html",
+          "title": "电力规划设计总院合作导师简介",
+          "note": "1986年入浙江大学，先后获工学学士和博士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "dlut-gao-xiang-s6",
+          "url": "https://www.zju.edu.cn/2021/0830/c41533a2416565/pagem.htm",
+          "title": "浙江大学职业科研报道",
+          "note": "1990年保送浙江大学博士研究生，岑可法指导其研究。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "历史任职结束时间未核，不据2021资料认定现任浙大职位。硕士学位未核。跨校同名已核实为独立身份。"
+      ],
+      "research_interests": [
+        "能源与环境",
+        "减污降碳"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "dlut-gao-xiang-s1",
+          "source_url": "https://www.cae.cn/cae/html/main/colys/27266128.html",
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2021",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        },
+        {
+          "source_id": "dlut-gao-xiang-s2",
+          "source_url": "https://www.zju.edu.cn/2021/1118/c32862a2442909/page.htm",
+          "kind": "changjiang",
+          "label": "教育部长江学者特聘教授",
+          "year": "2009",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        },
+        {
+          "source_id": "dlut-gao-xiang-s2",
+          "source_url": "https://www.zju.edu.cn/2021/1118/c32862a2442909/page.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": "2011",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方人才名录与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-dlut-20261227-gaoxiang"
+    }
+  ],
+  "revisions": []
+}

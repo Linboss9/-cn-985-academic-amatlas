@@ -4750,8 +4750,8 @@
       "department": "学校领导",
       "name": "高翔",
       "role": "校长、党委副书记",
-      "role_date": null,
-      "role_date_type": "名录查阅日期（任命日期未核）",
+      "role_date": "2025-10-21",
+      "role_date_type": "官方宣布任命日期",
       "role_source": {
         "title": "大连理工大学官方职业名录",
         "url": "https://www.dlut.edu.cn/xxgk/xrld.htm"
@@ -4769,10 +4769,18 @@
         "title": "高翔｜官方职业资料",
         "url": "https://www.cae.cn/cae/html/main/colys/27266128.html"
       },
-      "career": [],
-      "career_source": null,
-      "notes": "公开职业资料；未核字段留空。",
-      "retrieved_at": "2026-12-26"
+      "career": [
+        {
+          "date": "2025-10-21",
+          "text": "宣布任大连理工大学校长、党委副书记"
+        }
+      ],
+      "career_source": {
+        "title": "大连理工大学校长任命公告",
+        "url": "https://news.dlut.edu.cn/info/1022/128374.htm"
+      },
+      "notes": "公开职业资料；能源与环境领域中国工程院院士。与教师图谱 dlut-gao-xiang 同一人；保留原独立校级角色。",
+      "retrieved_at": "2026-12-27"
     },
     {
       "id": "dlut-song-dan",

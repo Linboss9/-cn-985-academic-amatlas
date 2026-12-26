@@ -110,7 +110,7 @@ def read_batch(path):
     return b
 
 
-def stage(atlas, batch):
+def stage(atlas, batch, *, reviewed_distinct=()):
     """Pure copy-on-validate: existing atlas is not mutated on failure."""
     a = copy.deepcopy(atlas)
     b = batch
@@ -120,7 +120,13 @@ def stage(atlas, batch):
             "Already imported batch ID")
     existing = {p["person_id"]: p for p in a["people"]}
     pending = {p["person_id"] for p in a.get("pending_people", [])}
-    names = {p["name"].strip() for p in a["people"]}
+    # Maintainer-only, out-of-band exact record-pair decisions. Never read them
+    # from a contributor batch. A changed record or additional collision needs
+    # renewed review, and unreviewed names remain blocked.
+    names = {}
+    for p in a["people"]:
+        names.setdefault(p["name"].strip(), []).append(p)
+    decisions = set(reviewed_distinct)
     orgs = {o["id"]: o for o in a["org_units"]}
     for o in b["org_units"]:
         require(isinstance(o, dict) and o.get("school_id")==school and
@@ -138,11 +144,14 @@ def stage(atlas, batch):
         check_person(p, school)
         pid = p["person_id"]
         require(pid not in existing and pid not in pending and pid not in touched, "Existing/pending ID: "+pid)
-        require(p["name"].strip() not in names, "Same-name candidate requires manual resolution: "+pid)
+        collisions = names.get(p["name"].strip(), [])
+        require(all((pid, digest(p), q["person_id"], digest(q)) in decisions
+                    for q in collisions),
+                "Same-name candidate requires manual resolution: "+pid)
         require(p.get("data_batch_id") == b["batch_id"], "Data batch ID mismatch")
         a["people"].append(p)
         touched.add(pid)
-        names.add(p["name"].strip())
+        names.setdefault(p["name"].strip(), []).append(p)
         departments.add(p["department_id"])
         sources.update(s["url"] for s in p["sources"])
     for r in b["revisions"]:
