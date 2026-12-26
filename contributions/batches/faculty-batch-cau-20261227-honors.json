@@ -1,0 +1,1319 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-cau-20261227-honors",
+  "school_id": "cau",
+  "retrieved_at": "2026-12-27",
+  "base_commit": "e6a9e1d7e0e84aa4e30ca09f6304a1d510404272",
+  "selection": "中国农业大学人事处12位工程院院士名录，交叉核对教师主页、院系和官方当选报道，8位新增。",
+  "metrics": {
+    "minutes": 8,
+    "discovered": 12,
+    "reviewed": 8,
+    "pending": 4
+  },
+  "org_units": [
+    {
+      "id": "cau-resource-environment",
+      "name": "资源与环境学院",
+      "type": "school",
+      "school_id": "cau",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://faculty.cau.edu.cn/zfs/"
+    },
+    {
+      "id": "cau-water-intelligent",
+      "name": "水利与智能工程学院",
+      "type": "school",
+      "school_id": "cau",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://water.cau.edu.cn/art/2023/2/24/art_45756_899581.html"
+    }
+  ],
+  "people": [
+    {
+      "person_id": "cau-li-hongwen",
+      "name": "李洪文",
+      "school_id": "cau",
+      "department_id": "cau-engineering",
+      "organization_id": "cau-engineering",
+      "department": "工学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://faculty.cau.edu.cn/lhw/",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "cau-li-hongwen-s1",
+          "source_url": "https://news.cau.edu.cn/ttgznew/057bc79e633b42229ea7c07d32d69ef3.htm",
+          "event_id": "cau-li-hongwen-edu-1",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "北京农业工程大学",
+          "field": "农业机械化",
+          "start": "1992",
+          "end": "1995",
+          "degree_awarded": true,
+          "degree_awarded_date": "1995",
+          "degree_awarding_institution": "北京农业工程大学",
+          "degree_award_source_url": "https://news.cau.edu.cn/ttgznew/057bc79e633b42229ea7c07d32d69ef3.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "unknown",
+          "classification_source": null,
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "来源明确学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "cau-li-hongwen-s0",
+          "source_url": "https://faculty.cau.edu.cn/lhw/",
+          "title": "教授",
+          "institution": "中国农业大学",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职；不代表招生状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "cau-li-hongwen-s0",
+          "url": "https://faculty.cau.edu.cn/lhw/",
+          "title": "中国农业大学教师主页：李洪文",
+          "note": "工学院教授，1992至1995博士学习，大学阶段其他学习未标层次。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "cau-li-hongwen-s1",
+          "url": "https://news.cau.edu.cn/ttgznew/057bc79e633b42229ea7c07d32d69ef3.htm",
+          "title": "中国农业大学2025院士当选报道",
+          "note": "2025当选，1995博士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "其他大学学习阶段无明确层次及授位，暂不推断。教育部人才称号未明，不推断长江。"
+      ],
+      "research_interests": [
+        "农业机械化",
+        "保护性耕作"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "cau-li-hongwen-s1",
+          "source_url": "https://news.cau.edu.cn/ttgznew/057bc79e633b42229ea7c07d32d69ef3.htm",
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2025",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方人才名录与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-cau-20261227-honors"
+    },
+    {
+      "person_id": "cau-zhang-fusuo",
+      "name": "张福锁",
+      "school_id": "cau",
+      "department_id": "cau-resource-environment",
+      "organization_id": "cau-resource-environment",
+      "department": "资源与环境学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://faculty.cau.edu.cn/zfs/",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "cau-zhang-fusuo-s1",
+          "source_url": "https://rsc.cau.edu.cn/art/2019/9/2/art_34985_632424.html",
+          "event_id": "cau-zhang-fusuo-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": "本科",
+          "institution": "西北农学院",
+          "field": "土壤农业化学",
+          "start": null,
+          "end": "1982",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "unknown",
+          "classification_source": null,
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "仅就读或毕业，未确认授位。"
+        },
+        {
+          "source_id": "cau-zhang-fusuo-s2",
+          "source_url": "https://archives.cau.edu.cn/art/2023/11/26/art_45688_1002154.html",
+          "event_id": "cau-zhang-fusuo-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "北京农业大学",
+          "field": "土壤农业化学",
+          "start": null,
+          "end": "1985",
+          "degree_awarded": true,
+          "degree_awarded_date": "1985",
+          "degree_awarding_institution": "北京农业大学",
+          "degree_award_source_url": "https://archives.cau.edu.cn/art/2023/11/26/art_45688_1002154.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "unknown",
+          "classification_source": null,
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "来源明确学位。"
+        },
+        {
+          "source_id": "cau-zhang-fusuo-s2",
+          "source_url": "https://archives.cau.edu.cn/art/2023/11/26/art_45688_1002154.html",
+          "event_id": "cau-zhang-fusuo-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "霍恩海姆大学",
+          "field": null,
+          "start": null,
+          "end": "1989-10",
+          "degree_awarded": true,
+          "degree_awarded_date": "1989-10",
+          "degree_awarding_institution": "霍恩海姆大学",
+          "degree_award_source_url": "https://archives.cau.edu.cn/art/2023/11/26/art_45688_1002154.html",
+          "country": "德国",
+          "region": "overseas",
+          "source_region": "德国",
+          "continent": "欧洲",
+          "continent_code": "europe",
+          "institution_985": "unknown",
+          "classification_source": null,
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "来源明确学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "cau-zhang-fusuo-s0",
+          "source_url": "https://faculty.cau.edu.cn/zfs/",
+          "title": "教授",
+          "institution": "中国农业大学",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职；不代表招生状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "cau-zhang-fusuo-s0",
+          "url": "https://faculty.cau.edu.cn/zfs/",
+          "title": "中国农业大学教师主页：张福锁",
+          "note": "资源与环境学院教授。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "cau-zhang-fusuo-s1",
+          "url": "https://rsc.cau.edu.cn/art/2019/9/2/art_34985_632424.html",
+          "title": "中国农业大学人事处：张福锁",
+          "note": "1982毕业、2017院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "cau-zhang-fusuo-s2",
+          "url": "https://archives.cau.edu.cn/art/2023/11/26/art_45688_1002154.html",
+          "title": "中国农业大学档案馆：张福锁",
+          "note": "1985硕士、1989博士、2001长江特聘及杰青项目。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "cau-zhang-fusuo-s3",
+          "url": "https://fsp.cau.edu.cn/art/2019/9/4/art_34801_640501.html",
+          "title": "中国农业大学：张福锁履历",
+          "note": "1993年12月教授。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "历史院校按来源校名保留；本科授位未明确；导师未核。"
+      ],
+      "research_interests": [
+        "植物营养",
+        "养分资源管理"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "cau-zhang-fusuo-s1",
+          "source_url": "https://rsc.cau.edu.cn/art/2019/9/2/art_34985_632424.html",
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2017",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        },
+        {
+          "source_id": "cau-zhang-fusuo-s2",
+          "source_url": "https://archives.cau.edu.cn/art/2023/11/26/art_45688_1002154.html",
+          "kind": "changjiang",
+          "label": "教育部长江学者特聘教授",
+          "year": "2001",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        },
+        {
+          "source_id": "cau-zhang-fusuo-s2",
+          "source_url": "https://archives.cau.edu.cn/art/2023/11/26/art_45688_1002154.html",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": null,
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方人才名录与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-cau-20261227-honors"
+    },
+    {
+      "person_id": "cau-kang-shaozhong",
+      "name": "康绍忠",
+      "school_id": "cau",
+      "department_id": "cau-water-engineering",
+      "organization_id": "cau-water-engineering",
+      "department": "水利工程系",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://water.cau.edu.cn/art/2020/10/23/art_45756_856521.html",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "cau-kang-shaozhong-s2",
+          "source_url": "https://xyh.cau.edu.cn/art/2016/4/19/art_42962_789932.html",
+          "event_id": "cau-kang-shaozhong-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "武汉水利电力学院",
+          "field": "农田水利工程",
+          "start": null,
+          "end": "1982-07",
+          "degree_awarded": true,
+          "degree_awarded_date": "1982-07",
+          "degree_awarding_institution": "武汉水利电力学院",
+          "degree_award_source_url": "https://xyh.cau.edu.cn/art/2016/4/19/art_42962_789932.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "unknown",
+          "classification_source": null,
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "校友网使用武汉水利电力大学，学院履历使用武汉水利电力学院。保留当年校名。"
+        },
+        {
+          "source_id": "cau-kang-shaozhong-s2",
+          "source_url": "https://xyh.cau.edu.cn/art/2016/4/19/art_42962_789932.html",
+          "event_id": "cau-kang-shaozhong-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "西北农业大学",
+          "field": "农业水土工程",
+          "start": null,
+          "end": "1985",
+          "degree_awarded": true,
+          "degree_awarded_date": "1985",
+          "degree_awarding_institution": "西北农业大学",
+          "degree_award_source_url": "https://xyh.cau.edu.cn/art/2016/4/19/art_42962_789932.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "unknown",
+          "classification_source": null,
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "来源明确学位。"
+        },
+        {
+          "source_id": "cau-kang-shaozhong-s2",
+          "source_url": "https://xyh.cau.edu.cn/art/2016/4/19/art_42962_789932.html",
+          "event_id": "cau-kang-shaozhong-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "西北农业大学",
+          "field": "农业水土工程",
+          "start": null,
+          "end": "1990",
+          "degree_awarded": true,
+          "degree_awarded_date": "1990",
+          "degree_awarding_institution": "西北农业大学",
+          "degree_award_source_url": "https://xyh.cau.edu.cn/art/2016/4/19/art_42962_789932.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "unknown",
+          "classification_source": null,
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "来源明确学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "cau-kang-shaozhong-s0",
+          "source_url": "https://water.cau.edu.cn/art/2020/10/23/art_45756_856521.html",
+          "title": "教授",
+          "institution": "中国农业大学",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职；不代表招生状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "cau-kang-shaozhong-s0",
+          "url": "https://water.cau.edu.cn/art/2020/10/23/art_45756_856521.html",
+          "title": "中国农业大学水利与智能工程学院：康绍忠",
+          "note": "水利工程系教授，硕博。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "cau-kang-shaozhong-s1",
+          "url": "https://news.cau.edu.cn/zhxwnew/081748d59c204919b09fee1c6bbc2107.htm",
+          "title": "中国农业大学历年院士名单",
+          "note": "当选类别和年份。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "cau-kang-shaozhong-s2",
+          "url": "https://xyh.cau.edu.cn/art/2016/4/19/art_42962_789932.html",
+          "title": "中国农业大学校友网：康绍忠",
+          "note": "学士及硕博学位，国家杰青。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "cau-kang-shaozhong-s3",
+          "url": "https://rsc.cau.edu.cn/art/2012/2/28/art_34985_632427.html",
+          "title": "中国农业大学人事处：康绍忠",
+          "note": "1997杰青。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "2010英国荣誉博士不计正式学位；教育部特聘称号未明确长江，暂不录。"
+      ],
+      "research_interests": [
+        "农业节水",
+        "水资源"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "cau-kang-shaozhong-s1",
+          "source_url": "https://news.cau.edu.cn/zhxwnew/081748d59c204919b09fee1c6bbc2107.htm",
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2011",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        },
+        {
+          "source_id": "cau-kang-shaozhong-s3",
+          "source_url": "https://rsc.cau.edu.cn/art/2012/2/28/art_34985_632427.html",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": "1997",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方人才名录与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-cau-20261227-honors"
+    },
+    {
+      "person_id": "cau-li-defa",
+      "name": "李德发",
+      "school_id": "cau",
+      "department_id": "cau-animal-science-technology",
+      "organization_id": "cau-animal-science-technology",
+      "department": "动物科学技术学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://cast1.cau.edu.cn/art/2022/4/15/art_45015_167.html",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "cau-li-defa-s2",
+          "source_url": "https://news.cau.edu.cn/ttgznew/232160.htm",
+          "event_id": "cau-li-defa-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": "本科",
+          "institution": "北京农业大学",
+          "field": "畜牧",
+          "start": null,
+          "end": "1978",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "unknown",
+          "classification_source": null,
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "仅就读或毕业，未确认授位。"
+        },
+        {
+          "source_id": "cau-li-defa-s2",
+          "source_url": "https://news.cau.edu.cn/ttgznew/232160.htm",
+          "event_id": "cau-li-defa-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "堪萨斯州立大学",
+          "field": null,
+          "start": null,
+          "end": "1989",
+          "degree_awarded": true,
+          "degree_awarded_date": "1989",
+          "degree_awarding_institution": "堪萨斯州立大学",
+          "degree_award_source_url": "https://news.cau.edu.cn/ttgznew/232160.htm",
+          "country": "美国",
+          "region": "overseas",
+          "source_region": "美国",
+          "continent": "北美洲",
+          "continent_code": "north_america",
+          "institution_985": "unknown",
+          "classification_source": null,
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "来源明确学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "cau-li-defa-s0",
+          "source_url": "https://cast1.cau.edu.cn/art/2022/4/15/art_45015_167.html",
+          "title": "教授",
+          "institution": "中国农业大学",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职；不代表招生状态。"
+        },
+        {
+          "source_id": "cau-li-defa-s3",
+          "source_url": "https://cast1.cau.edu.cn/art/2023/11/2/art_50623_996284.html",
+          "title": "院长",
+          "institution": "中国农业大学动物科技学院",
+          "start": "2004",
+          "end": "2014",
+          "status": "source_reported",
+          "note": "官方资料所载任职；不代表招生状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "cau-li-defa-s0",
+          "url": "https://cast1.cau.edu.cn/art/2022/4/15/art_45015_167.html",
+          "title": "中国农业大学动物科学技术学院：李德发",
+          "note": "教授及研究方向。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "cau-li-defa-s1",
+          "url": "https://news.cau.edu.cn/zhxwnew/081748d59c204919b09fee1c6bbc2107.htm",
+          "title": "中国农业大学历年院士名单",
+          "note": "当选类别和年份。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "cau-li-defa-s2",
+          "url": "https://news.cau.edu.cn/ttgznew/232160.htm",
+          "title": "中国农业大学院士当选报道：李德发",
+          "note": "1978北京农业大学毕业，1989美国博士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "cau-li-defa-s3",
+          "url": "https://cast1.cau.edu.cn/art/2023/11/2/art_50623_996284.html",
+          "title": "中国农业大学动科学院历任院长",
+          "note": "2004至2014院长、国家杰青。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "本科授位、硕士、导师及杰青年份未核。"
+      ],
+      "research_interests": [
+        "饲料科学",
+        "动物营养"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "cau-li-defa-s1",
+          "source_url": "https://news.cau.edu.cn/zhxwnew/081748d59c204919b09fee1c6bbc2107.htm",
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2013",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        },
+        {
+          "source_id": "cau-li-defa-s3",
+          "source_url": "https://cast1.cau.edu.cn/art/2023/11/2/art_50623_996284.html",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": null,
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方人才名录与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-cau-20261227-honors"
+    },
+    {
+      "person_id": "cau-shen-jianzhong",
+      "name": "沈建忠",
+      "school_id": "cau",
+      "department_id": "cau-veterinary",
+      "organization_id": "cau-veterinary",
+      "department": "动物医学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://cvm.cau.edu.cn/art/2020/5/1/art_41956_133.html",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "cau-shen-jianzhong-s2",
+          "source_url": "https://cvm.cau.edu.cn/art/2011/12/26/art_19993_13.html",
+          "event_id": "cau-shen-jianzhong-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "北京农业大学",
+          "field": "兽医学",
+          "start": "1980-09",
+          "end": "1985-07",
+          "degree_awarded": true,
+          "degree_awarded_date": "1985-07",
+          "degree_awarding_institution": "北京农业大学",
+          "degree_award_source_url": "https://cvm.cau.edu.cn/art/2011/12/26/art_19993_13.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "unknown",
+          "classification_source": null,
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "来源明确学位。"
+        },
+        {
+          "source_id": "cau-shen-jianzhong-s2",
+          "source_url": "https://cvm.cau.edu.cn/art/2011/12/26/art_19993_13.html",
+          "event_id": "cau-shen-jianzhong-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "北京农业大学",
+          "field": "基础兽医学",
+          "start": "1985-09",
+          "end": "1988-07",
+          "degree_awarded": true,
+          "degree_awarded_date": "1988-07",
+          "degree_awarding_institution": "北京农业大学",
+          "degree_award_source_url": "https://cvm.cau.edu.cn/art/2011/12/26/art_19993_13.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "unknown",
+          "classification_source": null,
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "来源明确学位。"
+        },
+        {
+          "source_id": "cau-shen-jianzhong-s2",
+          "source_url": "https://cvm.cau.edu.cn/art/2011/12/26/art_19993_13.html",
+          "event_id": "cau-shen-jianzhong-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "中国农业大学",
+          "field": "残留分析",
+          "start": "1994-09",
+          "end": "1997-07",
+          "degree_awarded": true,
+          "degree_awarded_date": "1997-07",
+          "degree_awarding_institution": "中国农业大学",
+          "degree_award_source_url": "https://cvm.cau.edu.cn/art/2011/12/26/art_19993_13.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "来源明确学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "cau-shen-jianzhong-s2",
+          "source_url": "https://cvm.cau.edu.cn/art/2011/12/26/art_19993_13.html",
+          "title": "教授",
+          "institution": "中国农业大学",
+          "start": "2001-11",
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职；不代表招生状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "cau-shen-jianzhong-s0",
+          "url": "https://cvm.cau.edu.cn/art/2020/5/1/art_41956_133.html",
+          "title": "中国农业大学动物医学院：沈建忠",
+          "note": "教授及研究方向、现任实验室主任。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "cau-shen-jianzhong-s1",
+          "url": "https://news.cau.edu.cn/zhxwnew/081748d59c204919b09fee1c6bbc2107.htm",
+          "title": "中国农业大学历年院士名单",
+          "note": "当选类别和年份。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "cau-shen-jianzhong-s2",
+          "url": "https://cvm.cau.edu.cn/art/2011/12/26/art_19993_13.html",
+          "title": "中国农业大学动物医学院履历：沈建忠",
+          "note": "学士硕士博士、2001教授、2008长江特聘、2004杰青。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "导师未核；院长历史职务不当现任。"
+      ],
+      "research_interests": [
+        "兽医公共卫生",
+        "食品安全"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "cau-shen-jianzhong-s1",
+          "source_url": "https://news.cau.edu.cn/zhxwnew/081748d59c204919b09fee1c6bbc2107.htm",
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2015",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        },
+        {
+          "source_id": "cau-shen-jianzhong-s2",
+          "source_url": "https://cvm.cau.edu.cn/art/2011/12/26/art_19993_13.html",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": "2004",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        },
+        {
+          "source_id": "cau-shen-jianzhong-s2",
+          "source_url": "https://cvm.cau.edu.cn/art/2011/12/26/art_19993_13.html",
+          "kind": "changjiang",
+          "label": "教育部长江学者特聘教授",
+          "year": "2008",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方人才名录与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-cau-20261227-honors"
+    },
+    {
+      "person_id": "cau-qiao-shiyan",
+      "name": "谯仕彦",
+      "school_id": "cau",
+      "department_id": "cau-animal-science-technology",
+      "organization_id": "cau-animal-science-technology",
+      "department": "动物科学技术学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://faculty.cau.edu.cn/qsy/",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "cau-qiao-shiyan-s3",
+          "source_url": "https://cast1.cau.edu.cn/art/2011/12/9/art_70_67557.html",
+          "event_id": "cau-qiao-shiyan-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": "本科",
+          "institution": "北京农业大学",
+          "field": "兽医",
+          "start": "1982-09",
+          "end": "1987-07",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "unknown",
+          "classification_source": null,
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "仅就读或毕业，未确认授位。"
+        },
+        {
+          "source_id": "cau-qiao-shiyan-s0",
+          "source_url": "https://faculty.cau.edu.cn/qsy/",
+          "event_id": "cau-qiao-shiyan-edu-2",
+          "event_kind": "degree_study",
+          "degree": "硕士",
+          "institution": "北京农业大学",
+          "field": "兽医",
+          "start": "1989-09",
+          "end": "1992-07",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "unknown",
+          "classification_source": null,
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "硕士学习经历，未单列授位。"
+        },
+        {
+          "source_id": "cau-qiao-shiyan-s0",
+          "source_url": "https://faculty.cau.edu.cn/qsy/",
+          "event_id": "cau-qiao-shiyan-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "中国农业大学",
+          "field": null,
+          "start": "1994-09",
+          "end": "1997-06",
+          "degree_awarded": true,
+          "degree_awarded_date": "1997-06",
+          "degree_awarding_institution": "中国农业大学",
+          "degree_award_source_url": "https://faculty.cau.edu.cn/qsy/",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "教师主页明确博士学位与该段博士教育。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "cau-qiao-shiyan-s0",
+          "source_url": "https://faculty.cau.edu.cn/qsy/",
+          "title": "教授",
+          "institution": "中国农业大学",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职；不代表招生状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "cau-qiao-shiyan-s0",
+          "url": "https://faculty.cau.edu.cn/qsy/",
+          "title": "中国农业大学教师主页：谯仕彦",
+          "note": "教授及教育经历。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "cau-qiao-shiyan-s1",
+          "url": "https://news.cau.edu.cn/zhxwnew/081748d59c204919b09fee1c6bbc2107.htm",
+          "title": "中国农业大学历年院士名单",
+          "note": "当选类别和年份。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "cau-qiao-shiyan-s2",
+          "url": "https://rsc.cau.edu.cn/art/2021/11/18/art_34985_798262.html",
+          "title": "中国农业大学人事处：谯仕彦",
+          "note": "2021院士、国家杰青。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "cau-qiao-shiyan-s3",
+          "url": "https://cast1.cau.edu.cn/art/2011/12/9/art_70_67557.html",
+          "title": "中国农业大学动科学院：谯仕彦",
+          "note": "1987毕业于兽医系。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "本科硕士授位及导师待核。"
+      ],
+      "research_interests": [
+        "动物营养",
+        "饲料科学"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "cau-qiao-shiyan-s1",
+          "source_url": "https://news.cau.edu.cn/zhxwnew/081748d59c204919b09fee1c6bbc2107.htm",
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2021",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        },
+        {
+          "source_id": "cau-qiao-shiyan-s2",
+          "source_url": "https://rsc.cau.edu.cn/art/2021/11/18/art_34985_798262.html",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": null,
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方人才名录与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-cau-20261227-honors"
+    },
+    {
+      "person_id": "cau-chen-wei",
+      "name": "陈卫",
+      "school_id": "cau",
+      "department_id": "cau-food",
+      "organization_id": "cau-food",
+      "department": "食品科学与营养工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://spxy.cau.edu.cn/art/2026/6/3/art_51264_1116885.html",
+      "listed_role": "教授、校长",
+      "listed_title": "教授、校长",
+      "education": [
+        {
+          "source_id": "cau-chen-wei-s1",
+          "source_url": "https://news.jiangnan.edu.cn/info/1002/63186.htm",
+          "event_id": "cau-chen-wei-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "无锡轻工业学院",
+          "field": "食品科学",
+          "start": null,
+          "end": "1988",
+          "degree_awarded": true,
+          "degree_awarded_date": "1988",
+          "degree_awarding_institution": "无锡轻工业学院",
+          "degree_award_source_url": "https://news.jiangnan.edu.cn/info/1002/63186.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "unknown",
+          "classification_source": null,
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "来源明确学位。"
+        },
+        {
+          "source_id": "cau-chen-wei-s1",
+          "source_url": "https://news.jiangnan.edu.cn/info/1002/63186.htm",
+          "event_id": "cau-chen-wei-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "无锡轻工大学",
+          "field": "食品工程",
+          "start": null,
+          "end": "1995",
+          "degree_awarded": true,
+          "degree_awarded_date": "1995",
+          "degree_awarding_institution": "无锡轻工大学",
+          "degree_award_source_url": "https://news.jiangnan.edu.cn/info/1002/63186.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "unknown",
+          "classification_source": null,
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "来源明确学位。"
+        },
+        {
+          "source_id": "cau-chen-wei-s1",
+          "source_url": "https://news.jiangnan.edu.cn/info/1002/63186.htm",
+          "event_id": "cau-chen-wei-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "江南大学",
+          "field": "食品科学",
+          "start": null,
+          "end": "2003",
+          "degree_awarded": true,
+          "degree_awarded_date": "2003",
+          "degree_awarding_institution": "江南大学",
+          "degree_award_source_url": "https://news.jiangnan.edu.cn/info/1002/63186.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "来源明确学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "cau-chen-wei-s2",
+          "source_url": "https://news.cau.edu.cn/ttgznew/65b066a50553457588f606335507a910.htm",
+          "title": "校长",
+          "institution": "中国农业大学",
+          "start": "2026-02",
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职；不代表招生状态。"
+        },
+        {
+          "source_id": "cau-chen-wei-s0",
+          "source_url": "https://spxy.cau.edu.cn/art/2026/6/3/art_51264_1116885.html",
+          "title": "教授",
+          "institution": "中国农业大学",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职；不代表招生状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "cau-chen-wei-s0",
+          "url": "https://spxy.cau.edu.cn/art/2026/6/3/art_51264_1116885.html",
+          "title": "中国农业大学食品学院：陈卫",
+          "note": "现任教授及校长，国家杰青。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "cau-chen-wei-s1",
+          "url": "https://news.jiangnan.edu.cn/info/1002/63186.htm",
+          "title": "江南大学当选院士公告：陈卫",
+          "note": "2019院士、1988学士、1995硕士、2003博士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "cau-chen-wei-s2",
+          "url": "https://news.cau.edu.cn/ttgznew/65b066a50553457588f606335507a910.htm",
+          "title": "中国农业大学校长任命",
+          "note": "2026校长党委副书记。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "杰青年份与导师待核。"
+      ],
+      "research_interests": [
+        "食品微生物学",
+        "食品科学"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "cau-chen-wei-s1",
+          "source_url": "https://news.jiangnan.edu.cn/info/1002/63186.htm",
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2019",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        },
+        {
+          "source_id": "cau-chen-wei-s0",
+          "source_url": "https://spxy.cau.edu.cn/art/2026/6/3/art_51264_1116885.html",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": null,
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方人才名录与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-cau-20261227-honors"
+    },
+    {
+      "person_id": "cau-zhong-denghua",
+      "name": "钟登华",
+      "school_id": "cau",
+      "department_id": "cau-water-intelligent",
+      "organization_id": "cau-water-intelligent",
+      "department": "水利与智能工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://water.cau.edu.cn/art/2023/2/24/art_45756_899581.html",
+      "listed_role": "教授、党委书记",
+      "listed_title": "教授、党委书记",
+      "education": [
+        {
+          "source_id": "cau-zhong-denghua-s1",
+          "source_url": "https://rsc.cau.edu.cn/art/2023/1/9/art_34985_896084.html",
+          "event_id": "cau-zhong-denghua-edu-1",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "天津大学",
+          "field": null,
+          "start": null,
+          "end": "1988",
+          "degree_awarded": true,
+          "degree_awarded_date": "1988",
+          "degree_awarding_institution": "天津大学",
+          "degree_award_source_url": "https://rsc.cau.edu.cn/art/2023/1/9/art_34985_896084.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "来源明确学位。"
+        },
+        {
+          "source_id": "cau-zhong-denghua-s1",
+          "source_url": "https://rsc.cau.edu.cn/art/2023/1/9/art_34985_896084.html",
+          "event_id": "cau-zhong-denghua-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "天津大学",
+          "field": null,
+          "start": null,
+          "end": "1992",
+          "degree_awarded": true,
+          "degree_awarded_date": "1992",
+          "degree_awarding_institution": "天津大学",
+          "degree_award_source_url": "https://rsc.cau.edu.cn/art/2023/1/9/art_34985_896084.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "来源明确学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "cau-zhong-denghua-s0",
+          "source_url": "https://water.cau.edu.cn/art/2023/2/24/art_45756_899581.html",
+          "title": "教授",
+          "institution": "中国农业大学",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职；不代表招生状态。"
+        },
+        {
+          "source_id": "cau-zhong-denghua-s2",
+          "source_url": "https://news.cau.edu.cn/art/2022/12/28/art_8769_895208.html",
+          "title": "党委书记",
+          "institution": "中国农业大学",
+          "start": "2022-12",
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职；不代表招生状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "cau-zhong-denghua-s0",
+          "url": "https://water.cau.edu.cn/art/2023/2/24/art_45756_899581.html",
+          "title": "中国农业大学水利与智能工程学院：钟登华",
+          "note": "教授及研究方向。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "cau-zhong-denghua-s1",
+          "url": "https://rsc.cau.edu.cn/art/2023/1/9/art_34985_896084.html",
+          "title": "中国农业大学人事处：钟登华",
+          "note": "1988硕士、1992博士、2009院士、2005杰青。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "cau-zhong-denghua-s2",
+          "url": "https://news.cau.edu.cn/art/2022/12/28/art_8769_895208.html",
+          "title": "中国农业大学党委书记任命",
+          "note": "2022-12任命。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "本科及导师未核。"
+      ],
+      "research_interests": [
+        "水利工程",
+        "工程仿真"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "cau-zhong-denghua-s1",
+          "source_url": "https://rsc.cau.edu.cn/art/2023/1/9/art_34985_896084.html",
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2009",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        },
+        {
+          "source_id": "cau-zhong-denghua-s1",
+          "source_url": "https://rsc.cau.edu.cn/art/2023/1/9/art_34985_896084.html",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": "2005",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方人才名录与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-cau-20261227-honors"
+    }
+  ],
+  "revisions": []
+}

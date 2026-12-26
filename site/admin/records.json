@@ -9708,6 +9708,343 @@
       "career_source": null,
       "notes": "公开职业任职，仅录官方来源。",
       "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "cau-zhong-denghua",
+      "school_id": "cau",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "钟登华",
+      "role": "党委书记",
+      "role_date": "2022-12",
+      "role_date_type": "官方任命公告月份",
+      "role_source": {
+        "title": "中国农业大学学校领导",
+        "url": "https://www.cau.edu.cn/xxgk/xxld/index.htm"
+      },
+      "education": [
+        {
+          "stage": "硕士",
+          "institution": "天津大学",
+          "field": null,
+          "date": "1988",
+          "note": "明确学位"
+        },
+        {
+          "stage": "博士",
+          "institution": "天津大学",
+          "field": null,
+          "date": "1992",
+          "note": "明确学位"
+        }
+      ],
+      "education_source": {
+        "title": "中国农业大学人事处：钟登华",
+        "url": "https://rsc.cau.edu.cn/art/2023/1/9/art_34985_896084.html"
+      },
+      "career": [
+        {
+          "date": "2022-12",
+          "text": "任党委书记"
+        }
+      ],
+      "career_source": {
+        "title": "中国农业大学党委书记任命",
+        "url": "https://news.cau.edu.cn/art/2022/12/28/art_8769_895208.html"
+      },
+      "notes": "公开职业任职及已核教育信息。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "cau-nie-yifeng",
+      "school_id": "cau",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "聂义峰",
+      "role": "党委副书记、纪委书记、国家监委驻校监察专员",
+      "role_date": null,
+      "role_date_type": "官方现任名录，任命日期待核",
+      "role_source": {
+        "title": "中国农业大学学校领导",
+        "url": "https://www.cau.edu.cn/xxgk/xxld/index.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业任职及已核教育信息。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "cau-li-peijing",
+      "school_id": "cau",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "李培景",
+      "role": "党委副书记",
+      "role_date": null,
+      "role_date_type": "官方现任名录，任命日期待核",
+      "role_source": {
+        "title": "中国农业大学学校领导",
+        "url": "https://www.cau.edu.cn/xxgk/xxld/index.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业任职及已核教育信息。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "cau-wang-yong",
+      "school_id": "cau",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "王勇",
+      "role": "党委副书记",
+      "role_date": null,
+      "role_date_type": "官方现任名录，任命日期待核",
+      "role_source": {
+        "title": "中国农业大学学校领导",
+        "url": "https://www.cau.edu.cn/xxgk/xxld/index.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业任职及已核教育信息。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "cau-yang-zhi",
+      "school_id": "cau",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "杨志",
+      "role": "党委副书记、副校长",
+      "role_date": null,
+      "role_date_type": "官方现任名录，任命日期待核",
+      "role_source": {
+        "title": "中国农业大学学校领导",
+        "url": "https://www.cau.edu.cn/xxgk/xxld/index.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业任职及已核教育信息。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "cau-chen-wei",
+      "school_id": "cau",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "陈卫",
+      "role": "校长、党委副书记",
+      "role_date": "2026-02",
+      "role_date_type": "官方任命公告月份",
+      "role_source": {
+        "title": "中国农业大学学校领导",
+        "url": "https://www.cau.edu.cn/xxgk/xxld/index.htm"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "无锡轻工业学院",
+          "field": "食品科学",
+          "date": "1988",
+          "note": "明确学位"
+        },
+        {
+          "stage": "硕士",
+          "institution": "无锡轻工大学",
+          "field": "食品工程",
+          "date": "1995",
+          "note": "明确学位"
+        },
+        {
+          "stage": "博士",
+          "institution": "江南大学",
+          "field": "食品科学",
+          "date": "2003",
+          "note": "明确学位"
+        }
+      ],
+      "education_source": {
+        "title": "江南大学当选院士公告：陈卫",
+        "url": "https://news.jiangnan.edu.cn/info/1002/63186.htm"
+      },
+      "career": [
+        {
+          "date": "2026-02",
+          "text": "任校长、党委副书记"
+        }
+      ],
+      "career_source": {
+        "title": "中国农业大学校长任命",
+        "url": "https://news.cau.edu.cn/ttgznew/65b066a50553457588f606335507a910.htm"
+      },
+      "notes": "公开职业任职及已核教育信息。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "cau-lin-wanlong",
+      "school_id": "cau",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "林万龙",
+      "role": "副校长",
+      "role_date": null,
+      "role_date_type": "官方现任名录，任命日期待核",
+      "role_source": {
+        "title": "中国农业大学学校领导",
+        "url": "https://www.cau.edu.cn/xxgk/xxld/index.htm"
+      },
+      "education": [
+        {
+          "stage": "博士",
+          "institution": "中国农业大学",
+          "field": "管理学",
+          "date": "2001-07",
+          "note": "明确学位，硕博连读不单列硕士"
+        }
+      ],
+      "education_source": {
+        "title": "全国新农科建设中心：林万龙",
+        "url": "https://nceaed.cau.edu.cn/art/2024/12/12/art_53361_1048667.html"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业任职及已核教育信息。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "cau-du-taisheng",
+      "school_id": "cau",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "杜太生",
+      "role": "副校长",
+      "role_date": null,
+      "role_date_type": "官方现任名录，任命日期待核",
+      "role_source": {
+        "title": "中国农业大学学校领导",
+        "url": "https://www.cau.edu.cn/xxgk/xxld/index.htm"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "西北农林科技大学",
+          "field": null,
+          "date": "1998",
+          "note": "按主页校名；历史授位校名待核"
+        },
+        {
+          "stage": "硕士",
+          "institution": "中国农业大学",
+          "field": null,
+          "date": "2001",
+          "note": "明确学位"
+        },
+        {
+          "stage": "博士",
+          "institution": "中国农业大学",
+          "field": null,
+          "date": "2006",
+          "note": "明确学位"
+        }
+      ],
+      "education_source": {
+        "title": "中国农业大学教师主页：杜太生",
+        "url": "https://faculty.cau.edu.cn/dts/list.htm"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业任职及已核教育信息。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "cau-tian-jianhui",
+      "school_id": "cau",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "田见晖",
+      "role": "副校长",
+      "role_date": null,
+      "role_date_type": "官方现任名录，任命日期待核",
+      "role_source": {
+        "title": "中国农业大学学校领导",
+        "url": "https://www.cau.edu.cn/xxgk/xxld/index.htm"
+      },
+      "education": [
+        {
+          "stage": "博士",
+          "institution": "中国农业大学",
+          "field": "农学",
+          "date": "2003-06",
+          "note": "明确学位"
+        }
+      ],
+      "education_source": {
+        "title": "中国农业大学动物科学技术学院：田见晖",
+        "url": "https://cast1.cau.edu.cn/art/2022/4/11/art_45014_103.html"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业任职及已核教育信息。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "cau-zhang-yongsheng",
+      "school_id": "cau",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "张永生",
+      "role": "副校长",
+      "role_date": null,
+      "role_date_type": "官方现任名录，任命日期待核",
+      "role_source": {
+        "title": "中国农业大学学校领导",
+        "url": "https://www.cau.edu.cn/xxgk/xxld/index.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业任职及已核教育信息。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "cau-guo-xin",
+      "school_id": "cau",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "郭鑫",
+      "role": "副校长",
+      "role_date": null,
+      "role_date_type": "官方现任名录，任命日期待核",
+      "role_source": {
+        "title": "中国农业大学学校领导",
+        "url": "https://www.cau.edu.cn/xxgk/xxld/index.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业任职及已核教育信息。",
+      "retrieved_at": "2026-12-27"
     }
   ]
 }
