@@ -1,0 +1,594 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-lzu-20261226-atmos",
+  "school_id": "lzu",
+  "retrieved_at": "2026-12-26",
+  "base_commit": "9485a0f8b410a145578cd2198d60b55ac5761720",
+  "selection": "兰州大学大气科学学院院士与教授目录（3+35），优先荣誉人选；外校任职未明确者暂缓。",
+  "metrics": {
+    "minutes": 10,
+    "discovered": 38,
+    "reviewed": 5,
+    "pending": 33
+  },
+  "org_units": [],
+  "people": [
+    {
+      "person_id": "lzu-tian-wenshou",
+      "name": "田文寿",
+      "school_id": "lzu",
+      "department_id": "lzu-atmospheric-sciences",
+      "organization_id": "lzu-atmospheric-sciences",
+      "department": "大气科学学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://atmos.lzu.edu.cn/html/dqxy/lddqxy/shizitd/jiaoshou/1826800412738469890.html",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "lzu-tian-wenshou-s0",
+          "source_url": "https://atmos.lzu.edu.cn/html/dqxy/lddqxy/shizitd/jiaoshou/1826800412738469890.html",
+          "event_id": "lzu-tian-wenshou-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": "本科",
+          "institution": "兰州大学",
+          "field": "大气科学",
+          "start": "1987-09",
+          "end": "1991-07",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "教育机构所在地。",
+          "note": "教育阶段按公开来源；未明确授位者不推定。"
+        },
+        {
+          "source_id": "lzu-tian-wenshou-s0",
+          "source_url": "https://atmos.lzu.edu.cn/html/dqxy/lddqxy/shizitd/jiaoshou/1826800412738469890.html",
+          "event_id": "lzu-tian-wenshou-edu-2",
+          "event_kind": "degree_study",
+          "degree": "硕士",
+          "institution": "兰州大学",
+          "field": "大气科学",
+          "start": "1991-09",
+          "end": "1994-07",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "教育机构所在地。",
+          "note": "教育阶段按公开来源；未明确授位者不推定。"
+        },
+        {
+          "source_id": "lzu-tian-wenshou-s0",
+          "source_url": "https://atmos.lzu.edu.cn/html/dqxy/lddqxy/shizitd/jiaoshou/1826800412738469890.html",
+          "event_id": "lzu-tian-wenshou-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "利兹大学",
+          "field": "地球环境",
+          "start": "1999-10",
+          "end": "2002-10",
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "利兹大学",
+          "degree_award_source_url": "https://atmos.lzu.edu.cn/html/dqxy/lddqxy/shizitd/jiaoshou/1826800412738469890.html",
+          "country": "英国",
+          "region": "overseas",
+          "source_region": "英国",
+          "continent": "欧洲",
+          "continent_code": "europe",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "教育机构所在地。",
+          "note": "教育阶段按公开来源；未明确授位者不推定。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "lzu-tian-wenshou-s0",
+          "source_url": "https://atmos.lzu.edu.cn/html/dqxy/lddqxy/shizitd/jiaoshou/1826800412738469890.html",
+          "institution": "兰州大学",
+          "title": "教授",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方院系目录与履历；非人事或招生状态证明。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "lzu-tian-wenshou-s0",
+          "url": "https://atmos.lzu.edu.cn/html/dqxy/lddqxy/shizitd/jiaoshou/1826800412738469890.html",
+          "title": "大气科学学院田文寿",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "lzu-tian-wenshou-s1",
+          "url": "https://cam.cafuc.edu.cn/info/1045/1667.htm",
+          "title": "中国民航飞行学院大气科学导论讲师介绍",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未核具体师承、论文题录及未披露授位日期。"
+      ],
+      "research_interests": [
+        "大气化学与气候"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "lzu-tian-wenshou-s1",
+          "source_url": "https://cam.cafuc.edu.cn/info/1045/1667.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": 2012,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "公开职业资料部分核实",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-lzu-20261226-atmos"
+    },
+    {
+      "person_id": "lzu-wang-xin",
+      "name": "王鑫",
+      "school_id": "lzu",
+      "department_id": "lzu-atmospheric-sciences",
+      "organization_id": "lzu-atmospheric-sciences",
+      "department": "大气科学学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://atmos.lzu.edu.cn/html/dqxy/lddqxy/shizitd/jiaoshou/1826800416588840962.html",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "lzu-wang-xin-s1",
+          "source_url": "https://hjp.lzu.edu.cn/yanjiufangxiang/yanjiufangxiang5/index.html",
+          "event_id": "lzu-wang-xin-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "南京气象学院",
+          "field": "环境科学",
+          "start": "1999",
+          "end": "2003",
+          "degree_awarded": true,
+          "degree_awarded_date": "2003",
+          "degree_awarding_institution": "南京气象学院",
+          "degree_award_source_url": "https://hjp.lzu.edu.cn/yanjiufangxiang/yanjiufangxiang5/index.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "教育机构所在地。",
+          "note": "教育阶段按公开来源；未明确授位者不推定。"
+        },
+        {
+          "source_id": "lzu-wang-xin-s1",
+          "source_url": "https://hjp.lzu.edu.cn/yanjiufangxiang/yanjiufangxiang5/index.html",
+          "event_id": "lzu-wang-xin-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "兰州大学",
+          "field": "大气科学",
+          "start": "2003",
+          "end": "2009",
+          "degree_awarded": true,
+          "degree_awarded_date": "2009",
+          "degree_awarding_institution": "兰州大学",
+          "degree_award_source_url": "https://hjp.lzu.edu.cn/yanjiufangxiang/yanjiufangxiang5/index.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "教育机构所在地。",
+          "note": "教育阶段按公开来源；未明确授位者不推定。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "lzu-wang-xin-s0",
+          "source_url": "https://atmos.lzu.edu.cn/html/dqxy/lddqxy/shizitd/jiaoshou/1826800416588840962.html",
+          "institution": "兰州大学",
+          "title": "教授",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方院系目录与履历；非人事或招生状态证明。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "lzu-wang-xin-s0",
+          "url": "https://atmos.lzu.edu.cn/html/dqxy/lddqxy/shizitd/jiaoshou/1826800416588840962.html",
+          "title": "大气科学学院王鑫",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "lzu-wang-xin-s1",
+          "url": "https://hjp.lzu.edu.cn/yanjiufangxiang/yanjiufangxiang5/index.html",
+          "title": "黄建平团队科研人员介绍",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "硕博连读，未发现独立硕士授位证明。"
+      ],
+      "research_interests": [
+        "积雪粒子与气候效应"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "lzu-wang-xin-s0",
+          "source_url": "https://atmos.lzu.edu.cn/html/dqxy/lddqxy/shizitd/jiaoshou/1826800416588840962.html",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": 2020,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "公开职业资料部分核实",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-lzu-20261226-atmos"
+    },
+    {
+      "person_id": "lzu-huang-zhongwei",
+      "name": "黄忠伟",
+      "school_id": "lzu",
+      "department_id": "lzu-atmospheric-sciences",
+      "organization_id": "lzu-atmospheric-sciences",
+      "department": "大气科学学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://ciwes.lzu.edu.cn/info/1068/1444.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "lzu-huang-zhongwei-s2",
+          "source_url": "https://hjp.lzu.edu.cn/yanjiufangxiang/yanjiufangxiang5/index.html",
+          "event_id": "lzu-huang-zhongwei-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "兰州大学",
+          "field": "物理学",
+          "start": "2003-09",
+          "end": "2007-07",
+          "degree_awarded": true,
+          "degree_awarded_date": "2007",
+          "degree_awarding_institution": "兰州大学",
+          "degree_award_source_url": "https://hjp.lzu.edu.cn/yanjiufangxiang/yanjiufangxiang5/index.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "教育机构所在地。",
+          "note": "教育阶段按公开来源；未明确授位者不推定。"
+        },
+        {
+          "source_id": "lzu-huang-zhongwei-s2",
+          "source_url": "https://hjp.lzu.edu.cn/yanjiufangxiang/yanjiufangxiang5/index.html",
+          "event_id": "lzu-huang-zhongwei-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "兰州大学",
+          "field": "大气物理学与大气环境",
+          "start": "2007-09",
+          "end": "2012-07",
+          "degree_awarded": true,
+          "degree_awarded_date": "2012",
+          "degree_awarding_institution": "兰州大学",
+          "degree_award_source_url": "https://hjp.lzu.edu.cn/yanjiufangxiang/yanjiufangxiang5/index.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "教育机构所在地。",
+          "note": "教育阶段按公开来源；未明确授位者不推定。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "lzu-huang-zhongwei-s1",
+          "source_url": "https://ciwes.lzu.edu.cn/info/1068/1444.htm",
+          "institution": "兰州大学",
+          "title": "教授",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方院系目录与履历；非人事或招生状态证明。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "lzu-huang-zhongwei-s1",
+          "url": "https://ciwes.lzu.edu.cn/info/1068/1444.htm",
+          "title": "西部生态安全协同创新中心黄忠伟",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "lzu-huang-zhongwei-s2",
+          "url": "https://hjp.lzu.edu.cn/yanjiufangxiang/yanjiufangxiang5/index.html",
+          "title": "黄建平团队科研人员介绍",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未据联合培养推定海外学位；不推定独立硕士授位。"
+      ],
+      "research_interests": [
+        "大气遥感"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "lzu-huang-zhongwei-s1",
+          "source_url": "https://ciwes.lzu.edu.cn/info/1068/1444.htm",
+          "kind": "changjiang",
+          "label": "教育部青年长江学者",
+          "year": 2018,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "公开职业资料部分核实",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-lzu-20261226-atmos"
+    },
+    {
+      "person_id": "lzu-chen-siyu",
+      "name": "陈思宇",
+      "school_id": "lzu",
+      "department_id": "lzu-atmospheric-sciences",
+      "organization_id": "lzu-atmospheric-sciences",
+      "department": "大气科学学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://atmos.lzu.edu.cn/html/dqxy/lddqxy/shizitd/jiaoshou/1826800419445161986.html",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "lzu-chen-siyu-s1",
+          "source_url": "https://hjp.lzu.edu.cn/yanjiufangxiang/yanjiufangxiang2/index.html",
+          "event_id": "lzu-chen-siyu-edu-1",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "兰州大学",
+          "field": "大气物理学与大气环境",
+          "start": null,
+          "end": "2014",
+          "degree_awarded": true,
+          "degree_awarded_date": "2014",
+          "degree_awarding_institution": "兰州大学",
+          "degree_award_source_url": "https://hjp.lzu.edu.cn/yanjiufangxiang/yanjiufangxiang2/index.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "教育机构所在地。",
+          "note": "教育阶段按公开来源；未明确授位者不推定。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "lzu-chen-siyu-s0",
+          "source_url": "https://atmos.lzu.edu.cn/html/dqxy/lddqxy/shizitd/jiaoshou/1826800419445161986.html",
+          "institution": "兰州大学",
+          "title": "教授",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方院系目录与履历；非人事或招生状态证明。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "lzu-chen-siyu-s0",
+          "url": "https://atmos.lzu.edu.cn/html/dqxy/lddqxy/shizitd/jiaoshou/1826800419445161986.html",
+          "title": "大气科学学院陈思宇",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "lzu-chen-siyu-s1",
+          "url": "https://hjp.lzu.edu.cn/yanjiufangxiang/yanjiufangxiang2/index.html",
+          "title": "黄建平团队科研人员介绍",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "lzu-chen-siyu-s2",
+          "url": "https://ldgh.lzu.edu.cn/tongzhigonggao/2023/0509/213870.html",
+          "title": "兰州大学工会陈思宇荣誉资料",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未核具体师承、论文题录及未披露授位日期。"
+      ],
+      "research_interests": [
+        "气溶胶与气候"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "lzu-chen-siyu-s2",
+          "source_url": "https://ldgh.lzu.edu.cn/tongzhigonggao/2023/0509/213870.html",
+          "kind": "changjiang",
+          "label": "教育部青年长江学者",
+          "year": null,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "公开职业资料部分核实",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-lzu-20261226-atmos"
+    },
+    {
+      "person_id": "lzu-chou-jifan",
+      "name": "丑纪范",
+      "school_id": "lzu",
+      "department_id": "lzu-atmospheric-sciences",
+      "organization_id": "lzu-atmospheric-sciences",
+      "department": "大气科学学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://atmos.lzu.edu.cn/html/dqxy/lddqxy/shizitd/yuanshi/1826802085015863297.html",
+      "listed_role": "官网列名：名誉院长（现任状态未核）",
+      "listed_title": "官网列名：名誉院长（现任状态未核）",
+      "education": [
+        {
+          "source_id": "lzu-chou-jifan-s0",
+          "source_url": "https://atmos.lzu.edu.cn/html/dqxy/lddqxy/shizitd/yuanshi/1826802085015863297.html",
+          "event_id": "lzu-chou-jifan-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": "本科",
+          "institution": "北京大学",
+          "field": "物理",
+          "start": null,
+          "end": "1956",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "教育机构所在地。",
+          "note": "教育阶段按公开来源；未明确授位者不推定。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "lzu-chou-jifan-s0",
+          "source_url": "https://atmos.lzu.edu.cn/html/dqxy/lddqxy/shizitd/yuanshi/1826802085015863297.html",
+          "institution": "兰州大学",
+          "title": "官网列名：名誉院长（现任状态未核）",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方院系目录与履历；非人事或招生状态证明。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "lzu-chou-jifan-s0",
+          "url": "https://atmos.lzu.edu.cn/html/dqxy/lddqxy/shizitd/yuanshi/1826802085015863297.html",
+          "title": "大气科学学院丑纪范",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "1956年毕业不推定学士授位；院系荣誉名录不证明全职任职。"
+      ],
+      "research_interests": [
+        "数值天气预报"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "lzu-chou-jifan-s0",
+          "source_url": "https://atmos.lzu.edu.cn/html/dqxy/lddqxy/shizitd/yuanshi/1826802085015863297.html",
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": 1993,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "公开职业资料部分核实",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-lzu-20261226-atmos"
+    }
+  ],
+  "revisions": []
+}

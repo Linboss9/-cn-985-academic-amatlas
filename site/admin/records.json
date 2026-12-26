@@ -7241,6 +7241,332 @@
       "career_source": null,
       "notes": "公开职业资料；未披露或未核实的字段留空。",
       "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "lzu-leader-mxj",
+      "school_id": "lzu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "马小洁",
+      "role": "党委书记",
+      "role_date": "2026-09-02",
+      "role_date_type": "官方报道列示职务日期（非就任日期）",
+      "role_source": {
+        "title": "兰州大学官方职业任职报道",
+        "url": "https://tuanwei.lzu.edu.cn/xinwendongtai/2026/0902/336485.html"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "截至所引官方报道的职务；任职起止及更新状态未另核。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "lzu-leader-yyp",
+      "school_id": "lzu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "杨勇平",
+      "role": "校长",
+      "role_date": "2026-09-02",
+      "role_date_type": "官方报道列示职务日期（非就任日期）",
+      "role_source": {
+        "title": "兰州大学官方职业任职报道",
+        "url": "https://tuanwei.lzu.edu.cn/xinwendongtai/2026/0902/336485.html"
+      },
+      "education": [
+        {
+          "stage": "博士",
+          "institution": "中国科学院工程热物理研究所",
+          "field": null,
+          "date": "1995",
+          "note": "中国工程院院士简介明确博士学位。"
+        }
+      ],
+      "education_source": {
+        "title": "中国工程院院士简介",
+        "url": "https://www.cae.cn/cae/sites/main/jump.jsp?oid=20231127173435173174988"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "截至所引官方报道的职务；任职起止及更新状态未另核。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "lzu-leader-ch",
+      "school_id": "lzu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "曹红",
+      "role": "常务副校长",
+      "role_date": "2026-09-21",
+      "role_date_type": "官方报道列示职务日期（非就任日期）",
+      "role_source": {
+        "title": "兰州大学官方职业任职报道",
+        "url": "https://tuanwei.lzu.edu.cn/xueyuanfengcai/2026/1002/338064.html"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "截至所引官方报道的职务；任职起止及更新状态未另核。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "lzu-leader-cah",
+      "school_id": "lzu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "曹爱辉",
+      "role": "党委副书记",
+      "role_date": "2026-04-14",
+      "role_date_type": "官方报道列示职务日期（非就任日期）",
+      "role_source": {
+        "title": "兰州大学官方职业任职报道",
+        "url": "https://tzb.lzu.edu.cn/yaowendongtai/zuixindongtai/2026/0416/330342.html"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "截至所引官方报道的职务；任职起止及更新状态未另核。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "lzu-leader-fbj",
+      "school_id": "lzu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "范宝军",
+      "role": "副校长",
+      "role_date": "2026-05-20",
+      "role_date_type": "官方报道列示职务日期（非就任日期）",
+      "role_source": {
+        "title": "兰州大学官方职业任职报道",
+        "url": "https://chinese.lzu.edu.cn/xueyuandongtai/2026/0520/331920.html"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "截至所引官方报道的职务；任职起止及更新状态未另核。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "lzu-leader-syz",
+      "school_id": "lzu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "沙勇忠",
+      "role": "副校长",
+      "role_date": "2026-08-17",
+      "role_date_type": "官方报道列示职务日期（非就任日期）",
+      "role_source": {
+        "title": "兰州大学官方职业任职报道",
+        "url": "https://sph.lzu.edu.cn/gongweidongtai/2026/0817/335686.html"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "截至所引官方报道的职务；任职起止及更新状态未另核。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "lzu-leader-lhc",
+      "school_id": "lzu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "林恒春",
+      "role": "党委副书记、纪委书记",
+      "role_date": "2026-09-07",
+      "role_date_type": "官方报道列示职务日期（非就任日期）",
+      "role_source": {
+        "title": "兰州大学官方职业任职报道",
+        "url": "https://tzb.lzu.edu.cn/yaowendongtai/zuixindongtai/2026/0907/336709.html"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "截至所引官方报道的职务；任职起止及更新状态未另核。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "lzu-leader-lx",
+      "school_id": "lzu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "李汛",
+      "role": "副校长、医学部主任",
+      "role_date": "2026-11-13",
+      "role_date_type": "官方报道列示职务日期（非就任日期）",
+      "role_source": {
+        "title": "兰州大学官方职业任职报道",
+        "url": "https://math.lzu.edu.cn/info/1061/6140.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "截至所引官方报道的职务；任职起止及更新状态未另核。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "lzu-leader-lpj",
+      "school_id": "lzu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "李鹏杰",
+      "role": "党委副书记",
+      "role_date": "2026-12-14",
+      "role_date_type": "官方报道列示职务日期（非就任日期）",
+      "role_source": {
+        "title": "兰州大学官方职业任职报道",
+        "url": "https://tuanwei.lzu.edu.cn/xinwendongtai/2026/1214/341805.html"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "截至所引官方报道的职务；任职起止及更新状态未另核。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "lzu-leader-ajt",
+      "school_id": "lzu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "安俊堂",
+      "role": "党委副书记",
+      "role_date": "2026-05-20",
+      "role_date_type": "官方报道列示职务日期（非就任日期）",
+      "role_source": {
+        "title": "兰州大学官方职业任职报道",
+        "url": "https://chinese.lzu.edu.cn/xueyuandongtai/2026/0520/331920.html"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "截至所引官方报道的职务；任职起止及更新状态未另核。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "lzu-leader-lj",
+      "school_id": "lzu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "兰剑",
+      "role": "党委常委、副校长",
+      "role_date": "2026-11-24",
+      "role_date_type": "官方报道列示职务日期（非就任日期）",
+      "role_source": {
+        "title": "兰州大学官方职业任职报道",
+        "url": "https://ge.lzu.edu.cn/peiyanggongzuo/peiyangxiangmu/2026/1125/340981.html"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "截至所引官方报道的职务；任职起止及更新状态未另核。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "lzu-leader-wdf",
+      "school_id": "lzu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "王定峰",
+      "role": "党委常委",
+      "role_date": "2026-09-02",
+      "role_date_type": "官方报道列示职务日期（非就任日期）",
+      "role_source": {
+        "title": "兰州大学官方职业任职报道",
+        "url": "https://tuanwei.lzu.edu.cn/xinwendongtai/2026/0902/336485.html"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "截至所引官方报道的职务；任职起止及更新状态未另核。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "lzu-leader-lyc",
+      "school_id": "lzu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "李永春",
+      "role": "校长助理",
+      "role_date": "2026-09-02",
+      "role_date_type": "官方报道列示职务日期（非就任日期）",
+      "role_source": {
+        "title": "兰州大学官方职业任职报道",
+        "url": "https://tuanwei.lzu.edu.cn/xinwendongtai/2026/0902/336485.html"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "截至所引官方报道的职务；任职起止及更新状态未另核。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "lzu-leader-ww",
+      "school_id": "lzu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "王为",
+      "role": "副校长",
+      "role_date": "2026-07-29",
+      "role_date_type": "官方报道列示职务日期（非就任日期）",
+      "role_source": {
+        "title": "兰州大学官方职业任职报道",
+        "url": "https://tzb.lzu.edu.cn/yaowendongtai/zuixindongtai/2026/0731/335465.html"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "截至所引官方报道的职务；任职起止及更新状态未另核。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "lzu-leader-zhl",
+      "school_id": "lzu",
+      "campus": "校级",
+      "category": "teaching",
+      "department": "研究生院",
+      "name": "张浩力",
+      "role": "研究生院执行院长",
+      "role_date": "2026-11-24",
+      "role_date_type": "官方报道列示职务日期（非就任日期）",
+      "role_source": {
+        "title": "兰州大学官方职业任职报道",
+        "url": "https://ge.lzu.edu.cn/peiyanggongzuo/peiyangxiangmu/2026/1125/340981.html"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "截至所引官方报道的职务；任职起止及更新状态未另核。",
+      "retrieved_at": "2026-12-26"
     }
   ]
 }
