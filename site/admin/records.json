@@ -885,12 +885,12 @@
       "category": "leadership",
       "department": "校行政",
       "name": "别朝红",
-      "role": "常务副校长",
-      "role_date": "2023-06",
-      "role_date_type": "官网明示任职开始日期",
+      "role": "党委常委、常务副校长",
+      "role_date": null,
+      "role_date_type": "官方履历任命月份存在差异",
       "role_source": {
-        "title": "西安交通大学官方领导或履历：别朝红",
-        "url": "https://www.xjtu.edu.cn/jdgk/xxld.htm"
+        "title": "西安交通大学校领导履历：别朝红",
+        "url": "https://www.xjtu.edu.cn/info/2147/2233537.htm"
       },
       "education": [
         {
@@ -933,8 +933,8 @@
         "title": "西安交通大学公开任职履历：别朝红",
         "url": "https://faculty.xjtu.edu.cn/zhbie/zh_CN/index.htm"
       },
-      "notes": "2026年现任领导名单与本人履历一致。",
-      "retrieved_at": "2026-12-25"
+      "notes": "2026年现任领导名单与本人履历一致。 2026-10-23校领导履历（https://www.xjtu.edu.cn/info/2147/2233537.htm）记2023年7月任常务副校长，与个人教师主页2023年6月存在差异，暂不确定月份。",
+      "retrieved_at": "2026-12-27"
     },
     {
       "id": "xjtu-shan-zhiwei",
@@ -9497,6 +9497,216 @@
       "career": [],
       "career_source": null,
       "notes": "公开职业任职；教育及任命日期待核。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "xjtu-ma-bohu",
+      "school_id": "xjtu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "马博虎",
+      "role": "党委副书记、纪委书记、国家监委驻校监察专员",
+      "role_date": null,
+      "role_date_type": "官方现任名录，任命日期待核",
+      "role_source": {
+        "title": "西安交通大学学校领导",
+        "url": "https://www.xjtu.edu.cn/jdgk/xxld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业任职，仅录官方来源。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "xjtu-sun-zao",
+      "school_id": "xjtu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "孙早",
+      "role": "党委副书记",
+      "role_date": null,
+      "role_date_type": "官方现任名录，任命日期待核",
+      "role_source": {
+        "title": "西安交通大学学校领导",
+        "url": "https://www.xjtu.edu.cn/jdgk/xxld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业任职，仅录官方来源。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "xjtu-cao-bin",
+      "school_id": "xjtu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "曹彬",
+      "role": "党委常委、副校长",
+      "role_date": null,
+      "role_date_type": "官方现任名录，任命日期待核",
+      "role_source": {
+        "title": "西安交通大学学校领导",
+        "url": "https://www.xjtu.edu.cn/jdgk/xxld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业任职，仅录官方来源。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "xjtu-chai-wei",
+      "school_id": "xjtu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "柴渭",
+      "role": "党委常委、副校长",
+      "role_date": null,
+      "role_date_type": "官方现任名录，任命日期待核",
+      "role_source": {
+        "title": "西安交通大学学校领导",
+        "url": "https://www.xjtu.edu.cn/jdgk/xxld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业任职，仅录官方来源。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "xjtu-yan-junjie",
+      "school_id": "xjtu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "严俊杰",
+      "role": "党委常委、副校长",
+      "role_date": null,
+      "role_date_type": "官方现任名录，任命日期待核",
+      "role_source": {
+        "title": "西安交通大学学校领导",
+        "url": "https://www.xjtu.edu.cn/jdgk/xxld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业任职，仅录官方来源。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "xjtu-wang-huan",
+      "school_id": "xjtu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "王欢",
+      "role": "党委副书记",
+      "role_date": null,
+      "role_date_type": "官方现任名录，任命日期待核",
+      "role_source": {
+        "title": "西安交通大学学校领导",
+        "url": "https://www.xjtu.edu.cn/jdgk/xxld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业任职，仅录官方来源。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "xjtu-shao-jinyou",
+      "school_id": "xjtu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "邵金友",
+      "role": "党委常委、副校长",
+      "role_date": null,
+      "role_date_type": "官方现任名录，任命日期待核",
+      "role_source": {
+        "title": "西安交通大学学校领导",
+        "url": "https://www.xjtu.edu.cn/jdgk/xxld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业任职，仅录官方来源。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "xjtu-cheng-jin",
+      "school_id": "xjtu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "成进",
+      "role": "党委常委",
+      "role_date": null,
+      "role_date_type": "官方现任名录，任命日期待核",
+      "role_source": {
+        "title": "西安交通大学学校领导",
+        "url": "https://www.xjtu.edu.cn/jdgk/xxld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业任职，仅录官方来源。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "xjtu-zhou-yuan",
+      "school_id": "xjtu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "周远",
+      "role": "党委常委",
+      "role_date": null,
+      "role_date_type": "官方现任名录，任命日期待核",
+      "role_source": {
+        "title": "西安交通大学学校领导",
+        "url": "https://www.xjtu.edu.cn/jdgk/xxld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业任职，仅录官方来源。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "xjtu-huang-zhongde",
+      "school_id": "xjtu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "黄忠德",
+      "role": "校长助理",
+      "role_date": null,
+      "role_date_type": "官方现任名录，任命日期待核",
+      "role_source": {
+        "title": "西安交通大学学校领导",
+        "url": "https://www.xjtu.edu.cn/jdgk/xxld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业任职，仅录官方来源。",
       "retrieved_at": "2026-12-27"
     }
   ]
