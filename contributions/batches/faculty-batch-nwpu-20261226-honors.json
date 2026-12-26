@@ -1,0 +1,1091 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-nwpu-20261226-honors",
+  "school_id": "nwpu",
+  "retrieved_at": "2026-12-26",
+  "base_commit": "20a6e38cef90fdbf70082c129cb7560fb0b9cc82",
+  "selection": "批量院士名录20位、校领导12位及数学学院荣誉名录；核实五位院士、两位人才及校领导，其他候选待核。不采集无关细节。",
+  "metrics": {
+    "minutes": 6,
+    "discovered": 22,
+    "reviewed": 7,
+    "pending": 15
+  },
+  "org_units": [
+    {
+      "id": "nwpu-physics",
+      "school_id": "nwpu",
+      "name": "物理科学与技术学院",
+      "type": "school",
+      "parent_id": "nwpu",
+      "campus_ids": [],
+      "source_url": "https://physics.nwpu.edu.cn/"
+    },
+    {
+      "id": "nwpu-flexible-electronics",
+      "school_id": "nwpu",
+      "name": "柔性电子学院",
+      "type": "school",
+      "parent_id": "nwpu",
+      "campus_ids": [],
+      "source_url": "https://sfe.nwpu.edu.cn/yqgk/xyjj.htm"
+    },
+    {
+      "id": "nwpu-mechanical",
+      "school_id": "nwpu",
+      "name": "机电学院",
+      "type": "school",
+      "parent_id": "nwpu",
+      "campus_ids": [],
+      "source_url": "https://jidian.nwpu.edu.cn/info/1016/4062.htm"
+    }
+  ],
+  "people": [
+    {
+      "person_id": "nwpu-wei-bingbo",
+      "name": "魏炳波",
+      "school_id": "nwpu",
+      "department_id": "nwpu-physics",
+      "organization_id": "nwpu-physics",
+      "department": "物理科学与技术学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://renshi.nwpu.edu.cn/info/1504/7035.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "nwpu-wei-bingbo-s1",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/jskx/201112/t20111213_3412401.html",
+          "event_id": "nwpu-wei-bingbo-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": "本科",
+          "institution": "山东工学院",
+          "field": "铸造",
+          "start": null,
+          "end": "1983",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "教育机构所在地。",
+          "note": "来源只明确学习或毕业，未推定授位。"
+        },
+        {
+          "source_id": "nwpu-wei-bingbo-s1",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/jskx/201112/t20111213_3412401.html",
+          "event_id": "nwpu-wei-bingbo-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "南京工学院",
+          "field": "材料",
+          "start": null,
+          "end": "1986",
+          "degree_awarded": true,
+          "degree_awarded_date": "1986",
+          "degree_awarding_institution": "南京工学院",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/jskx/201112/t20111213_3412401.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "教育机构所在地。",
+          "note": "来源明确学位"
+        },
+        {
+          "source_id": "nwpu-wei-bingbo-s1",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/jskx/201112/t20111213_3412401.html",
+          "event_id": "nwpu-wei-bingbo-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "西北工业大学",
+          "field": "材料",
+          "start": null,
+          "end": "1989",
+          "degree_awarded": true,
+          "degree_awarded_date": "1989",
+          "degree_awarding_institution": "西北工业大学",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/jskx/201112/t20111213_3412401.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "教育机构所在地。",
+          "note": "来源明确学位"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "nwpu-wei-bingbo-s0",
+          "source_url": "https://renshi.nwpu.edu.cn/info/1504/7035.htm",
+          "institution": "西北工业大学",
+          "title": "教授",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方职业资料与院系归属；不推定招生状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "nwpu-wei-bingbo-s0",
+          "url": "https://renshi.nwpu.edu.cn/info/1504/7035.htm",
+          "title": "西北工业大学人力资源部魏炳波",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "nwpu-wei-bingbo-s1",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/jskx/201112/t20111213_3412401.html",
+          "title": "中国科学院院士魏炳波",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未核具体师承、论文题录及未披露的学位日期。"
+      ],
+      "research_interests": [
+        "材料科学",
+        "金属材料凝固"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "nwpu-wei-bingbo-s1",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/jskx/201112/t20111213_3412401.html",
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": 2011,
+          "verification_status": "verified_award"
+        },
+        {
+          "source_id": "nwpu-wei-bingbo-s0",
+          "source_url": "https://renshi.nwpu.edu.cn/info/1504/7035.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": 1994,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "公开职业资料部分核实",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-nwpu-20261226-honors"
+    },
+    {
+      "person_id": "nwpu-li-hejun",
+      "name": "李贺军",
+      "school_id": "nwpu",
+      "department_id": "nwpu-materials",
+      "organization_id": "nwpu-materials",
+      "department": "材料学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://renshi.nwpu.edu.cn/info/1504/7031.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "nwpu-li-hejun-s1",
+          "source_url": "https://mgmt.hit.edu.cn/2019/1122/c11524a233354/page.htm",
+          "event_id": "nwpu-li-hejun-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": "本科",
+          "institution": "洛阳农机学院",
+          "field": "锻压",
+          "start": "1978-02",
+          "end": "1982-01",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "教育机构所在地。",
+          "note": "来源只明确学习或毕业，未推定授位。"
+        },
+        {
+          "source_id": "nwpu-li-hejun-s1",
+          "source_url": "https://mgmt.hit.edu.cn/2019/1122/c11524a233354/page.htm",
+          "event_id": "nwpu-li-hejun-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "哈尔滨工业大学",
+          "field": "塑性加工",
+          "start": null,
+          "end": "1984",
+          "degree_awarded": true,
+          "degree_awarded_date": "1984",
+          "degree_awarding_institution": "哈尔滨工业大学",
+          "degree_award_source_url": "https://mgmt.hit.edu.cn/2019/1122/c11524a233354/page.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "教育机构所在地。",
+          "note": "来源明确学位"
+        },
+        {
+          "source_id": "nwpu-li-hejun-s1",
+          "source_url": "https://mgmt.hit.edu.cn/2019/1122/c11524a233354/page.htm",
+          "event_id": "nwpu-li-hejun-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "哈尔滨工业大学",
+          "field": "塑性加工",
+          "start": null,
+          "end": "1991",
+          "degree_awarded": true,
+          "degree_awarded_date": "1991",
+          "degree_awarding_institution": "哈尔滨工业大学",
+          "degree_award_source_url": "https://mgmt.hit.edu.cn/2019/1122/c11524a233354/page.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "教育机构所在地。",
+          "note": "来源明确学位"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "nwpu-li-hejun-s0",
+          "source_url": "https://renshi.nwpu.edu.cn/info/1504/7031.htm",
+          "institution": "西北工业大学",
+          "title": "教授",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方职业资料与院系归属；不推定招生状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "nwpu-li-hejun-s0",
+          "url": "https://renshi.nwpu.edu.cn/info/1504/7031.htm",
+          "title": "西北工业大学人力资源部李贺军",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "nwpu-li-hejun-s1",
+          "url": "https://mgmt.hit.edu.cn/2019/1122/c11524a233354/page.htm",
+          "title": "哈尔滨工业大学官方院士当选报道",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "nwpu-li-hejun-s2",
+          "url": "https://www.cae.cn/cae/html/main/colys/04815460.html",
+          "title": "中国工程院院士李贺军",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "nwpu-li-hejun-s3",
+          "url": "https://ysg.ckcest.cn/ysgNews/1764861.html",
+          "title": "中国工程院院士馆近期职业报道",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未核具体师承、论文题录及未披露的学位日期。"
+      ],
+      "research_interests": [
+        "复合材料"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "nwpu-li-hejun-s2",
+          "source_url": "https://www.cae.cn/cae/html/main/colys/04815460.html",
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": 2019,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "公开职业资料部分核实",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-nwpu-20261226-honors"
+    },
+    {
+      "person_id": "nwpu-huang-wei",
+      "name": "黄维",
+      "school_id": "nwpu",
+      "department_id": "nwpu-flexible-electronics",
+      "organization_id": "nwpu-flexible-electronics",
+      "department": "柔性电子学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://sfe.nwpu.edu.cn/2022xinzhan/xrld.jsp?urltype=news.NewsContentUrl&wbnewsid=3605&wbtreeid=1060",
+      "listed_role": "教授、首席科学家",
+      "listed_title": "教授、首席科学家",
+      "education": [
+        {
+          "source_id": "nwpu-huang-wei-s2",
+          "source_url": "https://academics.casad.cas.cn/xwdt/201707/t20170731_5016925.html",
+          "event_id": "nwpu-huang-wei-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "北京大学",
+          "field": "化学",
+          "start": "1979",
+          "end": "1983",
+          "degree_awarded": true,
+          "degree_awarded_date": "1983",
+          "degree_awarding_institution": "北京大学",
+          "degree_award_source_url": "https://academics.casad.cas.cn/xwdt/201707/t20170731_5016925.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "教育机构所在地。",
+          "note": "来源明确学位"
+        },
+        {
+          "source_id": "nwpu-huang-wei-s2",
+          "source_url": "https://academics.casad.cas.cn/xwdt/201707/t20170731_5016925.html",
+          "event_id": "nwpu-huang-wei-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "北京大学",
+          "field": null,
+          "start": null,
+          "end": null,
+          "degree_awarded": true,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": "北京大学",
+          "degree_award_source_url": "https://academics.casad.cas.cn/xwdt/201707/t20170731_5016925.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "教育机构所在地。",
+          "note": "来源明确学位"
+        },
+        {
+          "source_id": "nwpu-huang-wei-s1",
+          "source_url": "https://www.casad.cas.cn/ysxx2022/ysmd/xxjs/201112/t20111213_3412390.html",
+          "event_id": "nwpu-huang-wei-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "北京大学",
+          "field": null,
+          "start": null,
+          "end": "1992",
+          "degree_awarded": true,
+          "degree_awarded_date": "1992",
+          "degree_awarding_institution": "北京大学",
+          "degree_award_source_url": "https://www.casad.cas.cn/ysxx2022/ysmd/xxjs/201112/t20111213_3412390.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "教育机构所在地。",
+          "note": "来源明确学位"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "nwpu-huang-wei-s0",
+          "source_url": "https://sfe.nwpu.edu.cn/2022xinzhan/xrld.jsp?urltype=news.NewsContentUrl&wbnewsid=3605&wbtreeid=1060",
+          "institution": "西北工业大学",
+          "title": "教授、首席科学家",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方职业资料与院系归属；不推定招生状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "nwpu-huang-wei-s0",
+          "url": "https://sfe.nwpu.edu.cn/2022xinzhan/xrld.jsp?urltype=news.NewsContentUrl&wbnewsid=3605&wbtreeid=1060",
+          "title": "西北工业大学柔性电子学院黄维",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "nwpu-huang-wei-s1",
+          "url": "https://www.casad.cas.cn/ysxx2022/ysmd/xxjs/201112/t20111213_3412390.html",
+          "title": "中国科学院院士黄维",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "nwpu-huang-wei-s2",
+          "url": "https://academics.casad.cas.cn/xwdt/201707/t20170731_5016925.html",
+          "title": "中国科学院学部院士履历",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "nwpu-huang-wei-s3",
+          "url": "https://casad.cas.cn/mtbd2022/202303/t20230302_4877113.html",
+          "title": "中国科学院学部转载新华社职业报道",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "nwpu-huang-wei-s4",
+          "url": "https://xswyh.nwpu.edu.cn/info/1261/4571.htm",
+          "title": "柔性电子学院2026年学术委员会",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未核具体师承、论文题录及未披露的学位日期。",
+        "公开报道提及师从唐有祺，具体学位阶段未明，不建立师承边。"
+      ],
+      "research_interests": [
+        "柔性电子",
+        "有机光电子"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "nwpu-huang-wei-s1",
+          "source_url": "https://www.casad.cas.cn/ysxx2022/ysmd/xxjs/201112/t20111213_3412390.html",
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": 2011,
+          "verification_status": "verified_award"
+        },
+        {
+          "source_id": "nwpu-huang-wei-s3",
+          "source_url": "https://casad.cas.cn/mtbd2022/202303/t20230302_4877113.html",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": null,
+          "verification_status": "verified_award"
+        },
+        {
+          "source_id": "nwpu-huang-wei-s3",
+          "source_url": "https://casad.cas.cn/mtbd2022/202303/t20230302_4877113.html",
+          "kind": "changjiang",
+          "label": "教育部“长江学者”特聘教授",
+          "year": null,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "公开职业资料部分核实",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-nwpu-20261226-honors"
+    },
+    {
+      "person_id": "nwpu-zhang-yaning",
+      "name": "张艳宁",
+      "school_id": "nwpu",
+      "department_id": "nwpu-cs",
+      "organization_id": "nwpu-cs",
+      "department": "计算机学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www.nwpu.edu.cn/info/6308/77328.htm",
+      "listed_role": "教授、常务副校长",
+      "listed_title": "教授、常务副校长",
+      "education": [
+        {
+          "source_id": "nwpu-zhang-yaning-s2",
+          "source_url": "https://www.ccf.org.cn/YOCSEF/News/2013-10-07/804400.shtml",
+          "event_id": "nwpu-zhang-yaning-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": "本科",
+          "institution": "大连理工大学",
+          "field": "电子工程",
+          "start": null,
+          "end": "1988",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "教育机构所在地。",
+          "note": "来源只明确学习或毕业，未推定授位。"
+        },
+        {
+          "source_id": "nwpu-zhang-yaning-s2",
+          "source_url": "https://www.ccf.org.cn/YOCSEF/News/2013-10-07/804400.shtml",
+          "event_id": "nwpu-zhang-yaning-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "西北工业大学",
+          "field": "信号与系统",
+          "start": "1990",
+          "end": "1993",
+          "degree_awarded": true,
+          "degree_awarded_date": "1993",
+          "degree_awarding_institution": "西北工业大学",
+          "degree_award_source_url": "https://www.ccf.org.cn/YOCSEF/News/2013-10-07/804400.shtml",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "教育机构所在地。",
+          "note": "来源明确学位"
+        },
+        {
+          "source_id": "nwpu-zhang-yaning-s2",
+          "source_url": "https://www.ccf.org.cn/YOCSEF/News/2013-10-07/804400.shtml",
+          "event_id": "nwpu-zhang-yaning-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "西北工业大学",
+          "field": null,
+          "start": null,
+          "end": "1996",
+          "degree_awarded": true,
+          "degree_awarded_date": "1996",
+          "degree_awarding_institution": "西北工业大学",
+          "degree_award_source_url": "https://www.ccf.org.cn/YOCSEF/News/2013-10-07/804400.shtml",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "教育机构所在地。",
+          "note": "来源明确学位"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "nwpu-zhang-yaning-s0",
+          "source_url": "https://www.nwpu.edu.cn/info/6308/77328.htm",
+          "institution": "西北工业大学",
+          "title": "教授、常务副校长",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方职业资料与院系归属；不推定招生状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "nwpu-zhang-yaning-s0",
+          "url": "https://www.nwpu.edu.cn/info/6308/77328.htm",
+          "title": "西北工业大学张艳宁履历",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "nwpu-zhang-yaning-s1",
+          "url": "https://renshi.nwpu.edu.cn/info/1504/28945.htm",
+          "title": "西北工业大学院士张艳宁",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "nwpu-zhang-yaning-s2",
+          "url": "https://www.ccf.org.cn/YOCSEF/News/2013-10-07/804400.shtml",
+          "title": "中国计算机学会张艳宁职业履历",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "nwpu-zhang-yaning-s3",
+          "url": "https://dianzi.nwpu.edu.cn/info/1837/13902.htm",
+          "title": "西北工业大学电子信息学院张艳宁",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "nwpu-zhang-yaning-s4",
+          "url": "https://www.nwpu.edu.cn/info/1198/103318.htm",
+          "title": "学校计算机学院2025年张艳宁荣誉报道",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未核具体师承、论文题录及未披露的学位日期。"
+      ],
+      "research_interests": [],
+      "academic_honors": [
+        {
+          "source_id": "nwpu-zhang-yaning-s1",
+          "source_url": "https://renshi.nwpu.edu.cn/info/1504/28945.htm",
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": 2025,
+          "verification_status": "verified_award"
+        },
+        {
+          "source_id": "nwpu-zhang-yaning-s3",
+          "source_url": "https://dianzi.nwpu.edu.cn/info/1837/13902.htm",
+          "kind": "changjiang",
+          "label": "教育部“长江学者”特聘教授",
+          "year": null,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "公开职业资料部分核实",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-nwpu-20261226-honors"
+    },
+    {
+      "person_id": "nwpu-zhang-weihong",
+      "name": "张卫红",
+      "school_id": "nwpu",
+      "department_id": "nwpu-mechanical",
+      "organization_id": "nwpu-mechanical",
+      "department": "机电学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://jidian.nwpu.edu.cn/info/1016/4062.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "nwpu-zhang-weihong-s0",
+          "source_url": "https://jidian.nwpu.edu.cn/info/1016/4062.htm",
+          "event_id": "nwpu-zhang-weihong-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": "本科",
+          "institution": "西北工业大学",
+          "field": "飞行器制造工程",
+          "start": "1980",
+          "end": "1984",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "教育机构所在地。",
+          "note": "来源只明确学习或毕业，未推定授位。"
+        },
+        {
+          "source_id": "nwpu-zhang-weihong-s0",
+          "source_url": "https://jidian.nwpu.edu.cn/info/1016/4062.htm",
+          "event_id": "nwpu-zhang-weihong-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "比利时列日大学",
+          "field": "应用科学",
+          "start": null,
+          "end": "1991",
+          "degree_awarded": true,
+          "degree_awarded_date": "1991",
+          "degree_awarding_institution": "比利时列日大学",
+          "degree_award_source_url": "https://jidian.nwpu.edu.cn/info/1016/4062.htm",
+          "country": "比利时",
+          "region": "overseas",
+          "source_region": "比利时",
+          "continent": "欧洲",
+          "continent_code": "europe",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "教育机构所在地。",
+          "note": "来源明确学位"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "nwpu-zhang-weihong-s0",
+          "source_url": "https://jidian.nwpu.edu.cn/info/1016/4062.htm",
+          "institution": "西北工业大学",
+          "title": "教授",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方职业资料与院系归属；不推定招生状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "nwpu-zhang-weihong-s0",
+          "url": "https://jidian.nwpu.edu.cn/info/1016/4062.htm",
+          "title": "西北工业大学机电学院张卫红职业履历",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "nwpu-zhang-weihong-s1",
+          "url": "https://renshi.nwpu.edu.cn/info/1504/9316.htm",
+          "title": "西北工业大学人力资源部院士张卫红",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "nwpu-zhang-weihong-s2",
+          "url": "https://www.nwpu.edu.cn/info/3058/86638.htm",
+          "title": "学校官方张卫红履历报道",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未核具体师承、论文题录及未披露的学位日期。",
+        "来源为硕博连读，独立硕士授位未核；2022年旧履历所载副校长不视为现任。"
+      ],
+      "research_interests": [],
+      "academic_honors": [
+        {
+          "source_id": "nwpu-zhang-weihong-s1",
+          "source_url": "https://renshi.nwpu.edu.cn/info/1504/9316.htm",
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": 2021,
+          "verification_status": "verified_award"
+        },
+        {
+          "source_id": "nwpu-zhang-weihong-s1",
+          "source_url": "https://renshi.nwpu.edu.cn/info/1504/9316.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": null,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "公开职业资料部分核实",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-nwpu-20261226-honors"
+    },
+    {
+      "person_id": "nwpu-du-lin",
+      "name": "都琳",
+      "school_id": "nwpu",
+      "department_id": "nwpu-math-stat",
+      "organization_id": "nwpu-math-stat",
+      "department": "数学与统计学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://math.nwpu.edu.cn/info/1502/20847.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "nwpu-du-lin-s0",
+          "source_url": "https://math.nwpu.edu.cn/info/1502/20847.htm",
+          "event_id": "nwpu-du-lin-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": "本科",
+          "institution": "西北工业大学",
+          "field": "应用数学",
+          "start": null,
+          "end": null,
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "教育机构所在地。",
+          "note": "来源只明确学习或毕业，未推定授位。"
+        },
+        {
+          "source_id": "nwpu-du-lin-s0",
+          "source_url": "https://math.nwpu.edu.cn/info/1502/20847.htm",
+          "event_id": "nwpu-du-lin-edu-2",
+          "event_kind": "degree_study",
+          "degree": "硕士",
+          "institution": "西北工业大学",
+          "field": "应用数学",
+          "start": null,
+          "end": null,
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "教育机构所在地。",
+          "note": "来源只明确学习或毕业，未推定授位。"
+        },
+        {
+          "source_id": "nwpu-du-lin-s0",
+          "source_url": "https://math.nwpu.edu.cn/info/1502/20847.htm",
+          "event_id": "nwpu-du-lin-edu-3",
+          "event_kind": "degree_study",
+          "degree": "博士",
+          "institution": "西北工业大学",
+          "field": "应用数学",
+          "start": null,
+          "end": null,
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "教育机构所在地。",
+          "note": "来源只明确学习或毕业，未推定授位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "nwpu-du-lin-s0",
+          "source_url": "https://math.nwpu.edu.cn/info/1502/20847.htm",
+          "institution": "西北工业大学",
+          "title": "教授",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方职业资料与院系归属；不推定招生状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "nwpu-du-lin-s0",
+          "url": "https://math.nwpu.edu.cn/info/1502/20847.htm",
+          "title": "西北工业大学数学与统计学院都琳",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "nwpu-du-lin-s1",
+          "url": "https://math.nwpu.edu.cn/info/1402/29197.htm",
+          "title": "数学与统计学院2024年教师表彰",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未核具体师承、论文题录及未披露的学位日期。",
+        "官方资料只给本科、硕士、博士三阶段合计2004至2012年，未逐阶段提供日期或独立授位。"
+      ],
+      "research_interests": [
+        "应用数学",
+        "复杂系统"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "nwpu-du-lin-s1",
+          "source_url": "https://math.nwpu.edu.cn/info/1402/29197.htm",
+          "kind": "changjiang",
+          "label": "教育部青年长江学者",
+          "year": null,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "公开职业资料部分核实",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-nwpu-20261226-honors"
+    },
+    {
+      "person_id": "nwpu-xu-yong",
+      "name": "许勇",
+      "school_id": "nwpu",
+      "department_id": "nwpu-math-stat",
+      "organization_id": "nwpu-math-stat",
+      "department": "数学与统计学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://math.nwpu.edu.cn/info/1309/18787.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [],
+      "appointments": [
+        {
+          "source_id": "nwpu-xu-yong-s0",
+          "source_url": "https://math.nwpu.edu.cn/info/1309/18787.htm",
+          "institution": "西北工业大学",
+          "title": "教授",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方职业资料与院系归属；不推定招生状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "nwpu-xu-yong-s0",
+          "url": "https://math.nwpu.edu.cn/info/1309/18787.htm",
+          "title": "西北工业大学数学与统计学院许勇",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "nwpu-xu-yong-s1",
+          "url": "https://math.nwpu.edu.cn/info/1046/13627.htm",
+          "title": "数学与统计学院2022年国家杰青获批报道",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "nwpu-xu-yong-s2",
+          "url": "https://math.nwpu.edu.cn/info/1134/8457.htm",
+          "title": "数学与统计学院2022年项目清单",
+          "note": "官方职业履历或称号证据",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未核具体师承、论文题录及未披露的学位日期。",
+        "博士学位院校与授位日期尚未核实；项目清单的执行期起于2023年，不当作获批年。"
+      ],
+      "research_interests": [
+        "应用概率统计",
+        "随机动力学"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "nwpu-xu-yong-s1",
+          "source_url": "https://math.nwpu.edu.cn/info/1046/13627.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": 2022,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "公开职业资料部分核实",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-nwpu-20261226-honors"
+    }
+  ],
+  "revisions": []
+}

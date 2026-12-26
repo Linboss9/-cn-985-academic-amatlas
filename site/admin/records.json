@@ -6921,6 +6921,326 @@
       "career_source": null,
       "notes": "公开职业资料；未披露或未核实的字段留空。",
       "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "nwpu-leader-zym",
+      "school_id": "nwpu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "张云明",
+      "role": "党委常委、党委书记",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "西北工业大学现任领导名录",
+        "url": "https://www.nwpu.edu.cn/xxgk/ld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未披露或未核实的字段留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "nwpu-leader-sbw",
+      "school_id": "nwpu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "宋保维",
+      "role": "党委常委、校长、党委副书记",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "西北工业大学现任领导名录",
+        "url": "https://www.nwpu.edu.cn/xxgk/ld.htm"
+      },
+      "education": [
+        {
+          "stage": "本科、硕士阶段",
+          "institution": "西北工业大学",
+          "field": null,
+          "date": "1982起",
+          "note": "公开报道为先后学习，独立授位未核。"
+        },
+        {
+          "stage": "博士",
+          "institution": "西北工业大学",
+          "field": null,
+          "date": "1999",
+          "note": "官方报道明确获博士学位。"
+        }
+      ],
+      "education_source": {
+        "title": "官方职业履历",
+        "url": "https://hanghai.nwpu.edu.cn/info/1546/13802.htm"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未披露或未核实的字段留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "nwpu-leader-lwd",
+      "school_id": "nwpu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "吕卫东",
+      "role": "党委常委、党委常务副书记",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "西北工业大学现任领导名录",
+        "url": "https://www.nwpu.edu.cn/xxgk/ld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未披露或未核实的字段留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "nwpu-leader-zyn",
+      "school_id": "nwpu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "张艳宁",
+      "role": "党委常委、常务副校长",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "西北工业大学现任领导名录",
+        "url": "https://www.nwpu.edu.cn/xxgk/ld.htm"
+      },
+      "education": [
+        {
+          "stage": "本科毕业",
+          "institution": "大连理工大学",
+          "field": "电子工程",
+          "date": "1988",
+          "note": "未明示学士授位。"
+        },
+        {
+          "stage": "硕士",
+          "institution": "西北工业大学",
+          "field": null,
+          "date": "1993",
+          "note": "明确硕士学位。"
+        },
+        {
+          "stage": "博士",
+          "institution": "西北工业大学",
+          "field": null,
+          "date": "1996",
+          "note": "明确博士学位。"
+        }
+      ],
+      "education_source": {
+        "title": "官方职业履历",
+        "url": "https://www.ccf.org.cn/YOCSEF/News/2013-10-07/804400.shtml"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未披露或未核实的字段留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "nwpu-leader-xyb",
+      "school_id": "nwpu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "徐永兵",
+      "role": "党委常委、党委副书记、纪委书记、国家监委驻西北工业大学监察专员",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "西北工业大学现任领导名录",
+        "url": "https://www.nwpu.edu.cn/xxgk/ld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未披露或未核实的字段留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "nwpu-leader-yx",
+      "school_id": "nwpu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "杨晓",
+      "role": "党委常委、党委副书记",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "西北工业大学现任领导名录",
+        "url": "https://www.nwpu.edu.cn/xxgk/ld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未披露或未核实的字段留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "nwpu-leader-zkf",
+      "school_id": "nwpu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "张开富",
+      "role": "党委常委、副校长",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "西北工业大学现任领导名录",
+        "url": "https://www.nwpu.edu.cn/xxgk/ld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未披露或未核实的字段留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "nwpu-leader-yxk",
+      "school_id": "nwpu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "岳晓奎",
+      "role": "党委常委、副校长",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "西北工业大学现任领导名录",
+        "url": "https://www.nwpu.edu.cn/xxgk/ld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未披露或未核实的字段留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "nwpu-leader-wl",
+      "school_id": "nwpu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "王伶",
+      "role": "党委常委、副校长",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "西北工业大学现任领导名录",
+        "url": "https://www.nwpu.edu.cn/xxgk/ld.htm"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "西安电子科技大学",
+          "field": null,
+          "date": "1999",
+          "note": "院系履历明确授位。"
+        },
+        {
+          "stage": "硕士",
+          "institution": "西安电子科技大学",
+          "field": null,
+          "date": "2002",
+          "note": "院系履历明确授位。"
+        },
+        {
+          "stage": "博士",
+          "institution": "西安电子科技大学",
+          "field": null,
+          "date": "2004",
+          "note": "院系履历明确授位。"
+        }
+      ],
+      "education_source": {
+        "title": "官方职业履历",
+        "url": "https://dianzi.nwpu.edu.cn/info/1401/10313.htm"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未披露或未核实的字段留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "nwpu-leader-zfl",
+      "school_id": "nwpu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "张富利",
+      "role": "党委常委、副校长",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "西北工业大学现任领导名录",
+        "url": "https://www.nwpu.edu.cn/xxgk/ld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未披露或未核实的字段留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "nwpu-leader-kj",
+      "school_id": "nwpu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "孔杰",
+      "role": "党委常委、副校长",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "西北工业大学现任领导名录",
+        "url": "https://www.nwpu.edu.cn/xxgk/ld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未披露或未核实的字段留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "nwpu-leader-wyb",
+      "school_id": "nwpu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "王宇波",
+      "role": "党委常委",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "西北工业大学现任领导名录",
+        "url": "https://www.nwpu.edu.cn/xxgk/ld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未披露或未核实的字段留空。",
+      "retrieved_at": "2026-12-26"
     }
   ]
 }
