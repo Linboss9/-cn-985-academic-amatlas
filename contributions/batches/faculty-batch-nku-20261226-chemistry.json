@@ -1,0 +1,1065 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-nku-20261226-chemistry",
+  "school_id": "nku",
+  "retrieved_at": "2026-12-26",
+  "base_commit": "d93bde0d0b4e7a985dfe2e4ebbf25f3a3f875cd4",
+  "selection": "应用化学与工程研究所杰青名录7名候选，核实6名；另核实该所陈军院士。徐维林暂缓，不以目录代替授位核实。",
+  "metrics": {
+    "minutes": 5,
+    "discovered": 8,
+    "reviewed": 7,
+    "pending": 1
+  },
+  "org_units": [
+    {
+      "id": "nku-chemistry-ace",
+      "school_id": "nku",
+      "name": "化学学院应用化学与工程研究所",
+      "type": "institute",
+      "parent_id": "nku-chemistry",
+      "campus_ids": [],
+      "source_url": "https://ace.nankai.edu.cn/szdw/jq.htm"
+    }
+  ],
+  "people": [
+    {
+      "person_id": "nku-chen-jun",
+      "name": "陈军",
+      "school_id": "nku",
+      "department_id": "nku-chemistry-ace",
+      "organization_id": "nku-chemistry-ace",
+      "department": "化学学院应用化学与工程研究所",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://chem.nankai.edu.cn/2019/0906/c24392a378242/page.htm",
+      "listed_role": "教授、常务副校长",
+      "listed_title": "教授、常务副校长",
+      "education": [
+        {
+          "source_id": "nku-chen-jun-s0",
+          "source_url": "https://chem.nankai.edu.cn/2019/0906/c24392a378242/page.htm",
+          "event_id": "nku-chen-jun-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "南开大学",
+          "field": "化学",
+          "start": "1985-09",
+          "end": "1989-07",
+          "degree_awarded": true,
+          "degree_awarded_date": "1989-07",
+          "degree_awarding_institution": "南开大学",
+          "degree_award_source_url": "https://chem.nankai.edu.cn/2019/0906/c24392a378242/page.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": "学位阶段与年份见官方履历；未提供更精确授位时间。"
+        },
+        {
+          "source_id": "nku-chen-jun-s0",
+          "source_url": "https://chem.nankai.edu.cn/2019/0906/c24392a378242/page.htm",
+          "event_id": "nku-chen-jun-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "南开大学",
+          "field": "无机化学",
+          "start": "1989-09",
+          "end": "1992-07",
+          "degree_awarded": true,
+          "degree_awarded_date": "1992-07",
+          "degree_awarding_institution": "南开大学",
+          "degree_award_source_url": "https://chem.nankai.edu.cn/2019/0906/c24392a378242/page.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": "学位阶段与年份见官方履历；未提供更精确授位时间。"
+        },
+        {
+          "source_id": "nku-chen-jun-s0",
+          "source_url": "https://chem.nankai.edu.cn/2019/0906/c24392a378242/page.htm",
+          "event_id": "nku-chen-jun-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "澳大利亚卧龙岗大学",
+          "field": "材料化学",
+          "start": "1996-01",
+          "end": "1999-03",
+          "degree_awarded": true,
+          "degree_awarded_date": "1999-03",
+          "degree_awarding_institution": "澳大利亚卧龙岗大学",
+          "degree_award_source_url": "https://chem.nankai.edu.cn/2019/0906/c24392a378242/page.htm",
+          "country": "澳大利亚",
+          "region": "overseas",
+          "source_region": "澳大利亚",
+          "continent": "大洋洲",
+          "continent_code": "oceania",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": "学位阶段与年份见官方履历；未提供更精确授位时间。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "nku-chen-jun-s0",
+          "source_url": "https://chem.nankai.edu.cn/2019/0906/c24392a378242/page.htm",
+          "institution": "南开大学化学学院应用化学与工程研究所",
+          "title": "教授",
+          "start": "2002-03",
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职，未推定招生状态。"
+        },
+        {
+          "source_id": "nku-chen-jun-s0",
+          "source_url": "https://chem.nankai.edu.cn/2019/0906/c24392a378242/page.htm",
+          "institution": "南开大学",
+          "title": "常务副校长",
+          "start": "2025-10",
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职，未推定招生状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "nku-chen-jun-s0",
+          "url": "https://chem.nankai.edu.cn/2019/0906/c24392a378242/page.htm",
+          "title": "南开大学化学学院：陈军",
+          "note": "职业履历及学术资料",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未披露的精确授位日期、未核论文题录及其他师承不推断。"
+      ],
+      "research_interests": [
+        "储能材料",
+        "电池化学"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "nku-chen-jun-s0",
+          "source_url": "https://chem.nankai.edu.cn/2019/0906/c24392a378242/page.htm",
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": 2017,
+          "verification_status": "verified_award"
+        },
+        {
+          "source_id": "nku-chen-jun-s0",
+          "source_url": "https://chem.nankai.edu.cn/2019/0906/c24392a378242/page.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金",
+          "year": 2003,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "公开职业资料部分核实",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-nku-20261226-chemistry"
+    },
+    {
+      "person_id": "nku-cheng-fangyi",
+      "name": "程方益",
+      "school_id": "nku",
+      "department_id": "nku-chemistry-ace",
+      "organization_id": "nku-chemistry-ace",
+      "department": "化学学院应用化学与工程研究所",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://chem.nankai.edu.cn/2019/0906/c24392a378244/page.htm",
+      "listed_role": "研究员",
+      "listed_title": "研究员",
+      "education": [
+        {
+          "source_id": "nku-cheng-fangyi-s1",
+          "source_url": "https://chem.nankai.edu.cn/2021/0705/c24592a379526/page.htm",
+          "event_id": "nku-cheng-fangyi-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "南开大学",
+          "field": "化学",
+          "start": "1999",
+          "end": "2003",
+          "degree_awarded": true,
+          "degree_awarded_date": "2003",
+          "degree_awarding_institution": "南开大学",
+          "degree_award_source_url": "https://chem.nankai.edu.cn/2021/0705/c24592a379526/page.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": "学位阶段与年份见官方履历；未提供更精确授位时间。"
+        },
+        {
+          "source_id": "nku-cheng-fangyi-s1",
+          "source_url": "https://chem.nankai.edu.cn/2021/0705/c24592a379526/page.htm",
+          "event_id": "nku-cheng-fangyi-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "南开大学",
+          "field": "化学",
+          "start": null,
+          "end": "2006",
+          "degree_awarded": true,
+          "degree_awarded_date": "2006",
+          "degree_awarding_institution": "南开大学",
+          "degree_award_source_url": "https://chem.nankai.edu.cn/2021/0705/c24592a379526/page.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": "学位阶段与年份见官方履历；未提供更精确授位时间。"
+        },
+        {
+          "source_id": "nku-cheng-fangyi-s1",
+          "source_url": "https://chem.nankai.edu.cn/2021/0705/c24592a379526/page.htm",
+          "event_id": "nku-cheng-fangyi-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "南开大学",
+          "field": "化学",
+          "start": null,
+          "end": "2009",
+          "degree_awarded": true,
+          "degree_awarded_date": "2009",
+          "degree_awarding_institution": "南开大学",
+          "degree_award_source_url": "https://chem.nankai.edu.cn/2021/0705/c24592a379526/page.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": "学位阶段与年份见官方履历；未提供更精确授位时间。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "nku-cheng-fangyi-s0",
+          "source_url": "https://chem.nankai.edu.cn/2019/0906/c24392a378244/page.htm",
+          "institution": "南开大学化学学院应用化学与工程研究所",
+          "title": "讲师",
+          "start": "2009",
+          "end": "2011",
+          "status": "source_reported",
+          "note": "官方资料所载任职，未推定招生状态。"
+        },
+        {
+          "source_id": "nku-cheng-fangyi-s0",
+          "source_url": "https://chem.nankai.edu.cn/2019/0906/c24392a378244/page.htm",
+          "institution": "南开大学化学学院应用化学与工程研究所",
+          "title": "副教授",
+          "start": "2011",
+          "end": "2016",
+          "status": "source_reported",
+          "note": "官方资料所载任职，未推定招生状态。"
+        },
+        {
+          "source_id": "nku-cheng-fangyi-s0",
+          "source_url": "https://chem.nankai.edu.cn/2019/0906/c24392a378244/page.htm",
+          "institution": "南开大学化学学院应用化学与工程研究所",
+          "title": "研究员",
+          "start": "2016",
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职，未推定招生状态。"
+        }
+      ],
+      "mentors": [
+        {
+          "source_id": "nku-cheng-fangyi-s1",
+          "source_url": "https://chem.nankai.edu.cn/2021/0705/c24592a379526/page.htm",
+          "name": "申泮文",
+          "type": "硕士导师",
+          "education_stage": "硕士",
+          "description": "官方资料明确记载该学位阶段导师。",
+          "employment_status": "unknown",
+          "employment_status_note": "现任职状态未核。",
+          "official_url": null,
+          "education_event_id": "nku-cheng-fangyi-edu-2",
+          "education_event_link_basis": "reviewed_explicit_guidance_relation_and_named_institution"
+        },
+        {
+          "source_id": "nku-cheng-fangyi-s1",
+          "source_url": "https://chem.nankai.edu.cn/2021/0705/c24592a379526/page.htm",
+          "name": "陈军",
+          "type": "博士导师",
+          "education_stage": "博士",
+          "description": "官方资料明确记载该学位阶段导师。",
+          "employment_status": "unknown",
+          "employment_status_note": "现任职状态未核。",
+          "official_url": null,
+          "education_event_id": "nku-cheng-fangyi-edu-3",
+          "education_event_link_basis": "reviewed_explicit_guidance_relation_and_named_institution"
+        }
+      ],
+      "publications": [],
+      "sources": [
+        {
+          "id": "nku-cheng-fangyi-s0",
+          "url": "https://chem.nankai.edu.cn/2019/0906/c24392a378244/page.htm",
+          "title": "南开大学化学学院：程方益",
+          "note": "职业履历及学术资料",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "nku-cheng-fangyi-s1",
+          "url": "https://chem.nankai.edu.cn/2021/0705/c24592a379526/page.htm",
+          "title": "南开化学2019年国家杰青获资助报道",
+          "note": "硕博年份、导师、获资助年份；项目期2020至2024与授奖年不同",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未披露的精确授位日期、未核论文题录及其他师承不推断。"
+      ],
+      "research_interests": [
+        "能源材料化学",
+        "电催化"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "nku-cheng-fangyi-s1",
+          "source_url": "https://chem.nankai.edu.cn/2021/0705/c24592a379526/page.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金",
+          "year": 2019,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "公开职业资料部分核实",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-nku-20261226-chemistry"
+    },
+    {
+      "person_id": "nku-jiao-lifang",
+      "name": "焦丽芳",
+      "school_id": "nku",
+      "department_id": "nku-chemistry-ace",
+      "organization_id": "nku-chemistry-ace",
+      "department": "化学学院应用化学与工程研究所",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://chem.nankai.edu.cn/2019/0906/c24392a378249/page.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "nku-jiao-lifang-s1",
+          "source_url": "https://aemc.nankai.edu.cn/info/1061/1530.htm",
+          "event_id": "nku-jiao-lifang-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "河北师范大学",
+          "field": "化学",
+          "start": "1995",
+          "end": "1999",
+          "degree_awarded": true,
+          "degree_awarded_date": "1999",
+          "degree_awarding_institution": "河北师范大学",
+          "degree_award_source_url": "https://aemc.nankai.edu.cn/info/1061/1530.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": "学位阶段与年份见官方履历；未提供更精确授位时间。"
+        },
+        {
+          "source_id": "nku-jiao-lifang-s1",
+          "source_url": "https://aemc.nankai.edu.cn/info/1061/1530.htm",
+          "event_id": "nku-jiao-lifang-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "河北师范大学",
+          "field": "化学",
+          "start": null,
+          "end": "2002",
+          "degree_awarded": true,
+          "degree_awarded_date": "2002",
+          "degree_awarding_institution": "河北师范大学",
+          "degree_award_source_url": "https://aemc.nankai.edu.cn/info/1061/1530.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": "学位阶段与年份见官方履历；未提供更精确授位时间。"
+        },
+        {
+          "source_id": "nku-jiao-lifang-s1",
+          "source_url": "https://aemc.nankai.edu.cn/info/1061/1530.htm",
+          "event_id": "nku-jiao-lifang-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "南开大学",
+          "field": "化学",
+          "start": "2002",
+          "end": "2005",
+          "degree_awarded": true,
+          "degree_awarded_date": "2005",
+          "degree_awarding_institution": "南开大学",
+          "degree_award_source_url": "https://aemc.nankai.edu.cn/info/1061/1530.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": "学位阶段与年份见官方履历；未提供更精确授位时间。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "nku-jiao-lifang-s0",
+          "source_url": "https://chem.nankai.edu.cn/2019/0906/c24392a378249/page.htm",
+          "institution": "南开大学化学学院应用化学与工程研究所",
+          "title": "讲师",
+          "start": "2005",
+          "end": "2008",
+          "status": "source_reported",
+          "note": "官方资料所载任职，未推定招生状态。"
+        },
+        {
+          "source_id": "nku-jiao-lifang-s0",
+          "source_url": "https://chem.nankai.edu.cn/2019/0906/c24392a378249/page.htm",
+          "institution": "南开大学化学学院应用化学与工程研究所",
+          "title": "副教授",
+          "start": "2008",
+          "end": "2017",
+          "status": "source_reported",
+          "note": "官方资料所载任职，未推定招生状态。"
+        },
+        {
+          "source_id": "nku-jiao-lifang-s0",
+          "source_url": "https://chem.nankai.edu.cn/2019/0906/c24392a378249/page.htm",
+          "institution": "南开大学化学学院应用化学与工程研究所",
+          "title": "教授",
+          "start": "2017",
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职，未推定招生状态。"
+        }
+      ],
+      "mentors": [
+        {
+          "source_id": "nku-jiao-lifang-s2",
+          "source_url": "https://aemc.nankai.edu.cn/info/1051/2005.htm",
+          "name": "袁华堂",
+          "type": "博士导师",
+          "education_stage": "博士",
+          "description": "官方资料明确记载该学位阶段导师。",
+          "employment_status": "unknown",
+          "employment_status_note": "现任职状态未核。",
+          "official_url": null,
+          "education_event_id": "nku-jiao-lifang-edu-3",
+          "education_event_link_basis": "reviewed_explicit_guidance_relation_and_named_institution"
+        }
+      ],
+      "publications": [],
+      "sources": [
+        {
+          "id": "nku-jiao-lifang-s0",
+          "url": "https://chem.nankai.edu.cn/2019/0906/c24392a378249/page.htm",
+          "title": "南开大学化学学院：焦丽芳",
+          "note": "职业履历及学术资料",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "nku-jiao-lifang-s1",
+          "url": "https://aemc.nankai.edu.cn/info/1061/1530.htm",
+          "title": "先进能源材料化学实验室：焦丽芳",
+          "note": "学位年份",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "nku-jiao-lifang-s2",
+          "url": "https://aemc.nankai.edu.cn/info/1051/2005.htm",
+          "title": "焦丽芳教授2020年国家杰青资助",
+          "note": "博士导师",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未披露的精确授位日期、未核论文题录及其他师承不推断。"
+      ],
+      "research_interests": [
+        "能源材料",
+        "电催化"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "nku-jiao-lifang-s0",
+          "source_url": "https://chem.nankai.edu.cn/2019/0906/c24392a378249/page.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金",
+          "year": 2020,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "公开职业资料部分核实",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-nku-20261226-chemistry"
+    },
+    {
+      "person_id": "nku-yuan-mingjian",
+      "name": "袁明鉴",
+      "school_id": "nku",
+      "department_id": "nku-chemistry-ace",
+      "organization_id": "nku-chemistry-ace",
+      "department": "化学学院应用化学与工程研究所",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://chem.nankai.edu.cn/2019/0906/c24392a375954/page.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "nku-yuan-mingjian-s0",
+          "source_url": "https://chem.nankai.edu.cn/2019/0906/c24392a375954/page.htm",
+          "event_id": "nku-yuan-mingjian-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "山东师范大学",
+          "field": "化学",
+          "start": "2000-09",
+          "end": "2004-07",
+          "degree_awarded": true,
+          "degree_awarded_date": "2004-07",
+          "degree_awarding_institution": "山东师范大学",
+          "degree_award_source_url": "https://chem.nankai.edu.cn/2019/0906/c24392a375954/page.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": "学位阶段与年份见官方履历；未提供更精确授位时间。"
+        },
+        {
+          "source_id": "nku-yuan-mingjian-s0",
+          "source_url": "https://chem.nankai.edu.cn/2019/0906/c24392a375954/page.htm",
+          "event_id": "nku-yuan-mingjian-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "中国科学院化学研究所",
+          "field": "有机固体",
+          "start": "2004-09",
+          "end": "2009-07",
+          "degree_awarded": true,
+          "degree_awarded_date": "2009-07",
+          "degree_awarding_institution": "中国科学院化学研究所",
+          "degree_award_source_url": "https://chem.nankai.edu.cn/2019/0906/c24392a375954/page.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": "学位阶段与年份见官方履历；未提供更精确授位时间。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "nku-yuan-mingjian-s0",
+          "source_url": "https://chem.nankai.edu.cn/2019/0906/c24392a375954/page.htm",
+          "institution": "南开大学化学学院应用化学与工程研究所",
+          "title": "教授",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职，未推定招生状态。"
+        }
+      ],
+      "mentors": [
+        {
+          "source_id": "nku-yuan-mingjian-s1",
+          "source_url": "https://ace.nankai.edu.cn/szdw/jq/ymj.htm",
+          "name": "李玉良",
+          "type": "博士导师",
+          "education_stage": "博士",
+          "description": "官方资料明确记载该学位阶段导师。",
+          "employment_status": "unknown",
+          "employment_status_note": "现任职状态未核。",
+          "official_url": null,
+          "education_event_id": "nku-yuan-mingjian-edu-2",
+          "education_event_link_basis": "reviewed_explicit_guidance_relation_and_named_institution"
+        }
+      ],
+      "publications": [],
+      "sources": [
+        {
+          "id": "nku-yuan-mingjian-s0",
+          "url": "https://chem.nankai.edu.cn/2019/0906/c24392a375954/page.htm",
+          "title": "南开大学化学学院：袁明鉴",
+          "note": "职业履历及学术资料",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "nku-yuan-mingjian-s1",
+          "url": "https://ace.nankai.edu.cn/szdw/jq/ymj.htm",
+          "title": "应用化学与工程研究所：袁明鉴",
+          "note": "博士导师",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未披露的精确授位日期、未核论文题录及其他师承不推断。",
+        "未披露独立硕士授位；两来源多伦多职务表述不同，暂不细分该任职。"
+      ],
+      "research_interests": [
+        "半导体光电转换材料",
+        "器件"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "nku-yuan-mingjian-s0",
+          "source_url": "https://chem.nankai.edu.cn/2019/0906/c24392a375954/page.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金",
+          "year": 2022,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "公开职业资料部分核实",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-nku-20261226-chemistry"
+    },
+    {
+      "person_id": "nku-li-fujun",
+      "name": "李福军",
+      "school_id": "nku",
+      "department_id": "nku-chemistry-ace",
+      "organization_id": "nku-chemistry-ace",
+      "department": "化学学院应用化学与工程研究所",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://chem.nankai.edu.cn/2019/0906/c24392a378230/page.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "nku-li-fujun-s0",
+          "source_url": "https://chem.nankai.edu.cn/2019/0906/c24392a378230/page.htm",
+          "event_id": "nku-li-fujun-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "湖北大学",
+          "field": "化学",
+          "start": "2000",
+          "end": "2004",
+          "degree_awarded": true,
+          "degree_awarded_date": "2004",
+          "degree_awarding_institution": "湖北大学",
+          "degree_award_source_url": "https://chem.nankai.edu.cn/2019/0906/c24392a378230/page.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": "学位阶段与年份见官方履历；未提供更精确授位时间。"
+        },
+        {
+          "source_id": "nku-li-fujun-s0",
+          "source_url": "https://chem.nankai.edu.cn/2019/0906/c24392a378230/page.htm",
+          "event_id": "nku-li-fujun-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "南开大学",
+          "field": "化学",
+          "start": "2004",
+          "end": "2007",
+          "degree_awarded": true,
+          "degree_awarded_date": "2007",
+          "degree_awarding_institution": "南开大学",
+          "degree_award_source_url": "https://chem.nankai.edu.cn/2019/0906/c24392a378230/page.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": "学位阶段与年份见官方履历；未提供更精确授位时间。"
+        },
+        {
+          "source_id": "nku-li-fujun-s0",
+          "source_url": "https://chem.nankai.edu.cn/2019/0906/c24392a378230/page.htm",
+          "event_id": "nku-li-fujun-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "香港大学",
+          "field": "化学",
+          "start": "2007",
+          "end": "2011",
+          "degree_awarded": true,
+          "degree_awarded_date": "2011",
+          "degree_awarding_institution": "香港大学",
+          "degree_award_source_url": "https://chem.nankai.edu.cn/2019/0906/c24392a378230/page.htm",
+          "country": "中国",
+          "region": "hmt",
+          "source_region": "中国香港",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": "学位阶段与年份见官方履历；未提供更精确授位时间。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "nku-li-fujun-s0",
+          "source_url": "https://chem.nankai.edu.cn/2019/0906/c24392a378230/page.htm",
+          "institution": "南开大学化学学院应用化学与工程研究所",
+          "title": "研究员、教授（职称转换年份未披露）",
+          "start": "2015-09",
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职，未推定招生状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "nku-li-fujun-s0",
+          "url": "https://chem.nankai.edu.cn/2019/0906/c24392a378230/page.htm",
+          "title": "南开大学化学学院：李福军",
+          "note": "职业履历及学术资料",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未披露的精确授位日期、未核论文题录及其他师承不推断。"
+      ],
+      "research_interests": [
+        "钠离子电池",
+        "金属空气电池"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "nku-li-fujun-s0",
+          "source_url": "https://chem.nankai.edu.cn/2019/0906/c24392a378230/page.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金",
+          "year": 2023,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "公开职业资料部分核实",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-nku-20261226-chemistry"
+    },
+    {
+      "person_id": "nku-zhang-xinxing",
+      "name": "张新星",
+      "school_id": "nku",
+      "department_id": "nku-chemistry-ace",
+      "organization_id": "nku-chemistry-ace",
+      "department": "化学学院应用化学与工程研究所",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://chem.nankai.edu.cn/2019/0906/c24392a567215/page.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "nku-zhang-xinxing-s0",
+          "source_url": "https://chem.nankai.edu.cn/2019/0906/c24392a567215/page.htm",
+          "event_id": "nku-zhang-xinxing-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "复旦大学",
+          "field": "化学",
+          "start": "2005",
+          "end": "2009",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": "仅本科就读，明确授位证据未核。"
+        },
+        {
+          "source_id": "nku-zhang-xinxing-s0",
+          "source_url": "https://chem.nankai.edu.cn/2019/0906/c24392a567215/page.htm",
+          "event_id": "nku-zhang-xinxing-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "约翰霍普金斯大学",
+          "field": null,
+          "start": "2009",
+          "end": "2015",
+          "degree_awarded": true,
+          "degree_awarded_date": "2015",
+          "degree_awarding_institution": "约翰霍普金斯大学",
+          "degree_award_source_url": "https://chem.nankai.edu.cn/2019/0906/c24392a567215/page.htm",
+          "country": "美国",
+          "region": "overseas",
+          "source_region": "美国",
+          "continent": "北美洲",
+          "continent_code": "north_america",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": "学位阶段与年份见官方履历；未提供更精确授位时间。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "nku-zhang-xinxing-s0",
+          "source_url": "https://chem.nankai.edu.cn/2019/0906/c24392a567215/page.htm",
+          "institution": "南开大学化学学院应用化学与工程研究所",
+          "title": "特聘研究员",
+          "start": "2018",
+          "end": "2023",
+          "status": "source_reported",
+          "note": "官方资料所载任职，未推定招生状态。"
+        },
+        {
+          "source_id": "nku-zhang-xinxing-s0",
+          "source_url": "https://chem.nankai.edu.cn/2019/0906/c24392a567215/page.htm",
+          "institution": "南开大学化学学院应用化学与工程研究所",
+          "title": "教授",
+          "start": "2024",
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职，未推定招生状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "nku-zhang-xinxing-s0",
+          "url": "https://chem.nankai.edu.cn/2019/0906/c24392a567215/page.htm",
+          "title": "南开大学化学学院：张新星",
+          "note": "职业履历及学术资料",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未披露的精确授位日期、未核论文题录及其他师承不推断。"
+      ],
+      "research_interests": [
+        "质谱分析",
+        "气液界面化学",
+        "分子反应动力学"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "nku-zhang-xinxing-s0",
+          "source_url": "https://chem.nankai.edu.cn/2019/0906/c24392a567215/page.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金",
+          "year": 2023,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "公开职业资料部分核实",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-nku-20261226-chemistry"
+    },
+    {
+      "person_id": "nku-niu-zhiqiang",
+      "name": "牛志强",
+      "school_id": "nku",
+      "department_id": "nku-chemistry-ace",
+      "organization_id": "nku-chemistry-ace",
+      "department": "化学学院应用化学与工程研究所",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://chem.nankai.edu.cn/_s312/2019/0906/c24392a377919/page.psp",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "nku-niu-zhiqiang-s1",
+          "source_url": "https://chem.nankai.edu.cn/2023/0130/c24075a504109/page.htm",
+          "event_id": "nku-niu-zhiqiang-edu-1",
+          "event_kind": "degree_study",
+          "degree": "博士",
+          "institution": "中国科学院物理研究所",
+          "field": null,
+          "start": null,
+          "end": "2010",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "院校所在地，非个人国籍。",
+          "note": "校方报道2010年博士毕业；具体授位证据未核。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "nku-niu-zhiqiang-s0",
+          "source_url": "https://chem.nankai.edu.cn/_s312/2019/0906/c24392a377919/page.psp",
+          "institution": "南开大学化学学院应用化学与工程研究所",
+          "title": "入职化学学院",
+          "start": "2014",
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职，未推定招生状态。"
+        },
+        {
+          "source_id": "nku-niu-zhiqiang-s0",
+          "source_url": "https://chem.nankai.edu.cn/_s312/2019/0906/c24392a377919/page.psp",
+          "institution": "南开大学化学学院应用化学与工程研究所",
+          "title": "教授",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职，未推定招生状态。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "nku-niu-zhiqiang-s0",
+          "url": "https://chem.nankai.edu.cn/_s312/2019/0906/c24392a377919/page.psp",
+          "title": "南开大学化学学院：牛志强",
+          "note": "职业履历及学术资料",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "nku-niu-zhiqiang-s1",
+          "url": "https://chem.nankai.edu.cn/2023/0130/c24075a504109/page.htm",
+          "title": "牛志强研究员2022年度工作集锦",
+          "note": "明确博士毕业年份",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未披露的精确授位日期、未核论文题录及其他师承不推断。",
+        "本科、独立硕士授位未披露。"
+      ],
+      "research_interests": [
+        "电极材料",
+        "新型储能器件"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "nku-niu-zhiqiang-s0",
+          "source_url": "https://chem.nankai.edu.cn/_s312/2019/0906/c24392a377919/page.psp",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金",
+          "year": 2024,
+          "verification_status": "verified_award"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "公开职业资料部分核实",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-nku-20261226-chemistry"
+    }
+  ],
+  "revisions": []
+}

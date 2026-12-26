@@ -6563,6 +6563,364 @@
       "career_source": null,
       "notes": "公开职业资料；未披露信息不推断。",
       "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "nku-leader-yqs",
+      "school_id": "nku",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "杨庆山",
+      "role": "党委书记",
+      "role_date": "2018-05",
+      "role_date_type": "任命月份",
+      "role_source": {
+        "title": "南开大学现任领导名录",
+        "url": "https://www.nankai.edu.cn/178/list.htm"
+      },
+      "education": [
+        {
+          "stage": "本科",
+          "institution": "南开大学",
+          "field": "光学",
+          "date": null,
+          "note": "本科毕业，不推定授位"
+        },
+        {
+          "stage": "博士",
+          "institution": "南开大学",
+          "field": "企业管理",
+          "date": null,
+          "note": "官方简历在职研究生、管理学博士"
+        }
+      ],
+      "education_source": {
+        "title": "南开大学党委书记任命报道",
+        "url": "https://nkuaa.nankai.edu.cn/info/1020/5750.htm"
+      },
+      "career": [
+        {
+          "date": "2018-05",
+          "text": "任南开大学党委书记"
+        }
+      ],
+      "career_source": {
+        "title": "南开大学党委书记任命报道",
+        "url": "https://nkuaa.nankai.edu.cn/info/1020/5750.htm"
+      },
+      "notes": "公开职业资料；未披露或未核实的字段留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "nku-leader-cyl",
+      "school_id": "nku",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "陈雨露",
+      "role": "校长 党委副书记",
+      "role_date": "2022-08",
+      "role_date_type": "任命月份",
+      "role_source": {
+        "title": "南开大学现任领导名录",
+        "url": "https://www.nankai.edu.cn/178/list.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [
+        {
+          "date": null,
+          "text": "曾任中国人民大学校长、中国人民银行副行长"
+        },
+        {
+          "date": "2022-08",
+          "text": "任南开大学校长、党委副书记"
+        }
+      ],
+      "career_source": {
+        "title": "南开大学校长任命报道",
+        "url": "https://news.nankai.edu.cn/ywsd/system/2022/08/26/030052607.shtml"
+      },
+      "notes": "公开职业资料；未披露或未核实的字段留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "nku-leader-zmr",
+      "school_id": "nku",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "赵美蓉",
+      "role": "党委常务副书记",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "南开大学现任领导名录",
+        "url": "https://www.nankai.edu.cn/178/list.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未披露或未核实的字段留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "nku-leader-cj",
+      "school_id": "nku",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "陈军",
+      "role": "党委常委 常务副校长",
+      "role_date": "2025-10",
+      "role_date_type": "任命月份",
+      "role_source": {
+        "title": "南开大学现任领导名录",
+        "url": "https://www.nankai.edu.cn/178/list.htm"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "南开大学",
+          "field": "化学",
+          "date": "1989-07"
+        },
+        {
+          "stage": "硕士",
+          "institution": "南开大学",
+          "field": "无机化学",
+          "date": "1992-07"
+        },
+        {
+          "stage": "博士",
+          "institution": "澳大利亚卧龙岗大学",
+          "field": "材料化学",
+          "date": "1999-03"
+        }
+      ],
+      "education_source": {
+        "title": "南开化学学院陈军履历",
+        "url": "https://chem.nankai.edu.cn/2019/0906/c24392a378242/page.htm"
+      },
+      "career": [
+        {
+          "date": "2002-03",
+          "text": "南开大学化学学院教授"
+        },
+        {
+          "date": "2019-07",
+          "text": "南开大学副校长"
+        },
+        {
+          "date": "2025-10",
+          "text": "常务副校长"
+        }
+      ],
+      "career_source": {
+        "title": "南开化学学院陈军履历",
+        "url": "https://chem.nankai.edu.cn/2019/0906/c24392a378242/page.htm"
+      },
+      "notes": "公开职业资料；未披露或未核实的字段留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "nku-leader-ll",
+      "school_id": "nku",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "刘林",
+      "role": "党委副书记 纪委书记 国家监委驻南开大学监察专员",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "南开大学现任领导名录",
+        "url": "https://www.nankai.edu.cn/178/list.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未披露或未核实的字段留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "nku-leader-lq",
+      "school_id": "nku",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "梁琪",
+      "role": "党委副书记",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "南开大学现任领导名录",
+        "url": "https://www.nankai.edu.cn/178/list.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未披露或未核实的字段留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "nku-leader-nwl",
+      "school_id": "nku",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "牛文利",
+      "role": "党委副书记",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "南开大学现任领导名录",
+        "url": "https://www.nankai.edu.cn/178/list.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未披露或未核实的字段留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "nku-leader-sb",
+      "school_id": "nku",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "盛斌",
+      "role": "党委常委 副校长",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "南开大学现任领导名录",
+        "url": "https://www.nankai.edu.cn/178/list.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未披露或未核实的字段留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "nku-leader-fyc",
+      "school_id": "nku",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "方勇纯",
+      "role": "党委常委 副校长",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "南开大学现任领导名录",
+        "url": "https://www.nankai.edu.cn/178/list.htm"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "浙江大学",
+          "field": null,
+          "date": "1996"
+        },
+        {
+          "stage": "硕士",
+          "institution": "浙江大学",
+          "field": null,
+          "date": "1999"
+        },
+        {
+          "stage": "博士",
+          "institution": "美国克莱姆森大学",
+          "field": "电机工程",
+          "date": "2002"
+        }
+      ],
+      "education_source": {
+        "title": "南开大学人工智能学院科研团队履历",
+        "url": "https://rh.nankai.edu.cn/info/1016/1173.htm"
+      },
+      "career": [
+        {
+          "date": "2003",
+          "text": "年底起在南开大学任教"
+        }
+      ],
+      "career_source": {
+        "title": "南开大学人工智能学院科研团队履历",
+        "url": "https://rh.nankai.edu.cn/info/1016/1173.htm"
+      },
+      "notes": "公开职业资料；未披露或未核实的字段留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "nku-leader-bcm",
+      "school_id": "nku",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "白承铭",
+      "role": "党委常委 副校长",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "南开大学现任领导名录",
+        "url": "https://www.nankai.edu.cn/178/list.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未披露或未核实的字段留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "nku-leader-zsf",
+      "school_id": "nku",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "朱守非",
+      "role": "党委常委 副校长",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "南开大学现任领导名录",
+        "url": "https://www.nankai.edu.cn/178/list.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未披露或未核实的字段留空。",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "id": "nku-leader-qmj",
+      "school_id": "nku",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "学校领导",
+      "name": "曲明军",
+      "role": "党委副书记",
+      "role_date": null,
+      "role_date_type": "官网名录查阅日期（任职日期未核）",
+      "role_source": {
+        "title": "南开大学现任领导名录",
+        "url": "https://www.nankai.edu.cn/178/list.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "公开职业资料；未披露或未核实的字段留空。",
+      "retrieved_at": "2026-12-26"
     }
   ]
 }
