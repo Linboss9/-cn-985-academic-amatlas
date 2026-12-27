@@ -1,0 +1,1333 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-ouc-20261227-honors",
+  "school_id": "ouc",
+  "retrieved_at": "2026-12-27",
+  "base_commit": "fc41e4ce95c63e03e3b8073147602414544fadeb",
+  "selection": "从学校人事处两院院士名录筛选在职六位院士，辅以校级领导中官方杰青职业主页；不将历史或外聘院士当作现任。",
+  "metrics": {
+    "minutes": 9,
+    "discovered": 12,
+    "reviewed": 7,
+    "pending": 5
+  },
+  "org_units": [
+    {
+      "id": "ouc-iemb",
+      "school_id": "ouc",
+      "name": "海洋生物多样性与进化研究所",
+      "type": "研究所",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://iemb.ouc.edu.cn/gywwww/list.htm"
+    },
+    {
+      "id": "ouc-engineering",
+      "school_id": "ouc",
+      "name": "工程学院",
+      "type": "学院",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://coe.ouc.edu.cn/kloe/11800/list.psp"
+    },
+    {
+      "id": "ouc-marine-life",
+      "school_id": "ouc",
+      "name": "海洋生命学院",
+      "type": "学院",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://cmls.ouc.edu.cn/2023/0910/c13673a441182/page.htm"
+    },
+    {
+      "id": "ouc-food-science",
+      "school_id": "ouc",
+      "name": "食品科学与工程学院",
+      "type": "学院",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://cfse.ouc.edu.cn/2023/1122/c4426a448335/page.htm"
+    }
+  ],
+  "people": [
+    {
+      "person_id": "ouc-wu-lixin",
+      "name": "吴立新",
+      "school_id": "ouc",
+      "department_id": "ouc-coas-oceanography",
+      "organization_id": "ouc-coas-oceanography",
+      "department": "海洋学系",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://pol.ouc.edu.cn/2020/0525/c18665a288271/page.htm",
+      "listed_role": "教授、副校长",
+      "listed_title": "教授、副校长",
+      "education": [
+        {
+          "source_id": "ouc-wu-lixin-s2",
+          "source_url": "https://news.ouc.edu.cn/2018/0318/c91a55717/page.htm",
+          "event_id": "ouc-wu-lixin-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": "本科",
+          "institution": "清华大学",
+          "field": "流体力学",
+          "start": "1983-09",
+          "end": "1988-07",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "历史院校名称按当时学段记载；仅明确授位才标为已获学位。"
+        },
+        {
+          "source_id": "ouc-wu-lixin-s0",
+          "source_url": "https://pol.ouc.edu.cn/2020/0525/c18665a288271/page.htm",
+          "event_id": "ouc-wu-lixin-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "北京大学",
+          "field": "力学",
+          "start": "1988-09",
+          "end": "1991",
+          "degree_awarded": true,
+          "degree_awarded_date": "1991",
+          "degree_awarding_institution": "北京大学",
+          "degree_award_source_url": "https://pol.ouc.edu.cn/2020/0525/c18665a288271/page.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "历史院校名称按当时学段记载；仅明确授位才标为已获学位。"
+        },
+        {
+          "source_id": "ouc-wu-lixin-s0",
+          "source_url": "https://pol.ouc.edu.cn/2020/0525/c18665a288271/page.htm",
+          "event_id": "ouc-wu-lixin-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "北京大学",
+          "field": "力学",
+          "start": "1991-09",
+          "end": "1994",
+          "degree_awarded": true,
+          "degree_awarded_date": "1994",
+          "degree_awarding_institution": "北京大学",
+          "degree_award_source_url": "https://pol.ouc.edu.cn/2020/0525/c18665a288271/page.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "历史院校名称按当时学段记载；仅明确授位才标为已获学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "ouc-wu-lixin-s0",
+          "source_url": "https://pol.ouc.edu.cn/2020/0525/c18665a288271/page.htm",
+          "title": "教授",
+          "institution": "中国海洋大学",
+          "start": "2005",
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料记载；未披露的起止不推断。"
+        },
+        {
+          "source_id": "ouc-wu-lixin-s2",
+          "source_url": "https://news.ouc.edu.cn/2018/0318/c91a55717/page.htm",
+          "title": "副校长",
+          "institution": "中国海洋大学",
+          "start": "2015-08",
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料记载；未披露的起止不推断。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "ouc-wu-lixin-s0",
+          "url": "https://pol.ouc.edu.cn/2020/0525/c18665a288271/page.htm",
+          "title": "物理海洋实验室：吴立新",
+          "note": "教育履历、2005任教授、杰青。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "ouc-wu-lixin-s1",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/dxb/201312/t20131219_4002026.html",
+          "title": "中国科学院院士：吴立新",
+          "note": "院士年份及学位。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "ouc-wu-lixin-s2",
+          "url": "https://news.ouc.edu.cn/2018/0318/c91a55717/page.htm",
+          "title": "学校职业履历",
+          "note": "学段起止及2015副校长。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "ouc-wu-lixin-s3",
+          "url": "https://www.ouc.edu.cn/31003/list.htm",
+          "title": "现任领导",
+          "note": "副校长。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "ouc-wu-lixin-s4",
+          "url": "https://news.ouc.edu.cn/_upload/article/files/3f/79/b00f4380486d8a096efe9c7c960a/5b7bb6e6-d11b-4a9b-bfa7-870bf113942e.pdf#page=1",
+          "title": "校方转载报告",
+          "note": "明确长江特聘。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未明确授位、导师及任期留空，不推断。"
+      ],
+      "research_interests": [
+        "物理海洋学",
+        "海洋环流与气候"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "ouc-wu-lixin-s1",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/dxb/201312/t20131219_4002026.html",
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2013",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        },
+        {
+          "source_id": "ouc-wu-lixin-s0",
+          "source_url": "https://pol.ouc.edu.cn/2020/0525/c18665a288271/page.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": null,
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        },
+        {
+          "source_id": "ouc-wu-lixin-s4",
+          "source_url": "https://news.ouc.edu.cn/_upload/article/files/3f/79/b00f4380486d8a096efe9c7c960a/5b7bb6e6-d11b-4a9b-bfa7-870bf113942e.pdf#page=1",
+          "kind": "changjiang",
+          "label": "长江学者特聘教授",
+          "year": null,
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方荣誉名录与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-ouc-20261227-honors"
+    },
+    {
+      "person_id": "ouc-song-weibo",
+      "name": "宋微波",
+      "school_id": "ouc",
+      "department_id": "ouc-iemb",
+      "organization_id": "ouc-iemb",
+      "department": "海洋生物多样性与进化研究所",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://rsc.ouc.edu.cn/2015/1209/c1066a40140/page.htm",
+      "listed_role": "教授、研究所所长",
+      "listed_title": "教授、研究所所长",
+      "education": [
+        {
+          "source_id": "ouc-song-weibo-s0",
+          "source_url": "https://rsc.ouc.edu.cn/2015/1209/c1066a40140/page.htm",
+          "event_id": "ouc-song-weibo-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "山东海洋学院",
+          "field": "水产系",
+          "start": "1978-09",
+          "end": "1982",
+          "degree_awarded": true,
+          "degree_awarded_date": "1982",
+          "degree_awarding_institution": "山东海洋学院",
+          "degree_award_source_url": "https://rsc.ouc.edu.cn/2015/1209/c1066a40140/page.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "历史院校名称按当时学段记载；仅明确授位才标为已获学位。 中国海洋大学的同一学校历史名称，按现有39校分类；非当时已有985称号。"
+        },
+        {
+          "source_id": "ouc-song-weibo-s0",
+          "source_url": "https://rsc.ouc.edu.cn/2015/1209/c1066a40140/page.htm",
+          "event_id": "ouc-song-weibo-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "山东海洋学院",
+          "field": "水产系",
+          "start": null,
+          "end": "1985",
+          "degree_awarded": true,
+          "degree_awarded_date": "1985",
+          "degree_awarding_institution": "山东海洋学院",
+          "degree_award_source_url": "https://rsc.ouc.edu.cn/2015/1209/c1066a40140/page.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "历史院校名称按当时学段记载；仅明确授位才标为已获学位。 中国海洋大学的同一学校历史名称，按现有39校分类；非当时已有985称号。"
+        },
+        {
+          "source_id": "ouc-song-weibo-s0",
+          "source_url": "https://rsc.ouc.edu.cn/2015/1209/c1066a40140/page.htm",
+          "event_id": "ouc-song-weibo-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "波恩大学",
+          "field": "生物学",
+          "start": null,
+          "end": "1989-01",
+          "degree_awarded": true,
+          "degree_awarded_date": "1989-01",
+          "degree_awarding_institution": "波恩大学",
+          "degree_award_source_url": "https://rsc.ouc.edu.cn/2015/1209/c1066a40140/page.htm",
+          "country": "德国",
+          "region": "overseas",
+          "source_region": "德国",
+          "continent": "欧洲",
+          "continent_code": "europe",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "历史院校名称按当时学段记载；仅明确授位才标为已获学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "ouc-song-weibo-s0",
+          "source_url": "https://rsc.ouc.edu.cn/2015/1209/c1066a40140/page.htm",
+          "title": "任教",
+          "institution": "中国海洋大学",
+          "start": "1989",
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料记载；未披露的起止不推断。"
+        },
+        {
+          "source_id": "ouc-song-weibo-s0",
+          "source_url": "https://rsc.ouc.edu.cn/2015/1209/c1066a40140/page.htm",
+          "title": "研究所所长",
+          "institution": "中国海洋大学",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料记载；未披露的起止不推断。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "ouc-song-weibo-s0",
+          "url": "https://rsc.ouc.edu.cn/2015/1209/c1066a40140/page.htm",
+          "title": "人事处：宋微波院士",
+          "note": "授位、任教、所长和荣誉。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "ouc-song-weibo-s1",
+          "url": "https://www.casad.cas.cn/ysxx2022/ysmd/smkx/201512/t20151224_4502214.html",
+          "title": "中国科学院院士：宋微波",
+          "note": "本科1982，硕士1985，博士1989。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "ouc-song-weibo-s2",
+          "url": "https://news.ouc.edu.cn/2007/0911/c425a101802/page.htm",
+          "title": "校方报道",
+          "note": "1994杰青、长江特聘。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "ouc-song-weibo-s3",
+          "url": "https://iemb.ouc.edu.cn/gywwww/list.htm",
+          "title": "研究所简介",
+          "note": "独立二级单位及现有成员。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未明确授位、导师及任期留空，不推断。"
+      ],
+      "research_interests": [
+        "原生动物学",
+        "纤毛虫系统演化"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "ouc-song-weibo-s1",
+          "source_url": "https://www.casad.cas.cn/ysxx2022/ysmd/smkx/201512/t20151224_4502214.html",
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2015",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        },
+        {
+          "source_id": "ouc-song-weibo-s2",
+          "source_url": "https://news.ouc.edu.cn/2007/0911/c425a101802/page.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": "1994",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        },
+        {
+          "source_id": "ouc-song-weibo-s2",
+          "source_url": "https://news.ouc.edu.cn/2007/0911/c425a101802/page.htm",
+          "kind": "changjiang",
+          "label": "长江学者特聘教授",
+          "year": null,
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方荣誉名录与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-ouc-20261227-honors"
+    },
+    {
+      "person_id": "ouc-mai-kangsen",
+      "name": "麦康森",
+      "school_id": "ouc",
+      "department_id": "ouc-fisheries",
+      "organization_id": "ouc-fisheries",
+      "department": "水产学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://rsc.ouc.edu.cn/2013/1226/c1066a13964/page.htm",
+      "listed_role": "教授、博士生导师",
+      "listed_title": "教授、博士生导师",
+      "education": [
+        {
+          "source_id": "ouc-mai-kangsen-s0",
+          "source_url": "https://rsc.ouc.edu.cn/2013/1226/c1066a13964/page.htm",
+          "event_id": "ouc-mai-kangsen-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "山东海洋学院",
+          "field": "水产系",
+          "start": "1978",
+          "end": "1982",
+          "degree_awarded": true,
+          "degree_awarded_date": "1982",
+          "degree_awarding_institution": "山东海洋学院",
+          "degree_award_source_url": "https://rsc.ouc.edu.cn/2013/1226/c1066a13964/page.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "历史院校名称按当时学段记载；仅明确授位才标为已获学位。 中国海洋大学的同一学校历史名称，按现有39校分类；非当时已有985称号。"
+        },
+        {
+          "source_id": "ouc-mai-kangsen-s0",
+          "source_url": "https://rsc.ouc.edu.cn/2013/1226/c1066a13964/page.htm",
+          "event_id": "ouc-mai-kangsen-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "山东海洋学院",
+          "field": "水产系",
+          "start": null,
+          "end": "1985",
+          "degree_awarded": true,
+          "degree_awarded_date": "1985",
+          "degree_awarding_institution": "山东海洋学院",
+          "degree_award_source_url": "https://rsc.ouc.edu.cn/2013/1226/c1066a13964/page.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "历史院校名称按当时学段记载；仅明确授位才标为已获学位。 中国海洋大学的同一学校历史名称，按现有39校分类；非当时已有985称号。"
+        },
+        {
+          "source_id": "ouc-mai-kangsen-s0",
+          "source_url": "https://rsc.ouc.edu.cn/2013/1226/c1066a13964/page.htm",
+          "event_id": "ouc-mai-kangsen-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "爱尔兰国立大学",
+          "field": null,
+          "start": null,
+          "end": "1995",
+          "degree_awarded": true,
+          "degree_awarded_date": "1995",
+          "degree_awarding_institution": "爱尔兰国立大学",
+          "degree_award_source_url": "https://rsc.ouc.edu.cn/2013/1226/c1066a13964/page.htm",
+          "country": "爱尔兰",
+          "region": "overseas",
+          "source_region": "爱尔兰",
+          "continent": "欧洲",
+          "continent_code": "europe",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "历史院校名称按当时学段记载；仅明确授位才标为已获学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "ouc-mai-kangsen-s2",
+          "source_url": "https://scxy.ouc.edu.cn/lanf/2020/1113/c18900a306507/page.htm",
+          "title": "教授",
+          "institution": "中国海洋大学",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料记载；未披露的起止不推断。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "ouc-mai-kangsen-s0",
+          "url": "https://rsc.ouc.edu.cn/2013/1226/c1066a13964/page.htm",
+          "title": "人事处：麦康森院士",
+          "note": "学士硕士博士、曾任院长副校长。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "ouc-mai-kangsen-s1",
+          "url": "https://www.cae.cn/cae/html/main/colys/56836010.html",
+          "title": "中国工程院院士：麦康森",
+          "note": "2009院士、1995博士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "ouc-mai-kangsen-s2",
+          "url": "https://scxy.ouc.edu.cn/lanf/2020/1113/c18900a306507/page.htm",
+          "title": "水产学院：麦康森",
+          "note": "教授、博士生导师、研究方向。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "ouc-mai-kangsen-s3",
+          "url": "https://news.ouc.edu.cn/2010/0329/c297a79089/page.htm",
+          "title": "校方转载职业报道",
+          "note": "长江特聘与杰青荣誉。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未明确授位、导师及任期留空，不推断。"
+      ],
+      "research_interests": [
+        "水产动物营养",
+        "饲料学"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "ouc-mai-kangsen-s1",
+          "source_url": "https://www.cae.cn/cae/html/main/colys/56836010.html",
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2009",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        },
+        {
+          "source_id": "ouc-mai-kangsen-s3",
+          "source_url": "https://news.ouc.edu.cn/2010/0329/c297a79089/page.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": null,
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        },
+        {
+          "source_id": "ouc-mai-kangsen-s3",
+          "source_url": "https://news.ouc.edu.cn/2010/0329/c297a79089/page.htm",
+          "kind": "changjiang",
+          "label": "长江学者特聘教授",
+          "year": null,
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方荣誉名录与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-ouc-20261227-honors"
+    },
+    {
+      "person_id": "ouc-li-huajun",
+      "name": "李华军",
+      "school_id": "ouc",
+      "department_id": "ouc-engineering",
+      "organization_id": "ouc-engineering",
+      "department": "工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://rsc.ouc.edu.cn/2017/1127/c1066a102868/page.htm",
+      "listed_role": "教授、原副校长",
+      "listed_title": "教授、原副校长",
+      "education": [
+        {
+          "source_id": "ouc-li-huajun-s3",
+          "source_url": "https://news.ouc.edu.cn/2017/1127/c91a55912/page.htm",
+          "event_id": "ouc-li-huajun-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": "本科",
+          "institution": "山东工学院",
+          "field": "动力机械",
+          "start": "1978-10",
+          "end": "1982-07",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.sdu.edu.cn/info/1009/1197.htm",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "历史院校名称按当时学段记载；仅明确授位才标为已获学位。 独立院校后并入山东大学，不追认985。"
+        },
+        {
+          "source_id": "ouc-li-huajun-s1",
+          "source_url": "https://coe.ouc.edu.cn/kloe/11800/list.psp",
+          "event_id": "ouc-li-huajun-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "大连理工大学",
+          "field": "船舶工程",
+          "start": "1983-08",
+          "end": "1986-07",
+          "degree_awarded": true,
+          "degree_awarded_date": "1986-07",
+          "degree_awarding_institution": "大连理工大学",
+          "degree_award_source_url": "https://coe.ouc.edu.cn/kloe/11800/list.psp",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "历史院校名称按当时学段记载；仅明确授位才标为已获学位。"
+        },
+        {
+          "source_id": "ouc-li-huajun-s1",
+          "source_url": "https://coe.ouc.edu.cn/kloe/11800/list.psp",
+          "event_id": "ouc-li-huajun-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "京都大学",
+          "field": "海岸海洋工程",
+          "start": "1997",
+          "end": "2001-03",
+          "degree_awarded": true,
+          "degree_awarded_date": "2001-03",
+          "degree_awarding_institution": "京都大学",
+          "degree_award_source_url": "https://coe.ouc.edu.cn/kloe/11800/list.psp",
+          "country": "日本",
+          "region": "overseas",
+          "source_region": "日本",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "历史院校名称按当时学段记载；仅明确授位才标为已获学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "ouc-li-huajun-s0",
+          "source_url": "https://rsc.ouc.edu.cn/2017/1127/c1066a102868/page.htm",
+          "title": "副教授",
+          "institution": "中国海洋大学",
+          "start": "1992-08",
+          "end": "1995-12",
+          "status": "historical_source_reported",
+          "note": "官方资料记载；未披露的起止不推断。"
+        },
+        {
+          "source_id": "ouc-li-huajun-s0",
+          "source_url": "https://rsc.ouc.edu.cn/2017/1127/c1066a102868/page.htm",
+          "title": "教授",
+          "institution": "中国海洋大学",
+          "start": "1995-12",
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料记载；未披露的起止不推断。"
+        },
+        {
+          "source_id": "ouc-li-huajun-s0",
+          "source_url": "https://rsc.ouc.edu.cn/2017/1127/c1066a102868/page.htm",
+          "title": "副校长",
+          "institution": "中国海洋大学",
+          "start": "2009-12",
+          "end": "2022-03",
+          "status": "historical_source_reported",
+          "note": "官方资料记载；未披露的起止不推断。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "ouc-li-huajun-s0",
+          "url": "https://rsc.ouc.edu.cn/2017/1127/c1066a102868/page.htm",
+          "title": "人事处：李华军院士",
+          "note": "任职和历史学段、2017院士、杰青。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "ouc-li-huajun-s1",
+          "url": "https://coe.ouc.edu.cn/kloe/11800/list.psp",
+          "title": "工程学院两院院士",
+          "note": "硕士和博士授位，科研方向；博士入学月份与人事处不同，不采用。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "ouc-li-huajun-s2",
+          "url": "https://news.ouc.edu.cn/2006/0410/c425a102204/page.htm",
+          "title": "学校报道：长江学者特聘教授",
+          "note": "2005年度受聘。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "ouc-li-huajun-s3",
+          "url": "https://news.ouc.edu.cn/2017/1127/c91a55912/page.htm",
+          "title": "院士当选公告",
+          "note": "历史本科校名山东工学院。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "ouc-li-huajun-s4",
+          "url": "https://www.sdu.edu.cn/info/1009/1197.htm",
+          "title": "山东大学历史沿革",
+          "note": "原山东工业大学2000年合并组建新山东大学，不追认其独立时期985身份。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未明确授位、导师及任期留空，不推断。"
+      ],
+      "research_interests": [
+        "海洋工程结构",
+        "水动力学"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "ouc-li-huajun-s0",
+          "source_url": "https://rsc.ouc.edu.cn/2017/1127/c1066a102868/page.htm",
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2017",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        },
+        {
+          "source_id": "ouc-li-huajun-s0",
+          "source_url": "https://rsc.ouc.edu.cn/2017/1127/c1066a102868/page.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": null,
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        },
+        {
+          "source_id": "ouc-li-huajun-s2",
+          "source_url": "https://news.ouc.edu.cn/2006/0410/c425a102204/page.htm",
+          "kind": "changjiang",
+          "label": "长江学者特聘教授",
+          "year": "2005",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方荣誉名录与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-ouc-20261227-honors"
+    },
+    {
+      "person_id": "ouc-bao-zhenmin",
+      "name": "包振民",
+      "school_id": "ouc",
+      "department_id": "ouc-marine-life",
+      "organization_id": "ouc-marine-life",
+      "department": "海洋生命学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://rsc.ouc.edu.cn/2017/1127/c1066a102869/page.htm",
+      "listed_role": "教授、原院长",
+      "listed_title": "教授、原院长",
+      "education": [
+        {
+          "source_id": "ouc-bao-zhenmin-s0",
+          "source_url": "https://rsc.ouc.edu.cn/2017/1127/c1066a102869/page.htm",
+          "event_id": "ouc-bao-zhenmin-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": "本科",
+          "institution": "山东海洋学院",
+          "field": "海洋生物学",
+          "start": "1978-09",
+          "end": "1982-07",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "历史院校名称按当时学段记载；仅明确授位才标为已获学位。 中国海洋大学的同一学校历史名称，按现有39校分类；非当时已有985称号。"
+        },
+        {
+          "source_id": "ouc-bao-zhenmin-s0",
+          "source_url": "https://rsc.ouc.edu.cn/2017/1127/c1066a102869/page.htm",
+          "event_id": "ouc-bao-zhenmin-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "青岛海洋大学",
+          "field": "水产养殖学",
+          "start": "1993-09",
+          "end": "1997-07",
+          "degree_awarded": true,
+          "degree_awarded_date": "1997-07",
+          "degree_awarding_institution": "青岛海洋大学",
+          "degree_award_source_url": "https://rsc.ouc.edu.cn/2017/1127/c1066a102869/page.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "历史院校名称按当时学段记载；仅明确授位才标为已获学位。 中国海洋大学的同一学校历史名称，按现有39校分类；非当时已有985称号。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "ouc-bao-zhenmin-s0",
+          "source_url": "https://rsc.ouc.edu.cn/2017/1127/c1066a102869/page.htm",
+          "title": "留校任教",
+          "institution": "中国海洋大学",
+          "start": "1982-08",
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料记载；未披露的起止不推断。"
+        },
+        {
+          "source_id": "ouc-bao-zhenmin-s0",
+          "source_url": "https://rsc.ouc.edu.cn/2017/1127/c1066a102869/page.htm",
+          "title": "教授",
+          "institution": "中国海洋大学",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料记载；未披露的起止不推断。"
+        },
+        {
+          "source_id": "ouc-bao-zhenmin-s0",
+          "source_url": "https://rsc.ouc.edu.cn/2017/1127/c1066a102869/page.htm",
+          "title": "海洋生命学院院长",
+          "institution": "中国海洋大学",
+          "start": "2011-07",
+          "end": "2022-01",
+          "status": "historical_source_reported",
+          "note": "官方资料记载；未披露的起止不推断。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "ouc-bao-zhenmin-s0",
+          "url": "https://rsc.ouc.edu.cn/2017/1127/c1066a102869/page.htm",
+          "title": "人事处：包振民院士",
+          "note": "学段、任教、2011–2022院长、院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "ouc-bao-zhenmin-s1",
+          "url": "https://www.cae.cn/cae/sites/main/jump.jsp?columnid1=0&oid=20171127173525130803427",
+          "title": "中国工程院院士：包振民",
+          "note": "2017院士及博士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "ouc-bao-zhenmin-s2",
+          "url": "https://cmls.ouc.edu.cn/2023/0910/c13673a441182/page.htm",
+          "title": "海洋生命学院：包振民",
+          "note": "院系职业资料；院长头衔以更新人事处履历为准。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未明确授位、导师及任期留空，不推断。"
+      ],
+      "research_interests": [
+        "贝类遗传育种",
+        "基因组学"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "ouc-bao-zhenmin-s1",
+          "source_url": "https://www.cae.cn/cae/sites/main/jump.jsp?columnid1=0&oid=20171127173525130803427",
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2017",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方荣誉名录与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-ouc-20261227-honors"
+    },
+    {
+      "person_id": "ouc-xue-changhu",
+      "name": "薛长湖",
+      "school_id": "ouc",
+      "department_id": "ouc-food-science",
+      "organization_id": "ouc-food-science",
+      "department": "食品科学与工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://rsc.ouc.edu.cn/2023/1125/c1066a448526/page.htm",
+      "listed_role": "教授、原院长",
+      "listed_title": "教授、原院长",
+      "education": [
+        {
+          "source_id": "ouc-xue-changhu-s0",
+          "source_url": "https://rsc.ouc.edu.cn/2023/1125/c1066a448526/page.htm",
+          "event_id": "ouc-xue-changhu-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": "本科",
+          "institution": "山东海洋学院",
+          "field": "水产品加工",
+          "start": "1980-09",
+          "end": "1984-07",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "历史院校名称按当时学段记载；仅明确授位才标为已获学位。 中国海洋大学的同一学校历史名称，按现有39校分类；非当时已有985称号。"
+        },
+        {
+          "source_id": "ouc-xue-changhu-s0",
+          "source_url": "https://rsc.ouc.edu.cn/2023/1125/c1066a448526/page.htm",
+          "event_id": "ouc-xue-changhu-edu-2",
+          "event_kind": "degree_study",
+          "degree": "硕士",
+          "institution": "山东海洋学院",
+          "field": "水产品加工与贮藏",
+          "start": "1984-09",
+          "end": "1987-07",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "历史院校名称按当时学段记载；仅明确授位才标为已获学位。 中国海洋大学的同一学校历史名称，按现有39校分类；非当时已有985称号。"
+        },
+        {
+          "source_id": "ouc-xue-changhu-s1",
+          "source_url": "https://www.cae.cn/cae/sites/main/jump.jsp?columnid1=0&oid=20231127173435261754318",
+          "event_id": "ouc-xue-changhu-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "青岛海洋大学",
+          "field": "水产品加工与贮藏",
+          "start": "1987-09",
+          "end": "1990",
+          "degree_awarded": true,
+          "degree_awarded_date": "1990",
+          "degree_awarding_institution": "青岛海洋大学",
+          "degree_award_source_url": "https://www.cae.cn/cae/sites/main/jump.jsp?columnid1=0&oid=20231127173435261754318",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "历史院校名称按当时学段记载；仅明确授位才标为已获学位。 中国海洋大学的同一学校历史名称，按现有39校分类；非当时已有985称号。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "ouc-xue-changhu-s0",
+          "source_url": "https://rsc.ouc.edu.cn/2023/1125/c1066a448526/page.htm",
+          "title": "留校任教",
+          "institution": "中国海洋大学",
+          "start": "1990-07",
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料记载；未披露的起止不推断。"
+        },
+        {
+          "source_id": "ouc-xue-changhu-s0",
+          "source_url": "https://rsc.ouc.edu.cn/2023/1125/c1066a448526/page.htm",
+          "title": "教授",
+          "institution": "中国海洋大学",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料记载；未披露的起止不推断。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "ouc-xue-changhu-s0",
+          "url": "https://rsc.ouc.edu.cn/2023/1125/c1066a448526/page.htm",
+          "title": "人事处：薛长湖院士",
+          "note": "学段、任教及曾任院长。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "ouc-xue-changhu-s1",
+          "url": "https://www.cae.cn/cae/sites/main/jump.jsp?columnid1=0&oid=20231127173435261754318",
+          "title": "中国工程院院士：薛长湖",
+          "note": "博士授位。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "ouc-xue-changhu-s2",
+          "url": "https://cfse.ouc.edu.cn/2023/1122/c4426a448335/page.htm",
+          "title": "食品学院：院士当选公告",
+          "note": "2023中国工程院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未明确授位、导师及任期留空，不推断。"
+      ],
+      "research_interests": [
+        "水产品加工",
+        "水生生物资源高效利用"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "ouc-xue-changhu-s2",
+          "source_url": "https://cfse.ouc.edu.cn/2023/1122/c4426a448335/page.htm",
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2023",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方荣誉名录与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-ouc-20261227-honors"
+    },
+    {
+      "person_id": "ouc-wang-houjie",
+      "name": "王厚杰",
+      "school_id": "ouc",
+      "department_id": "ouc-marine-geosciences",
+      "organization_id": "ouc-marine-geosciences",
+      "department": "海洋地球科学学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://geolab.ouc.edu.cn/2018/0921/c14459a211501/page.psp",
+      "listed_role": "教授、副校长",
+      "listed_title": "教授、副校长",
+      "education": [
+        {
+          "source_id": "ouc-wang-houjie-s0",
+          "source_url": "https://geolab.ouc.edu.cn/2018/0921/c14459a211501/page.psp",
+          "event_id": "ouc-wang-houjie-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "中国海洋大学",
+          "field": "港口及航道工程",
+          "start": null,
+          "end": "1996-07",
+          "degree_awarded": true,
+          "degree_awarded_date": "1996-07",
+          "degree_awarding_institution": "中国海洋大学",
+          "degree_award_source_url": "https://geolab.ouc.edu.cn/2018/0921/c14459a211501/page.psp",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "个人页以现校名记载学位；不推断当年证书用名。"
+        },
+        {
+          "source_id": "ouc-wang-houjie-s0",
+          "source_url": "https://geolab.ouc.edu.cn/2018/0921/c14459a211501/page.psp",
+          "event_id": "ouc-wang-houjie-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "中国海洋大学",
+          "field": "近海工程",
+          "start": null,
+          "end": "1999-07",
+          "degree_awarded": true,
+          "degree_awarded_date": "1999-07",
+          "degree_awarding_institution": "中国海洋大学",
+          "degree_award_source_url": "https://geolab.ouc.edu.cn/2018/0921/c14459a211501/page.psp",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "个人页以现校名记载学位；不推断当年证书用名。"
+        },
+        {
+          "source_id": "ouc-wang-houjie-s0",
+          "source_url": "https://geolab.ouc.edu.cn/2018/0921/c14459a211501/page.psp",
+          "event_id": "ouc-wang-houjie-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "中国海洋大学",
+          "field": "海洋地质学",
+          "start": null,
+          "end": "2002-07",
+          "degree_awarded": true,
+          "degree_awarded_date": "2002-07",
+          "degree_awarding_institution": "中国海洋大学",
+          "degree_award_source_url": "https://geolab.ouc.edu.cn/2018/0921/c14459a211501/page.psp",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "个人页以现校名记载学位；不推断当年证书用名。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "ouc-wang-houjie-s0",
+          "source_url": "https://geolab.ouc.edu.cn/2018/0921/c14459a211501/page.psp",
+          "title": "讲师",
+          "institution": "中国海洋大学",
+          "start": "2002-07",
+          "end": "2005-12",
+          "status": "historical_source_reported",
+          "note": "官方资料记载；未披露的起止不推断。"
+        },
+        {
+          "source_id": "ouc-wang-houjie-s0",
+          "source_url": "https://geolab.ouc.edu.cn/2018/0921/c14459a211501/page.psp",
+          "title": "副教授",
+          "institution": "中国海洋大学",
+          "start": "2006-01",
+          "end": "2010-12",
+          "status": "historical_source_reported",
+          "note": "官方资料记载；未披露的起止不推断。"
+        },
+        {
+          "source_id": "ouc-wang-houjie-s0",
+          "source_url": "https://geolab.ouc.edu.cn/2018/0921/c14459a211501/page.psp",
+          "title": "教授",
+          "institution": "中国海洋大学",
+          "start": "2011-01",
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料记载；未披露的起止不推断。"
+        },
+        {
+          "source_id": "ouc-wang-houjie-s1",
+          "source_url": "https://www.ouc.edu.cn/2024/0719/c31467a480292/page.htm",
+          "title": "副校长",
+          "institution": "中国海洋大学",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料记载；未披露的起止不推断。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "ouc-wang-houjie-s0",
+          "url": "https://geolab.ouc.edu.cn/2018/0921/c14459a211501/page.psp",
+          "title": "海洋地球科学实验室：王厚杰",
+          "note": "学士、硕士、博士及任职，2015杰青。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "ouc-wang-houjie-s1",
+          "url": "https://www.ouc.edu.cn/2024/0719/c31467a480292/page.htm",
+          "title": "现任领导：王厚杰",
+          "note": "副校长；不沿用历史院长为现任。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未明确授位、导师及任期留空，不推断。"
+      ],
+      "research_interests": [
+        "海洋沉积动力学",
+        "海岸带陆海相互作用"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "ouc-wang-houjie-s0",
+          "source_url": "https://geolab.ouc.edu.cn/2018/0921/c14459a211501/page.psp",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": "2015",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方荣誉名录与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-ouc-20261227-honors"
+    }
+  ],
+  "revisions": []
+}
