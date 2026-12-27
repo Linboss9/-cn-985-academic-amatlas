@@ -1,0 +1,606 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-zju-20261226-physics-academicians4",
+  "school_id": "zju",
+  "retrieved_at": "2026-12-26",
+  "base_commit": "20a6e38cef90fdbf70082c129cb7560fb0b9cc82",
+  "selection": "浙江大学物理学院（zju-physics）中科院院士批量发现：新增4位核实档案（朱诗尧、林海青、常凯、罗民兴）；候选待核3位（唐孝威、欧阳颀[跨校协调]、贺贤土）。",
+  "metrics": {
+    "minutes": 15,
+    "discovered": 7,
+    "reviewed": 4,
+    "pending": 3
+  },
+  "org_units": [
+    {
+      "id": "zju-physics",
+      "name": "物理学院",
+      "type": "school",
+      "school_id": "zju",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://physics.zju.edu.cn/ysjs/list.htm"
+    }
+  ],
+  "people": [
+    {
+      "person_id": "zju-zhushiyao",
+      "name": "朱诗尧",
+      "school_id": "zju",
+      "department_id": "zju-physics",
+      "organization_id": "zju-physics",
+      "department": "物理学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "http://talent.zju.edu.cn/2023/0112/c72922a2709132/page.htm",
+      "listed_role": "教授、博士生导师、中国科学院院士",
+      "listed_title": "教授、博士生导师",
+      "education": [
+        {
+          "source_id": "zju-zhushiyao-talent",
+          "source_url": "http://talent.zju.edu.cn/2023/0112/c72922a2709132/page.htm",
+          "event_id": "zju-zhushiyao-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "华东师范大学",
+          "field": "物理系",
+          "start": null,
+          "end": "1968",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按原学校所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1968年毕业于华东师范大学物理系（1981年学位条例实施前，仅确认毕业，不推断授位）。"
+        },
+        {
+          "source_id": "zju-zhushiyao-talent",
+          "source_url": "http://talent.zju.edu.cn/2023/0112/c72922a2709132/page.htm",
+          "event_id": "zju-zhushiyao-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "山西大学",
+          "field": null,
+          "start": null,
+          "end": "1981",
+          "degree_awarded": true,
+          "degree_awarded_date": "1981",
+          "degree_awarding_institution": "山西大学",
+          "degree_award_source_url": "http://talent.zju.edu.cn/2023/0112/c72922a2709132/page.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类。",
+          "note": "1981年在山西大学获硕士学位（浙大人才办与CAS一致）。"
+        },
+        {
+          "source_id": "zju-zhushiyao-talent",
+          "source_url": "http://talent.zju.edu.cn/2023/0112/c72922a2709132/page.htm",
+          "event_id": "zju-zhushiyao-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "上海交通大学",
+          "field": null,
+          "start": null,
+          "end": "1986",
+          "degree_awarded": true,
+          "degree_awarded_date": "1986",
+          "degree_awarding_institution": "上海交通大学",
+          "degree_award_source_url": "http://talent.zju.edu.cn/2023/0112/c72922a2709132/page.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1986年在上海交通大学获博士学位（浙大人才办与CAS一致）。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "zju-zhushiyao-talent",
+          "source_url": "http://talent.zju.edu.cn/2023/0112/c72922a2709132/page.htm",
+          "institution": "浙江大学物理学院",
+          "title": "教授、博士生导师",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "浙江大学人才工作办公室页面及物理学院院士名录列示。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "academic_honors": [
+        {
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2015",
+          "source_id": "zju-zhushiyao-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201512/t20151224_4502085.html",
+          "verification_status": "verified_award"
+        }
+      ],
+      "research_interests": [
+        "量子光学",
+        "激光物理",
+        "光与物质相互作用"
+      ],
+      "sources": [
+        {
+          "id": "zju-zhushiyao-talent",
+          "url": "http://talent.zju.edu.cn/2023/0112/c72922a2709132/page.htm",
+          "title": "朱诗尧 - 浙江大学人才工作办公室",
+          "note": "浙江大学物理学院教授、博导；1968年毕业于华东师范大学物理系，1981年山西大学硕士，1986年上海交通大学博士，2015年中科院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "zju-zhushiyao-cas",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201512/t20151224_4502085.html",
+          "title": "朱诗尧 - 中国科学院学部与院士",
+          "note": "量子光学专家；1968年毕业于华东师范大学物理系，1981年山西大学硕士，1986年上海交通大学博士，2015年当选中国科学院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "1968年本科毕业早于1981年学位条例实施，degree_awarded 置空。",
+        "导师与代表性论文待后续官方来源补齐。"
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分职业档案（已核官方来源）",
+      "detail_count_eligible": true,
+      "fields_complete": false,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-zju-20261226-physics-academicians4"
+    },
+    {
+      "person_id": "zju-linhaiqing",
+      "name": "林海青",
+      "school_id": "zju",
+      "department_id": "zju-physics",
+      "organization_id": "zju-physics",
+      "department": "物理学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www.zju.edu.cn/2022/0621/c32708a2595862/pagem.htm",
+      "listed_role": "教授、物理学院院长、中国科学院院士",
+      "listed_title": "教授、博士生导师",
+      "education": [
+        {
+          "source_id": "zju-linhaiqing-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201911/t20191121_4724650.html",
+          "event_id": "zju-linhaiqing-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "中国科学技术大学",
+          "field": "物理系",
+          "start": null,
+          "end": "1981",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按原学校所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1981年毕业于中国科学技术大学物理系（官方原文仅述毕业，未明言学士授位，故置空）。"
+        },
+        {
+          "source_id": "zju-linhaiqing-zju",
+          "source_url": "https://www.zju.edu.cn/2022/0621/c32708a2595862/pagem.htm",
+          "event_id": "zju-linhaiqing-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "Iowa State University",
+          "field": "理学",
+          "start": null,
+          "end": "1983",
+          "degree_awarded": true,
+          "degree_awarded_date": "1983",
+          "degree_awarding_institution": "Iowa State University",
+          "degree_award_source_url": "https://www.zju.edu.cn/2022/0621/c32708a2595862/pagem.htm",
+          "country": "美国",
+          "region": "overseas",
+          "source_region": "海外",
+          "continent": "北美洲",
+          "continent_code": "north_america",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类。",
+          "note": "1983年获得美国爱荷华州立大学理学硕士学位。"
+        },
+        {
+          "source_id": "zju-linhaiqing-zju",
+          "source_url": "https://www.zju.edu.cn/2022/0621/c32708a2595862/pagem.htm",
+          "event_id": "zju-linhaiqing-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "University of California, San Diego",
+          "field": "物理学",
+          "start": null,
+          "end": "1987",
+          "degree_awarded": true,
+          "degree_awarded_date": "1987",
+          "degree_awarding_institution": "University of California, San Diego",
+          "degree_award_source_url": "https://www.zju.edu.cn/2022/0621/c32708a2595862/pagem.htm",
+          "country": "美国",
+          "region": "overseas",
+          "source_region": "海外",
+          "continent": "北美洲",
+          "continent_code": "north_america",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类。",
+          "note": "1987年获得美国加州大学圣地亚哥分校物理学博士学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "zju-linhaiqing-ias",
+          "source_url": "https://physics.zju.edu.cn/iasz/",
+          "institution": "浙江大学物理学院",
+          "title": "教授、博士生导师、物理学院院长",
+          "start": "2022",
+          "end": null,
+          "status": "source_reported",
+          "note": "2022年出任浙江大学物理学院院长（2025-04 物理高等研究院主页在列确认）。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "academic_honors": [
+        {
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2019",
+          "source_id": "zju-linhaiqing-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201911/t20191121_4724650.html",
+          "verification_status": "verified_award"
+        }
+      ],
+      "research_interests": [
+        "计算凝聚态物理",
+        "凝聚态物性理论",
+        "计算物理"
+      ],
+      "sources": [
+        {
+          "id": "zju-linhaiqing-zju",
+          "url": "https://www.zju.edu.cn/2022/0621/c32708a2595862/pagem.htm",
+          "title": "林海青 - 浙江大学",
+          "note": "1981年毕业于中国科学技术大学，1983年美国爱荷华州立大学理学硕士，1987年UCSD物理学博士，现任浙江大学物理学院院长，2019年中科院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "zju-linhaiqing-ias",
+          "url": "https://physics.zju.edu.cn/iasz/",
+          "title": "物理高等研究院 - 浙江大学物理学院",
+          "note": "2025-04更新：中国科学院院士，浙江大学物理学院院长、博士生导师；2003年获国家杰出青年科学基金（B类）资助（非A类，不计入nsfc_a）。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "zju-linhaiqing-cas",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201911/t20191121_4724650.html",
+          "title": "林海青 - 中国科学院学部与院士",
+          "note": "1981年毕业于中国科学技术大学物理系，1983年美国爱荷华州立大学硕士，2019年当选中国科学院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "1981年中科大本科仅表述“毕业”，degree_awarded 置空待直接授位来源。",
+        "2003年获国家杰出青年科学基金（B类，原海外青年学者合作研究基金），按规则不计入 nsfc_a。",
+        "导师与代表性论文待后续官方来源补齐。"
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分职业档案（已核官方来源）",
+      "detail_count_eligible": true,
+      "fields_complete": false,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-zju-20261226-physics-academicians4"
+    },
+    {
+      "person_id": "zju-changkai",
+      "name": "常凯",
+      "school_id": "zju",
+      "department_id": "zju-physics",
+      "organization_id": "zju-physics",
+      "department": "物理学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www.zju.edu.cn/2024/0104/c32708a2855638/pagem.htm",
+      "listed_role": "讲席教授、博士生导师、中国科学院院士",
+      "listed_title": "讲席教授、博士生导师",
+      "education": [
+        {
+          "source_id": "zju-changkai-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201911/t20191121_4724647.html",
+          "event_id": "zju-changkai-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "阜阳师范学院",
+          "field": "物理系",
+          "start": null,
+          "end": "1984",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按原学校所在地分类。",
+          "note": "1984年毕业于阜阳师范学院物理系（CAS原文仅述毕业，未明言学士授位，故置空）。"
+        },
+        {
+          "source_id": "zju-changkai-zju",
+          "source_url": "https://www.zju.edu.cn/2024/0104/c32708a2855638/pagem.htm",
+          "event_id": "zju-changkai-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "北京师范大学",
+          "field": "凝聚态物理",
+          "start": null,
+          "end": "1987",
+          "degree_awarded": true,
+          "degree_awarded_date": "1987",
+          "degree_awarding_institution": "北京师范大学",
+          "degree_award_source_url": "https://www.zju.edu.cn/2024/0104/c32708a2855638/pagem.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1987年获北京师范大学凝聚态物理专业硕士学位（浙大与CAS一致）。"
+        },
+        {
+          "source_id": "zju-changkai-zju",
+          "source_url": "https://www.zju.edu.cn/2024/0104/c32708a2855638/pagem.htm",
+          "event_id": "zju-changkai-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "北京师范大学",
+          "field": "凝聚态物理",
+          "start": null,
+          "end": "1996",
+          "degree_awarded": true,
+          "degree_awarded_date": "1996",
+          "degree_awarding_institution": "北京师范大学",
+          "degree_award_source_url": "https://www.zju.edu.cn/2024/0104/c32708a2855638/pagem.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1996年获北京师范大学凝聚态物理专业博士学位（浙大与CAS一致）。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "zju-changkai-zju",
+          "source_url": "https://www.zju.edu.cn/2024/0104/c32708a2855638/pagem.htm",
+          "institution": "浙江大学物理学院",
+          "title": "讲席教授、博士生导师",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "浙江大学官网（2024-01）与物理学院院士名录列示。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "academic_honors": [
+        {
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2019",
+          "source_id": "zju-changkai-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201911/t20191121_4724647.html",
+          "verification_status": "verified_award"
+        },
+        {
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": "2005",
+          "source_id": "zju-changkai-zju",
+          "source_url": "https://www.zju.edu.cn/2024/0104/c32708a2855638/pagem.htm",
+          "verification_status": "verified_award"
+        }
+      ],
+      "research_interests": [
+        "凝聚态物理",
+        "半导体物理",
+        "自旋电子学"
+      ],
+      "sources": [
+        {
+          "id": "zju-changkai-zju",
+          "url": "https://www.zju.edu.cn/2024/0104/c32708a2855638/pagem.htm",
+          "title": "常凯 - 浙江大学",
+          "note": "浙江大学物理学院讲席教授、博导；1987/1996年北师大硕士/博士；2005年杰青；2019年中科院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "zju-changkai-cas",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201911/t20191121_4724647.html",
+          "title": "常凯 - 中国科学院学部与院士",
+          "note": "1984年毕业于阜阳师范学院物理系，1987/1996年北师大硕士/博士，2019年当选中国科学院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "1984年本科仅表述“毕业”，degree_awarded 置空待直接授位来源。",
+        "导师与代表性论文待后续官方来源补齐。"
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分职业档案（已核官方来源）",
+      "detail_count_eligible": true,
+      "fields_complete": false,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-zju-20261226-physics-academicians4"
+    },
+    {
+      "person_id": "zju-luominxing",
+      "name": "罗民兴",
+      "school_id": "zju",
+      "department_id": "zju-physics",
+      "organization_id": "zju-physics",
+      "department": "物理学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "http://ac.zju.edu.cn/2016/0728/c26278a785234/page.htm",
+      "listed_role": "教授、中国科学院院士",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "zju-luominxing-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201512/t20151224_4502108.html",
+          "event_id": "zju-luominxing-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "浙江大学",
+          "field": "物理系",
+          "start": null,
+          "end": "1983",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按原学校所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1983年毕业于浙江大学物理系（官方原文仅述毕业，未明言学士授位，故置空）。"
+        },
+        {
+          "source_id": "zju-luominxing-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201512/t20151224_4502108.html",
+          "event_id": "zju-luominxing-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "University of Pennsylvania",
+          "field": "理论物理",
+          "start": null,
+          "end": "1990",
+          "degree_awarded": true,
+          "degree_awarded_date": "1990",
+          "degree_awarding_institution": "University of Pennsylvania",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201512/t20151224_4502108.html",
+          "country": "美国",
+          "region": "overseas",
+          "source_region": "海外",
+          "continent": "北美洲",
+          "continent_code": "north_america",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类。",
+          "note": "1990年于美国宾夕法尼亚大学获博士学位（浙大学术委员会与CAS一致）。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "zju-luominxing-zjuac",
+          "source_url": "http://ac.zju.edu.cn/2016/0728/c26278a785234/page.htm",
+          "institution": "浙江大学物理学院",
+          "title": "教授",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "浙江大学学术委员会页面列示；2015年当选院士时为浙江大学物理学系教授。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "academic_honors": [
+        {
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2015",
+          "source_id": "zju-luominxing-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201512/t20151224_4502108.html",
+          "verification_status": "verified_award"
+        }
+      ],
+      "research_interests": [
+        "量子场论",
+        "基本粒子物理理论",
+        "理论物理"
+      ],
+      "sources": [
+        {
+          "id": "zju-luominxing-zjuac",
+          "url": "http://ac.zju.edu.cn/2016/0728/c26278a785234/page.htm",
+          "title": "罗民兴 - 浙江大学学术委员会",
+          "note": "1983年毕业于浙江大学物理系，1990年在美国宾夕法尼亚大学获博士学位。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "zju-luominxing-cas",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201512/t20151224_4502108.html",
+          "title": "罗民兴 - 中国科学院学部与院士",
+          "note": "1983年毕业于浙江大学物理系，1990年宾夕法尼亚大学博士，2015年当选中国科学院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "1983年浙大本科仅表述“毕业”，degree_awarded 置空待直接授位来源。",
+        "导师与代表性论文待后续官方来源补齐。"
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分职业档案（已核官方来源）",
+      "detail_count_eligible": true,
+      "fields_complete": false,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-zju-20261226-physics-academicians4"
+    }
+  ],
+  "revisions": []
+}

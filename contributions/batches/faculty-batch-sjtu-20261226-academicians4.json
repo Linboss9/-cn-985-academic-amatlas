@@ -1,0 +1,601 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-sjtu-20261226-academicians4",
+  "school_id": "sjtu",
+  "retrieved_at": "2026-12-26",
+  "base_commit": "899a3e40c17fa0ce4e13e8982d17e91742848e57",
+  "selection": "上海交通大学2021年新当选两院院士批量发现：物理与天文学院（sjtu-physics）及医学院（sjtu-med）共4位（贾金锋、范先群、贾伟平、弗朗克·维尔切克）；候选待核2位（宁光、陈国强）。",
+  "metrics": {
+    "minutes": 15,
+    "discovered": 6,
+    "reviewed": 4,
+    "pending": 2
+  },
+  "org_units": [
+    {
+      "id": "sjtu-physics",
+      "name": "物理与天文学院",
+      "type": "school",
+      "school_id": "sjtu",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://www.physics.sjtu.edu.cn/jsml/jingyipeng.html"
+    },
+    {
+      "id": "sjtu-med",
+      "name": "医学院",
+      "type": "school",
+      "school_id": "sjtu",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://news.sjtu.edu.cn/jdyw/20211118/162789.html"
+    }
+  ],
+  "people": [
+    {
+      "person_id": "sjtu-jiajinfeng",
+      "name": "贾金锋",
+      "school_id": "sjtu",
+      "department_id": "sjtu-physics",
+      "organization_id": "sjtu-physics",
+      "department": "物理与天文学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www.physics.sjtu.edu.cn/jsml/jiajinfeng.html",
+      "listed_role": "讲席教授、中国科学院院士",
+      "listed_title": "讲席教授",
+      "education": [
+        {
+          "source_id": "sjtu-jiajinfeng-news",
+          "source_url": "https://news.sjtu.edu.cn/jdyw/20211118/162789.html",
+          "event_id": "sjtu-jiajinfeng-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "北京大学",
+          "field": "物理系",
+          "start": null,
+          "end": "1987",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按原学校所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1987年本科毕业于北京大学物理系（2021新闻仅述毕业，未明言学士授位，故置空；2023CAS论坛提及北大理学学士待补直接授位源）。"
+        },
+        {
+          "source_id": "sjtu-jiajinfeng-news",
+          "source_url": "https://news.sjtu.edu.cn/jdyw/20211118/162789.html",
+          "event_id": "sjtu-jiajinfeng-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "北京大学",
+          "field": "物理系",
+          "start": null,
+          "end": "1992",
+          "degree_awarded": true,
+          "degree_awarded_date": "1992",
+          "degree_awarding_institution": "北京大学",
+          "degree_award_source_url": "https://news.sjtu.edu.cn/jdyw/20211118/162789.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1992年获得北京大学物理系博士学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "sjtu-jiajinfeng-dir",
+          "source_url": "https://www.physics.sjtu.edu.cn/jsml/jiajinfeng.html",
+          "institution": "上海交通大学物理与天文学院",
+          "title": "讲席教授",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "上海交通大学物理与天文学院师资名录在列。"
+        },
+        {
+          "source_id": "sjtu-jiajinfeng-news",
+          "source_url": "https://news.sjtu.edu.cn/jdyw/20211118/162789.html",
+          "institution": "上海交通大学物理与天文学院",
+          "title": "副院长、凝聚态研究所所长",
+          "start": null,
+          "end": null,
+          "status": "historical_or_unconfirmed_current",
+          "note": "2021-11新闻所载行政职务；2023CAS论坛另载南方科技大学代理副校长兼聘，现任状态待最新名录核实。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "academic_honors": [
+        {
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2021",
+          "source_id": "sjtu-jiajinfeng-news",
+          "source_url": "https://news.sjtu.edu.cn/jdyw/20211118/162789.html",
+          "verification_status": "verified_award"
+        },
+        {
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金",
+          "year": "2003",
+          "source_id": "sjtu-jiajinfeng-dir",
+          "source_url": "https://www.physics.sjtu.edu.cn/jsml/jiajinfeng.html",
+          "verification_status": "verified_award"
+        },
+        {
+          "kind": "changjiang",
+          "label": "长江学者特聘教授",
+          "year": "2009",
+          "source_id": "sjtu-jiajinfeng-news",
+          "source_url": "https://news.sjtu.edu.cn/jdyw/20211118/162789.html",
+          "verification_status": "verified_award"
+        }
+      ],
+      "research_interests": [
+        "凝聚态实验",
+        "量子材料设计生长",
+        "拓扑超导量子计算"
+      ],
+      "sources": [
+        {
+          "id": "sjtu-jiajinfeng-dir",
+          "url": "https://www.physics.sjtu.edu.cn/jsml/jiajinfeng.html",
+          "title": "贾金锋 - 上海交通大学物理与天文学院",
+          "note": "凝聚态物理研究所教授；2003国家杰青、2021中国科学院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "sjtu-jiajinfeng-news",
+          "url": "https://news.sjtu.edu.cn/jdyw/20211118/162789.html",
+          "title": "中国科学院和中国工程院公布2021年院士增选名单，上海交大新增4位",
+          "note": "1987年北大物理系毕业，1992年北大物理系博士，2003杰青，2009长江学者特聘教授，2021中科院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "sjtu-jiajinfeng-cas",
+          "url": "http://academics.casad.cas.cn/xshd/kxyjsqylt/2023/d141c/202406/t20240619_5022029.html",
+          "title": "超导与界面 - 中国科学院学部学术引领",
+          "note": "交叉记载中科院院士、南方科技大学代理副校长/上海交通大学物理与天文学院副院长兼聘信息。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "1987年北大物理系本科degree_awarded暂置空，待补充直接授位依据。",
+        "2021新闻所载副院长/所长职务及与南方科技大学双聘现状已标 historical_or_unconfirmed_current。",
+        "导师与代表性论文待后续官方来源补齐。"
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分职业档案（已核官方来源）",
+      "detail_count_eligible": true,
+      "fields_complete": false,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-sjtu-20261226-academicians4"
+    },
+    {
+      "person_id": "sjtu-fanxianqun",
+      "name": "范先群",
+      "school_id": "sjtu",
+      "department_id": "sjtu-med",
+      "organization_id": "sjtu-med",
+      "department": "医学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://news.sjtu.edu.cn/jdyw/20211118/162789.html",
+      "listed_role": "讲席教授、主任医师、博士生导师、中国工程院院士",
+      "listed_title": "讲席教授、主任医师、博士生导师",
+      "education": [
+        {
+          "source_id": "sjtu-fanxianqun-news",
+          "source_url": "https://news.sjtu.edu.cn/jdyw/20211118/162789.html",
+          "event_id": "sjtu-fanxianqun-edu-1",
+          "event_kind": "degree",
+          "degree": "医学学士",
+          "institution": "蚌埠医学院",
+          "field": null,
+          "start": null,
+          "end": "1987",
+          "degree_awarded": true,
+          "degree_awarded_date": "1987",
+          "degree_awarding_institution": "蚌埠医学院",
+          "degree_award_source_url": "https://news.sjtu.edu.cn/jdyw/20211118/162789.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类。",
+          "note": "1987年毕业于安徽省蚌埠医学院，获医学学士学位。"
+        },
+        {
+          "source_id": "sjtu-fanxianqun-news",
+          "source_url": "https://news.sjtu.edu.cn/jdyw/20211118/162789.html",
+          "event_id": "sjtu-fanxianqun-edu-2",
+          "event_kind": "degree",
+          "degree": "医学博士",
+          "institution": "上海第二医科大学",
+          "field": null,
+          "start": null,
+          "end": "1998",
+          "degree_awarded": true,
+          "degree_awarded_date": "1998",
+          "degree_awarding_institution": "上海第二医科大学",
+          "degree_award_source_url": "https://news.sjtu.edu.cn/jdyw/20211118/162789.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类（上海第二医科大学后并入上海交通大学）。",
+          "note": "1998年毕业于上海第二医科大学，获医学博士学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "sjtu-fanxianqun-news",
+          "source_url": "https://news.sjtu.edu.cn/jdyw/20211118/162789.html",
+          "institution": "上海交通大学医学院",
+          "title": "讲席教授、主任医师、博士生导师",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "上海交通大学官网2021年院士增选公告列示。"
+        },
+        {
+          "source_id": "sjtu-fanxianqun-news",
+          "source_url": "https://news.sjtu.edu.cn/jdyw/20211118/162789.html",
+          "institution": "上海交通大学",
+          "title": "副校长、医学院院长、中国医院发展研究院院长",
+          "start": null,
+          "end": null,
+          "status": "historical_or_unconfirmed_current",
+          "note": "2021-11新闻所载行政职务，现任状态待最新官方领导名录核实。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "academic_honors": [
+        {
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2021",
+          "source_id": "sjtu-fanxianqun-news",
+          "source_url": "https://news.sjtu.edu.cn/jdyw/20211118/162789.html",
+          "verification_status": "verified_award"
+        },
+        {
+          "kind": "changjiang",
+          "label": "长江学者特聘教授",
+          "year": null,
+          "source_id": "sjtu-fanxianqun-news",
+          "source_url": "https://news.sjtu.edu.cn/jdyw/20211118/162789.html",
+          "verification_status": "verified_award"
+        }
+      ],
+      "research_interests": [
+        "眼眶病",
+        "眼肿瘤",
+        "眼眶外科内镜导航手术"
+      ],
+      "sources": [
+        {
+          "id": "sjtu-fanxianqun-news",
+          "url": "https://news.sjtu.edu.cn/jdyw/20211118/162789.html",
+          "title": "中国科学院和中国工程院公布2021年院士增选名单，上海交大新增4位",
+          "note": "1987年蚌埠医学院医学学士，1998年上海第二医科大学医学博士，长江学者特聘教授，2021年中国工程院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "长江学者特聘教授入选年份未披露，year 置空。",
+        "2021-11新闻所载副校长/医学院院长等行政职务已标 historical_or_unconfirmed_current。",
+        "导师与代表性论文待后续官方来源补齐。"
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分职业档案（已核官方来源）",
+      "detail_count_eligible": true,
+      "fields_complete": false,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-sjtu-20261226-academicians4"
+    },
+    {
+      "person_id": "sjtu-jiaweiping",
+      "name": "贾伟平",
+      "school_id": "sjtu",
+      "department_id": "sjtu-med",
+      "organization_id": "sjtu-med",
+      "department": "医学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://news.sjtu.edu.cn/jdyw/20211118/162789.html",
+      "listed_role": "讲席教授、博士生导师、中国工程院院士",
+      "listed_title": "讲席教授、博士生导师",
+      "education": [
+        {
+          "source_id": "sjtu-jiaweiping-news",
+          "source_url": "https://news.sjtu.edu.cn/jdyw/20211118/162789.html",
+          "event_id": "sjtu-jiaweiping-edu-1",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "西安医科大学",
+          "field": null,
+          "start": null,
+          "end": "1993",
+          "degree_awarded": true,
+          "degree_awarded_date": "1993",
+          "degree_awarding_institution": "西安医科大学",
+          "degree_award_source_url": "https://news.sjtu.edu.cn/jdyw/20211118/162789.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类（西安医科大学后并入西安交通大学）。",
+          "note": "1993年毕业于西安医科大学，获硕士学位。"
+        },
+        {
+          "source_id": "sjtu-jiaweiping-news",
+          "source_url": "https://news.sjtu.edu.cn/jdyw/20211118/162789.html",
+          "event_id": "sjtu-jiaweiping-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "上海第二医科大学",
+          "field": null,
+          "start": null,
+          "end": "2003",
+          "degree_awarded": true,
+          "degree_awarded_date": "2003",
+          "degree_awarding_institution": "上海第二医科大学",
+          "degree_award_source_url": "https://news.sjtu.edu.cn/jdyw/20211118/162789.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类（上海第二医科大学后并入上海交通大学）。",
+          "note": "2003年获上海第二医科大学博士学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "sjtu-jiaweiping-news",
+          "source_url": "https://news.sjtu.edu.cn/jdyw/20211118/162789.html",
+          "institution": "上海交通大学医学院",
+          "title": "讲席教授、博士生导师",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "上海交通大学官网2021年院士增选公告列示。"
+        },
+        {
+          "source_id": "sjtu-jiaweiping-news",
+          "source_url": "https://news.sjtu.edu.cn/jdyw/20211118/162789.html",
+          "institution": "上海市糖尿病研究所 / 上海交通大学附属第六人民医院",
+          "title": "上海市糖尿病研究所所长、曾任附属第六人民医院院长",
+          "start": null,
+          "end": null,
+          "status": "historical_or_unconfirmed_current",
+          "note": "2021-11新闻所载行政职务，现任状态待最新官方名录核实。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "academic_honors": [
+        {
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2021",
+          "source_id": "sjtu-jiaweiping-news",
+          "source_url": "https://news.sjtu.edu.cn/jdyw/20211118/162789.html",
+          "verification_status": "verified_award"
+        }
+      ],
+      "research_interests": [
+        "糖尿病精准诊疗",
+        "糖尿病预警筛查与发病机制",
+        "防治工程管理"
+      ],
+      "sources": [
+        {
+          "id": "sjtu-jiaweiping-news",
+          "url": "https://news.sjtu.edu.cn/jdyw/20211118/162789.html",
+          "title": "中国科学院和中国工程院公布2021年院士增选名单，上海交大新增4位",
+          "note": "1993年西安医科大学硕士，2003年上海第二医科大学博士，2021年中国工程院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "本科毕业院校及年份未披露。",
+        "2021-11新闻所载研究所所长等职务已标 historical_or_unconfirmed_current。",
+        "导师与代表性论文待后续官方来源补齐。"
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分职业档案（已核官方来源）",
+      "detail_count_eligible": true,
+      "fields_complete": false,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-sjtu-20261226-academicians4"
+    },
+    {
+      "person_id": "sjtu-frank-wilczek",
+      "name": "弗朗克·维尔切克",
+      "school_id": "sjtu",
+      "department_id": "sjtu-physics",
+      "organization_id": "sjtu-physics",
+      "department": "物理与天文学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://news.sjtu.edu.cn/jdyw/20211118/162789.html",
+      "listed_role": "讲席教授、中国科学院外籍院士",
+      "listed_title": "讲席教授",
+      "education": [
+        {
+          "source_id": "sjtu-wilczek-news",
+          "source_url": "https://news.sjtu.edu.cn/jdyw/20211118/162789.html",
+          "event_id": "sjtu-wilczek-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "University of Chicago",
+          "field": null,
+          "start": null,
+          "end": "1970",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "country": "美国",
+          "region": "overseas",
+          "source_region": "海外",
+          "continent": "北美洲",
+          "continent_code": "north_america",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按原学校所在地分类。",
+          "note": "1970年本科毕业于芝加哥大学（2021新闻仅述毕业，未明言学士授位，故置空）。"
+        },
+        {
+          "source_id": "sjtu-wilczek-news",
+          "source_url": "https://news.sjtu.edu.cn/jdyw/20211118/162789.html",
+          "event_id": "sjtu-wilczek-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "Princeton University",
+          "field": null,
+          "start": null,
+          "end": "1972",
+          "degree_awarded": true,
+          "degree_awarded_date": "1972",
+          "degree_awarding_institution": "Princeton University",
+          "degree_award_source_url": "https://news.sjtu.edu.cn/jdyw/20211118/162789.html",
+          "country": "美国",
+          "region": "overseas",
+          "source_region": "海外",
+          "continent": "北美洲",
+          "continent_code": "north_america",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类。",
+          "note": "1972年获得普林斯顿大学硕士学位。"
+        },
+        {
+          "source_id": "sjtu-wilczek-news",
+          "source_url": "https://news.sjtu.edu.cn/jdyw/20211118/162789.html",
+          "event_id": "sjtu-wilczek-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "Princeton University",
+          "field": null,
+          "start": null,
+          "end": "1974",
+          "degree_awarded": true,
+          "degree_awarded_date": "1974",
+          "degree_awarding_institution": "Princeton University",
+          "degree_award_source_url": "https://news.sjtu.edu.cn/jdyw/20211118/162789.html",
+          "country": "美国",
+          "region": "overseas",
+          "source_region": "海外",
+          "continent": "北美洲",
+          "continent_code": "north_america",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类。",
+          "note": "1974年获得普林斯顿大学博士学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "sjtu-wilczek-news",
+          "source_url": "https://news.sjtu.edu.cn/jdyw/20211118/162789.html",
+          "institution": "上海交通大学物理与天文学院",
+          "title": "讲席教授",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "2021-11新闻另载李政道研究所所长、MIT教授等兼聘职务。"
+        },
+        {
+          "source_id": "sjtu-wilczek-news",
+          "source_url": "https://news.sjtu.edu.cn/jdyw/20211118/162789.html",
+          "institution": "上海交通大学李政道研究所",
+          "title": "李政道研究所所长、维尔切克量子中心首席科学家",
+          "start": null,
+          "end": null,
+          "status": "historical_or_unconfirmed_current",
+          "note": "2021-11新闻所载行政职务，现任状态待最新官方名录核实。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "academic_honors": [
+        {
+          "kind": "cas",
+          "label": "中国科学院外籍院士",
+          "year": "2021",
+          "source_id": "sjtu-wilczek-news",
+          "source_url": "https://news.sjtu.edu.cn/jdyw/20211118/162789.html",
+          "verification_status": "verified_award"
+        }
+      ],
+      "research_interests": [
+        "凝聚态物理",
+        "天体物理",
+        "粒子物理"
+      ],
+      "sources": [
+        {
+          "id": "sjtu-wilczek-news",
+          "url": "https://news.sjtu.edu.cn/jdyw/20211118/162789.html",
+          "title": "中国科学院和中国工程院公布2021年院士增选名单，上海交大新增4位",
+          "note": "Frank Wilczek：1970芝加哥大学毕业，1972/1974普林斯顿硕士/博士，2021中国科学院外籍院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "1970年芝加哥大学本科仅述毕业，degree_awarded 置空。",
+        "2021-11新闻所载李政道研究所所长等职务已标 historical_or_unconfirmed_current。",
+        "导师与代表性论文待后续官方来源补齐。"
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分职业档案（已核官方来源）",
+      "detail_count_eligible": true,
+      "fields_complete": false,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-sjtu-20261226-academicians4"
+    }
+  ],
+  "revisions": []
+}

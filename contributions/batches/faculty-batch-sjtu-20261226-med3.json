@@ -1,0 +1,356 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-sjtu-20261226-med3",
+  "school_id": "sjtu",
+  "retrieved_at": "2026-12-26",
+  "base_commit": "f4d10f434e35b2c58fadc97eea5cd1e32fbb3dd6",
+  "selection": "上海交通大学医学院（sjtu-med）中国工程院院士批量发现：新增3位核实档案（陈赛娟、宁光、夏强）；候选待核3位（陈竺、王振义、陈国强[跨校重名待协调]）。",
+  "metrics": {
+    "minutes": 15,
+    "discovered": 6,
+    "reviewed": 3,
+    "pending": 3
+  },
+  "org_units": [
+    {
+      "id": "sjtu-med",
+      "name": "医学院",
+      "type": "school",
+      "school_id": "sjtu",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://news.sjtu.edu.cn/jdyw/20211118/162789.html"
+    }
+  ],
+  "people": [
+    {
+      "person_id": "sjtu-chensaijuan",
+      "name": "陈赛娟",
+      "school_id": "sjtu",
+      "department_id": "sjtu-med",
+      "organization_id": "sjtu-med",
+      "department": "医学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www.cae.cn/cae/html/main/colys/18981216.html",
+      "listed_role": "研究员、中国工程院院士",
+      "listed_title": "研究员",
+      "education": [
+        {
+          "source_id": "sjtu-chensaijuan-cae",
+          "source_url": "https://www.cae.cn/cae/html/main/colys/18981216.html",
+          "event_id": "sjtu-chensaijuan-edu-1",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "Université Paris Diderot (Paris 7)",
+          "field": null,
+          "start": null,
+          "end": "1989",
+          "degree_awarded": true,
+          "degree_awarded_date": "1989",
+          "degree_awarding_institution": "法国巴黎第七大学",
+          "degree_award_source_url": "https://www.cae.cn/cae/html/main/colys/18981216.html",
+          "country": "法国",
+          "region": "overseas",
+          "source_region": "海外",
+          "continent": "欧洲",
+          "continent_code": "europe",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类。",
+          "note": "1989年毕业于法国巴黎第七大学，获博士学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "sjtu-chensaijuan-cae-art",
+          "source_url": "https://www.cae.cn/cae/html/main/col36/2015-03/13/20150313142354713309783_1.html",
+          "institution": "上海交通大学医学院附属瑞金医院上海血液学研究所",
+          "title": "研究员",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "中国工程院官方报道及院士百科列示。"
+        },
+        {
+          "source_id": "sjtu-chensaijuan-cae-art",
+          "source_url": "https://www.cae.cn/cae/html/main/col36/2015-03/13/20150313142354713309783_1.html",
+          "institution": "上海交通大学医学院附属瑞金医院上海血液学研究所",
+          "title": "所长",
+          "start": null,
+          "end": null,
+          "status": "historical_or_unconfirmed_current",
+          "note": "2015-03工程院报道所载所长职务，现任状态待最新官方领导名录核实。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "academic_honors": [
+        {
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2003",
+          "source_id": "sjtu-chensaijuan-cae",
+          "source_url": "https://www.cae.cn/cae/html/main/colys/18981216.html",
+          "verification_status": "verified_award"
+        }
+      ],
+      "research_interests": [
+        "医学细胞生物学",
+        "白血病发病机理与治疗"
+      ],
+      "sources": [
+        {
+          "id": "sjtu-chensaijuan-cae",
+          "url": "https://www.cae.cn/cae/html/main/colys/18981216.html",
+          "title": "陈赛娟 - 中国工程院",
+          "note": "1989年毕业于法国巴黎第七大学获博士学位，2003年当选中国工程院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_academy_biography_read"
+        },
+        {
+          "id": "sjtu-chensaijuan-cae-art",
+          "url": "https://www.cae.cn/cae/html/main/col36/2015-03/13/20150313142354713309783_1.html",
+          "title": "陈赛娟：以人为本，创新中求发展 - 中国工程院",
+          "note": "2015-03：上海交通大学医学院附属瑞金医院上海血液学研究所研究员、所长（历史/待核）。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "2015年报道所载研究所所长职务已标 historical_or_unconfirmed_current。",
+        "本科及硕士阶段学历信息、导师与代表性论文待后续官方来源补齐。"
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分职业档案（已核官方来源）",
+      "detail_count_eligible": true,
+      "fields_complete": false,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-sjtu-20261226-med3"
+    },
+    {
+      "person_id": "sjtu-ningguang",
+      "name": "宁光",
+      "school_id": "sjtu",
+      "department_id": "sjtu-med",
+      "organization_id": "sjtu-med",
+      "department": "医学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www.cae.cn/cae/html/main/colys/35045107.html",
+      "listed_role": "教授、中国工程院院士",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "sjtu-ningguang-cae",
+          "source_url": "https://www.cae.cn/cae/html/main/colys/35045107.html",
+          "event_id": "sjtu-ningguang-edu-1",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "上海第二医科大学",
+          "field": null,
+          "start": null,
+          "end": "1994",
+          "degree_awarded": true,
+          "degree_awarded_date": "1994",
+          "degree_awarding_institution": "上海第二医科大学",
+          "degree_award_source_url": "https://www.cae.cn/cae/html/main/colys/35045107.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类（上海第二医科大学后并入上海交通大学）。",
+          "note": "1994年毕业于上海第二医科大学，获博士学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "sjtu-ningguang-cae-salon",
+          "source_url": "https://www.cae.cn/cae/html/main/col145/2017-03/06/20170306093800306669877_1.html",
+          "institution": "上海交通大学医学院附属瑞金医院",
+          "title": "副院长",
+          "start": null,
+          "end": null,
+          "status": "historical_or_unconfirmed_current",
+          "note": "2017-03工程院沙龙报道所载副院长职务，现任状态待最新官方领导名录核实。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "academic_honors": [
+        {
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2015",
+          "source_id": "sjtu-ningguang-cae",
+          "source_url": "https://www.cae.cn/cae/html/main/colys/35045107.html",
+          "verification_status": "verified_award"
+        }
+      ],
+      "research_interests": [
+        "内分泌代谢病学",
+        "内分泌与代谢病临床与基础研究"
+      ],
+      "sources": [
+        {
+          "id": "sjtu-ningguang-cae",
+          "url": "https://www.cae.cn/cae/html/main/colys/35045107.html",
+          "title": "宁光 - 中国工程院",
+          "note": "1994年毕业于上海第二医科大学获博士学位，2015年当选中国工程院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_academy_biography_read"
+        },
+        {
+          "id": "sjtu-ningguang-cae-salon",
+          "url": "https://www.cae.cn/cae/html/main/col145/2017-03/06/20170306093800306669877_1.html",
+          "title": "第79期院士沙龙 - 中国工程院",
+          "note": "2017-03：上海交通大学医学院附属瑞金医院副院长宁光院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "2017年报道所载附属瑞金医院行政职务已标 historical_or_unconfirmed_current。",
+        "本科及硕士阶段学历信息、导师与代表性论文待后续官方来源补齐。"
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分职业档案（已核官方来源）",
+      "detail_count_eligible": true,
+      "fields_complete": false,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-sjtu-20261226-med3"
+    },
+    {
+      "person_id": "sjtu-xiaqiang",
+      "name": "夏强",
+      "school_id": "sjtu",
+      "department_id": "sjtu-med",
+      "organization_id": "sjtu-med",
+      "department": "医学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://news.sjtu.edu.cn/jdyw/20251125/217232.html",
+      "listed_role": "教授、主任医师、博士生导师、中国工程院院士",
+      "listed_title": "教授、主任医师、博士生导师",
+      "education": [
+        {
+          "source_id": "sjtu-xiaqiang-news2025",
+          "source_url": "https://news.sjtu.edu.cn/jdyw/20251125/217232.html",
+          "event_id": "sjtu-xiaqiang-edu-1",
+          "event_kind": "degree",
+          "degree": "医学学士",
+          "institution": "安徽医科大学",
+          "field": null,
+          "start": null,
+          "end": "1987",
+          "degree_awarded": true,
+          "degree_awarded_date": "1987",
+          "degree_awarding_institution": "安徽医科大学",
+          "degree_award_source_url": "https://news.sjtu.edu.cn/jdyw/20251125/217232.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类。",
+          "note": "1987年获安徽医科大学学士学位（2023与2025两篇交大官方报道一致）。"
+        },
+        {
+          "source_id": "sjtu-xiaqiang-news2025",
+          "source_url": "https://news.sjtu.edu.cn/jdyw/20251125/217232.html",
+          "event_id": "sjtu-xiaqiang-edu-2",
+          "event_kind": "degree",
+          "degree": "医学博士",
+          "institution": "上海医科大学",
+          "field": null,
+          "start": null,
+          "end": "1997",
+          "degree_awarded": true,
+          "degree_awarded_date": "1997",
+          "degree_awarding_institution": "上海医科大学",
+          "degree_award_source_url": "https://news.sjtu.edu.cn/jdyw/20251125/217232.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类（原上海医科大学后并入复旦大学）。",
+          "note": "1997年获得上海医科大学医学博士学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "sjtu-xiaqiang-news2025",
+          "source_url": "https://news.sjtu.edu.cn/jdyw/20251125/217232.html",
+          "institution": "上海交通大学医学院附属仁济医院",
+          "title": "教授、主任医师、博士生导师、院长",
+          "start": "2021",
+          "end": null,
+          "status": "source_reported",
+          "note": "2021年5月任院长，2023-11及2025-11两篇上海交大官网报道均确认现任。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "academic_honors": [
+        {
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2023",
+          "source_id": "sjtu-xiaqiang-news2025",
+          "source_url": "https://news.sjtu.edu.cn/jdyw/20251125/217232.html",
+          "verification_status": "verified_award"
+        }
+      ],
+      "research_interests": [
+        "儿童终末期肝病",
+        "肝脏外科",
+        "肝脏移植"
+      ],
+      "sources": [
+        {
+          "id": "sjtu-xiaqiang-news2025",
+          "url": "https://news.sjtu.edu.cn/jdyw/20251125/217232.html",
+          "title": "[交叉融合医工同行]夏强：铸就移植传奇，书写生命新篇 - 上海交通大学",
+          "note": "2025-11-25：1987安徽医科大学学士，1997上海医科大学医学博士，2021年5月任附属仁济医院院长，2023年中国工程院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "sjtu-xiaqiang-news2023",
+          "url": "https://news.sjtu.edu.cn/jdyw/20231130/191332.html",
+          "title": "夏强院士：开拓儿童肝移植事业从“零”到“世界第一” - 上海交通大学",
+          "note": "2023-11-30交叉核对：1987年安徽医科大学医学学士，1997年原上海医科大学医学博士，附属仁济医院院长。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "导师与代表性论文待后续官方来源补齐。"
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分职业档案（已核官方来源）",
+      "detail_count_eligible": true,
+      "fields_complete": false,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-sjtu-20261226-med3"
+    }
+  ],
+  "revisions": []
+}

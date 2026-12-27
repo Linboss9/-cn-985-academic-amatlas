@@ -1,0 +1,420 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-fdu-20261226-cas3",
+  "school_id": "fdu",
+  "retrieved_at": "2026-12-26",
+  "base_commit": "e6a9e1d7e0e84aa4e30ca09f6304a1d510404272",
+  "selection": "复旦大学上海医学院（fdu-shmc）、大气与海洋科学系（fdu-aos）、物理学系（fdu-physics）中科院院士批量发现：新增3位核实档案（杨雄里、穆穆、沈学础）；候选待核2位（陆汝钤、资剑）。",
+  "metrics": {
+    "minutes": 15,
+    "discovered": 5,
+    "reviewed": 3,
+    "pending": 2
+  },
+  "org_units": [
+    {
+      "id": "fdu-shmc",
+      "name": "上海医学院",
+      "type": "school",
+      "school_id": "fdu",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://shmc.fudan.edu.cn/sygk/list.htm"
+    },
+    {
+      "id": "fdu-aos",
+      "name": "大气与海洋科学系",
+      "type": "department",
+      "school_id": "fdu",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://aos.fudan.edu.cn/50/3b/c14808a151611/page.htm"
+    },
+    {
+      "id": "fdu-physics",
+      "name": "物理学系",
+      "type": "department",
+      "school_id": "fdu",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://phys.fudan.edu.cn/f7/51/c7605a63313/page.htm"
+    }
+  ],
+  "people": [
+    {
+      "person_id": "fdu-yangxiongli",
+      "name": "杨雄里",
+      "school_id": "fdu",
+      "department_id": "fdu-shmc",
+      "organization_id": "fdu-shmc",
+      "department": "上海医学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://iobs.fudan.edu.cn/2f/84/c49983a733060/page.htm",
+      "listed_role": "教授、博士生导师、中国科学院院士",
+      "listed_title": "教授、博士生导师",
+      "education": [
+        {
+          "source_id": "fdu-yangxiongli-shmc",
+          "source_url": "https://shmc.fudan.edu.cn/sygk/list.htm",
+          "event_id": "fdu-yangxiongli-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "上海科技大学（1958-1994）",
+          "field": "生物系",
+          "start": null,
+          "end": "1963",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按原学校所在地分类。",
+          "note": "1963年毕业于原上海科技大学生物系（1981年学位条例实施前，仅确认毕业，不推断授位）。"
+        },
+        {
+          "source_id": "fdu-yangxiongli-iobs",
+          "source_url": "https://iobs.fudan.edu.cn/2f/84/c49983a733060/page.htm",
+          "event_id": "fdu-yangxiongli-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "National Institute for Physiological Sciences (Japan)",
+          "field": null,
+          "start": null,
+          "end": "1982",
+          "degree_awarded": true,
+          "degree_awarded_date": "1982",
+          "degree_awarding_institution": "日本国立生理学研究所",
+          "degree_award_source_url": "https://iobs.fudan.edu.cn/2f/84/c49983a733060/page.htm",
+          "country": "日本",
+          "region": "overseas",
+          "source_region": "海外",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类。",
+          "note": "1982年在日本国立生理学研究所进修期间获学术博士学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "fdu-yangxiongli-iobs",
+          "source_url": "https://iobs.fudan.edu.cn/2f/84/c49983a733060/page.htm",
+          "institution": "复旦大学脑科学研究院",
+          "title": "教授、学术委员会主任",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "复旦大学脑科学研究院及上海医学院官方页面列示。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "academic_honors": [
+        {
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "1991",
+          "source_id": "fdu-yangxiongli-iobs",
+          "source_url": "https://iobs.fudan.edu.cn/2f/84/c49983a733060/page.htm",
+          "verification_status": "verified_award"
+        }
+      ],
+      "research_interests": [
+        "神经生物学",
+        "视觉神经科学"
+      ],
+      "sources": [
+        {
+          "id": "fdu-yangxiongli-iobs",
+          "url": "https://iobs.fudan.edu.cn/2f/84/c49983a733060/page.htm",
+          "title": "杨雄里 - 复旦大学脑科学研究院",
+          "note": "1963年毕业于上海科技大学，1982年日本国立生理学研究所获学术博士学位，1991年中科院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "fdu-yangxiongli-shmc",
+          "url": "https://shmc.fudan.edu.cn/sygk/list.htm",
+          "title": "院士风采 - 复旦大学上海医学院",
+          "note": "复旦大学教授、博士研究生导师、神经生物学家，脑科学研究院学术委员会主任。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "1963年本科毕业早于1981年学位条例实施，degree_awarded 置空。",
+        "导师与代表性论文待后续官方来源补齐。"
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分职业档案（已核官方来源）",
+      "detail_count_eligible": true,
+      "fields_complete": false,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-fdu-20261226-cas3"
+    },
+    {
+      "person_id": "fdu-mumu",
+      "name": "穆穆",
+      "school_id": "fdu",
+      "department_id": "fdu-aos",
+      "organization_id": "fdu-aos",
+      "department": "大气与海洋科学系",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://aos.fudan.edu.cn/4f/73/c14808a151411/page.htm",
+      "listed_role": "特聘教授、博士生导师、中国科学院院士",
+      "listed_title": "特聘教授、博士生导师",
+      "education": [
+        {
+          "source_id": "fdu-mumu-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/dxb/200906/t20090624_1804349.html",
+          "event_id": "fdu-mumu-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "安徽大学",
+          "field": "应用数学",
+          "start": "1975",
+          "end": "1978",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按原学校所在地分类。",
+          "note": "1978年毕业于安徽大学应用数学专业（1981年学位条例实施前，院系页简写“学士学位”，casad述毕业，按严格口径degree_awarded置空）。"
+        },
+        {
+          "source_id": "fdu-mumu-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/dxb/200906/t20090624_1804349.html",
+          "event_id": "fdu-mumu-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "安徽大学",
+          "field": "应用数学",
+          "start": "1978",
+          "end": "1982",
+          "degree_awarded": true,
+          "degree_awarded_date": "1982",
+          "degree_awarding_institution": "安徽大学",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/dxb/200906/t20090624_1804349.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类。",
+          "note": "1982年获安徽大学理学硕士学位（院系页写1981.8，CAS写1982获硕士学位，以CAS授位年份为准并在unknowns标注差异）。"
+        },
+        {
+          "source_id": "fdu-mumu-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/dxb/200906/t20090624_1804349.html",
+          "event_id": "fdu-mumu-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "复旦大学",
+          "field": "基础数学",
+          "start": "1982",
+          "end": "1985",
+          "degree_awarded": true,
+          "degree_awarded_date": "1985",
+          "degree_awarding_institution": "复旦大学",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/dxb/200906/t20090624_1804349.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1985年获复旦大学基础数学理学博士学位（院系页与CAS一致）。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "fdu-mumu-aos",
+          "source_url": "https://aos.fudan.edu.cn/4f/73/c14808a151411/page.htm",
+          "institution": "复旦大学大气与海洋科学系",
+          "title": "特聘教授、博士生导师",
+          "start": "2016",
+          "end": null,
+          "status": "source_reported",
+          "note": "2026-03-26更新的复旦大学大气与海洋科学系官方主页确认在任（并排除邮箱）。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "academic_honors": [
+        {
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2007",
+          "source_id": "fdu-mumu-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/dxb/200906/t20090624_1804349.html",
+          "verification_status": "verified_award"
+        },
+        {
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金",
+          "year": "1994",
+          "source_id": "fdu-mumu-aos",
+          "source_url": "https://aos.fudan.edu.cn/4f/73/c14808a151411/page.htm",
+          "verification_status": "verified_award"
+        }
+      ],
+      "research_interests": [
+        "天气与气候可预报性",
+        "大气海洋动力学",
+        "气候预测与资料同化",
+        "集合预报"
+      ],
+      "sources": [
+        {
+          "id": "fdu-mumu-aos",
+          "url": "https://aos.fudan.edu.cn/4f/73/c14808a151411/page.htm",
+          "title": "穆穆（Mu Mu） - 复旦大学大气与海洋科学系",
+          "note": "2026-03-26更新：2016年至今任复旦大学特聘教授，1994年国家杰出青年科学基金，1985年复旦大学基础数学博士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "fdu-mumu-cas",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/dxb/200906/t20090624_1804349.html",
+          "title": "穆穆 - 中国科学院学部与院士",
+          "note": "1978年毕业于安徽大学，1982年获该校理学硕士学位，1985年获复旦大学理学博士学位，2007年当选中国科学院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "1978年安徽大学本科毕业早于1981年学位条例实施，degree 与 degree_awarded 置空。",
+        "安徽大学硕士时间院系页写1981.8、CAS写1982获硕士学位，待补毕业/授位双日期核对。",
+        "导师与代表性论文待后续官方来源补齐。"
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分职业档案（已核官方来源）",
+      "detail_count_eligible": true,
+      "fields_complete": false,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-fdu-20261226-cas3"
+    },
+    {
+      "person_id": "fdu-shenxuechu",
+      "name": "沈学础",
+      "school_id": "fdu",
+      "department_id": "fdu-physics",
+      "organization_id": "fdu-physics",
+      "department": "物理学系",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://library.fudan.edu.cn/e6/ab/c42723a517803/page.htm",
+      "listed_role": "教授、中国科学院院士",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "fdu-shenxuechu-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1792021.html",
+          "event_id": "fdu-shenxuechu-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "复旦大学",
+          "field": "物理系",
+          "start": null,
+          "end": "1958",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按原学校所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1958年毕业于复旦大学物理系（1981年学位条例实施前，仅确认毕业，不推断授位）。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "fdu-shenxuechu-lib",
+          "source_url": "https://library.fudan.edu.cn/e6/ab/c42723a517803/page.htm",
+          "institution": "复旦大学物理学系",
+          "title": "教授",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "复旦大学图书馆及应用表面物理国家重点实验室页面列示（兼中科院上海技术物理研究所研究员）。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "academic_honors": [
+        {
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "1995",
+          "source_id": "fdu-shenxuechu-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1792021.html",
+          "verification_status": "verified_award"
+        }
+      ],
+      "research_interests": [
+        "凝聚态光谱",
+        "半导体光学与实验方法"
+      ],
+      "sources": [
+        {
+          "id": "fdu-shenxuechu-lib",
+          "url": "https://library.fudan.edu.cn/e6/ab/c42723a517803/page.htm",
+          "title": "沈学础 - 复旦大学图书馆",
+          "note": "1958年毕业于复旦大学物理系，1995年当选为中国科学院院士；复旦大学教授。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "fdu-shenxuechu-cas",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1792021.html",
+          "title": "沈学础 - 中国科学院学部与院士",
+          "note": "1958年毕业于复旦大学物理系，1995年当选为中国科学院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "1958年复旦大学物理系毕业早于1981年学位条例实施，degree_awarded 置空。",
+        "导师与代表性论文待后续官方来源补齐。"
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分职业档案（已核官方来源）",
+      "detail_count_eligible": true,
+      "fields_complete": false,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-fdu-20261226-cas3"
+    }
+  ],
+  "revisions": []
+}

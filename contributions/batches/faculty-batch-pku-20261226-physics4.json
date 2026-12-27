@@ -1,0 +1,500 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-pku-20261226-physics4",
+  "school_id": "pku",
+  "retrieved_at": "2026-12-26",
+  "base_commit": "2d7273b66e4626f05552453cba0dea9a040e617b",
+  "selection": "北京大学物理学院（pku-physics）官方院士名录批量发现：新增4位核实档案（甘子钊、赵光达、高原宁、汤超）；候选待核4位（陈佳洱、杨应昌、秦国刚、叶沿林）。",
+  "metrics": {
+    "minutes": 15,
+    "discovered": 8,
+    "reviewed": 4,
+    "pending": 4
+  },
+  "org_units": [
+    {
+      "id": "pku-physics",
+      "name": "物理学院",
+      "type": "school",
+      "school_id": "pku",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://cqb.pku.edu.cn/info/1002/1829.htm"
+    }
+  ],
+  "people": [
+    {
+      "person_id": "pku-ganzizhao",
+      "name": "甘子钊",
+      "school_id": "pku",
+      "department_id": "pku-physics",
+      "organization_id": "pku-physics",
+      "department": "物理学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www.pku.edu.cn/detail/263.html",
+      "listed_role": "教授、中国科学院院士",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "pku-ganzizhao-pku",
+          "source_url": "https://www.pku.edu.cn/detail/263.html",
+          "event_id": "pku-ganzizhao-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "北京大学",
+          "field": "物理系",
+          "start": null,
+          "end": "1959",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按原学校所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1959年毕业于北京大学物理系（1981年学位条例实施前，仅确认毕业，不推断授位）。"
+        },
+        {
+          "source_id": "pku-ganzizhao-pku",
+          "source_url": "https://www.pku.edu.cn/detail/263.html",
+          "event_id": "pku-ganzizhao-edu-2",
+          "event_kind": "graduate_study",
+          "degree": null,
+          "institution": "北京大学",
+          "field": "物理系",
+          "start": null,
+          "end": "1963",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按原学校所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1963年北京大学物理系研究生毕业（早于1981年学位条例实施，pku.edu.cn与物理学院均述毕业；casad.cas.cn简写“获硕士学位”，按严格口径degree_awarded置空）。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "pku-ganzizhao-phy",
+          "source_url": "https://www.phy.pku.edu.cn/jzyg/ys.htm",
+          "institution": "北京大学物理学院",
+          "title": "教授",
+          "start": "1963",
+          "end": null,
+          "status": "source_reported",
+          "note": "北京大学物理学院院士官方名录及学校官网记载1963年留校任教。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "academic_honors": [
+        {
+          "kind": "cas",
+          "label": "中国科学院学部委员（院士）",
+          "year": "1991",
+          "source_id": "pku-ganzizhao-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1792067.html",
+          "verification_status": "verified_award"
+        }
+      ],
+      "research_interests": [
+        "凝聚态物理",
+        "固体物理",
+        "激光物理"
+      ],
+      "sources": [
+        {
+          "id": "pku-ganzizhao-pku",
+          "url": "https://www.pku.edu.cn/detail/263.html",
+          "title": "甘子钊 - 北京大学",
+          "note": "1959年本科毕业、1963年研究生毕业于北京大学物理系并留校任教，中国科学院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "pku-ganzizhao-phy",
+          "url": "https://www.phy.pku.edu.cn/jzyg/ys.htm",
+          "title": "院士 - 北京大学物理学院",
+          "note": "甘子钊（数理学部-凝聚态物理），1959年毕业，1963年研究生毕业，1991年当选中国科学院学部委员（院士）。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "pku-ganzizhao-cas",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1792067.html",
+          "title": "甘子钊 - 中国科学院学部与院士",
+          "note": "1959年毕业、1963年北京大学研究生阶段（页面简写“获硕士学位”，因早于1981年未采纳授位标记），1991年当选。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "1959年本科与1963年研究生均早于1981年学位条例实施（casad简写“获硕士学位”，pku.edu.cn及物理学院均述“研究生毕业”），degree 与 degree_awarded 置空。",
+        "导师与代表性论文待后续官方来源补齐。"
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分职业档案（已核官方来源）",
+      "detail_count_eligible": true,
+      "fields_complete": false,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-pku-20261226-physics4"
+    },
+    {
+      "person_id": "pku-zhaoguangda",
+      "name": "赵光达",
+      "school_id": "pku",
+      "department_id": "pku-physics",
+      "organization_id": "pku-physics",
+      "department": "物理学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www.phy.pku.edu.cn/jzyg/ys.htm",
+      "listed_role": "教授、中国科学院院士",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "pku-zhaoguangda-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1791962.html",
+          "event_id": "pku-zhaoguangda-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "北京大学",
+          "field": "物理系",
+          "start": null,
+          "end": "1963",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按原学校所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1963年毕业于北京大学物理系（1981年学位条例实施前，仅确认毕业，不推断授位）。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "pku-zhaoguangda-phy",
+          "source_url": "https://www.phy.pku.edu.cn/jzyg/ys.htm",
+          "institution": "北京大学物理学院",
+          "title": "教授",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "北京大学物理学院院士官方名录列示。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "academic_honors": [
+        {
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2001",
+          "source_id": "pku-zhaoguangda-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1791962.html",
+          "verification_status": "verified_award"
+        }
+      ],
+      "research_interests": [
+        "理论物理",
+        "粒子物理与量子场论",
+        "强子物理与量子色动力学"
+      ],
+      "sources": [
+        {
+          "id": "pku-zhaoguangda-phy",
+          "url": "https://www.phy.pku.edu.cn/jzyg/ys.htm",
+          "title": "院士 - 北京大学物理学院",
+          "note": "赵光达（数理学部-理论物理），1963年毕业于北京大学物理系，2001年当选中国科学院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "pku-zhaoguangda-cas",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1791962.html",
+          "title": "赵光达 - 中国科学院学部与院士",
+          "note": "1963年毕业于北京大学物理系，2001年当选为中国科学院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "1963年北京大学物理系毕业早于1981年学位条例实施，degree_awarded 置空。",
+        "导师与代表性论文待后续官方来源补齐。"
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分职业档案（已核官方来源）",
+      "detail_count_eligible": true,
+      "fields_complete": false,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-pku-20261226-physics4"
+    },
+    {
+      "person_id": "pku-gaoyuanning",
+      "name": "高原宁",
+      "school_id": "pku",
+      "department_id": "pku-physics",
+      "organization_id": "pku-physics",
+      "department": "物理学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www.phy.pku.edu.cn/jzyg/ys/1.htm",
+      "listed_role": "教授、中国科学院院士",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "pku-gaoyuanning-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201911/t20191121_4724649.html",
+          "event_id": "pku-gaoyuanning-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "北京大学",
+          "field": "物理系",
+          "start": null,
+          "end": "1983",
+          "degree_awarded": true,
+          "degree_awarded_date": "1983",
+          "degree_awarding_institution": "北京大学",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201911/t20191121_4724649.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1983年毕业于北京大学物理系并获理学学士学位（物理学院与CAS一致）。"
+        },
+        {
+          "source_id": "pku-gaoyuanning-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201911/t20191121_4724649.html",
+          "event_id": "pku-gaoyuanning-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "北京大学",
+          "field": "理论物理",
+          "start": null,
+          "end": "1989",
+          "degree_awarded": true,
+          "degree_awarded_date": "1989",
+          "degree_awarding_institution": "北京大学",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201911/t20191121_4724649.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1989年于北京大学物理系获理学博士学位（理论物理专业）。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "pku-gaoyuanning-phy",
+          "source_url": "https://www.phy.pku.edu.cn/jzyg/ys/1.htm",
+          "institution": "北京大学物理学院",
+          "title": "教授",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "北京大学物理学院院士官方名录列示。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "academic_honors": [
+        {
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2019",
+          "source_id": "pku-gaoyuanning-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201911/t20191121_4724649.html",
+          "verification_status": "verified_award"
+        }
+      ],
+      "research_interests": [
+        "粒子物理实验",
+        "高能对撞机物理"
+      ],
+      "sources": [
+        {
+          "id": "pku-gaoyuanning-phy",
+          "url": "https://www.phy.pku.edu.cn/jzyg/ys/1.htm",
+          "title": "院士 - 北京大学物理学院",
+          "note": "1983年北京大学物理系学士，1989年北京大学物理系理论物理博士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "pku-gaoyuanning-cas",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/201911/t20191121_4724649.html",
+          "title": "高原宁 - 中国科学院学部与院士",
+          "note": "1983年北京大学理学学士，1989年北京大学理学博士，2019年当选中国科学院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "导师与代表性论文待后续官方来源补齐。"
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分职业档案（已核官方来源）",
+      "detail_count_eligible": true,
+      "fields_complete": false,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-pku-20261226-physics4"
+    },
+    {
+      "person_id": "pku-tangchao",
+      "name": "汤超",
+      "school_id": "pku",
+      "department_id": "pku-physics",
+      "organization_id": "pku-physics",
+      "department": "物理学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www.phy.pku.edu.cn/jzyg/ys/1.htm",
+      "listed_role": "讲席教授、中国科学院院士",
+      "listed_title": "讲席教授",
+      "education": [
+        {
+          "source_id": "pku-tangchao-phy",
+          "source_url": "https://www.phy.pku.edu.cn/jzyg/ys/1.htm",
+          "event_id": "pku-tangchao-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "中国科学技术大学",
+          "field": "近代力学系",
+          "start": null,
+          "end": "1981",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按原学校所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1981年毕业于中国科学技术大学近代力学系（官方原文仅述毕业，未明言学士授位，故置空）。"
+        },
+        {
+          "source_id": "pku-tangchao-phy",
+          "source_url": "https://www.phy.pku.edu.cn/jzyg/ys/1.htm",
+          "event_id": "pku-tangchao-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "University of Chicago",
+          "field": null,
+          "start": null,
+          "end": "1986",
+          "degree_awarded": true,
+          "degree_awarded_date": "1986",
+          "degree_awarding_institution": "University of Chicago",
+          "degree_award_source_url": "https://www.phy.pku.edu.cn/jzyg/ys/1.htm",
+          "country": "美国",
+          "region": "overseas",
+          "source_region": "海外",
+          "continent": "北美洲",
+          "continent_code": "north_america",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类。",
+          "note": "1986年在美国芝加哥大学获博士学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "pku-tangchao-phy",
+          "source_url": "https://www.phy.pku.edu.cn/jzyg/ys/1.htm",
+          "institution": "北京大学物理学院",
+          "title": "讲席教授",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "北京大学物理学院院士官方名录列示。"
+        },
+        {
+          "source_id": "pku-tangchao-phy",
+          "source_url": "https://www.phy.pku.edu.cn/jzyg/ys/1.htm",
+          "institution": "北京大学前沿交叉学科研究院 / 定量生物学中心",
+          "title": "院长、中心主任",
+          "start": null,
+          "end": null,
+          "status": "historical_or_unconfirmed_current",
+          "note": "学院院士名录所载兼任行政职务，现任状态待最新官方领导名录核实。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "academic_honors": [
+        {
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2019",
+          "source_id": "pku-tangchao-phy",
+          "source_url": "https://www.phy.pku.edu.cn/jzyg/ys/1.htm",
+          "verification_status": "verified_award"
+        }
+      ],
+      "research_interests": [
+        "物理生物学",
+        "定量生物学"
+      ],
+      "sources": [
+        {
+          "id": "pku-tangchao-phy",
+          "url": "https://www.phy.pku.edu.cn/jzyg/ys/1.htm",
+          "title": "院士 - 北京大学物理学院",
+          "note": "汤超（数理学部-物理生物学），1981年毕业于中国科学技术大学近代力学系，1986年获芝加哥大学博士学位，2019年当选中国科学院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "1981年中科大本科仅述毕业，degree_awarded 置空待直接授位来源。",
+        "前沿交叉学科研究院院长及定量生物学中心主任职务已标 historical_or_unconfirmed_current。",
+        "导师与代表性论文待后续官方来源补齐。"
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分职业档案（已核官方来源）",
+      "detail_count_eligible": true,
+      "fields_complete": false,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-pku-20261226-physics4"
+    }
+  ],
+  "revisions": []
+}

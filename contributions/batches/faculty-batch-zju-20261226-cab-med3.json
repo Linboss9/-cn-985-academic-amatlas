@@ -1,0 +1,322 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-zju-20261226-cab-med3",
+  "school_id": "zju",
+  "retrieved_at": "2026-12-26",
+  "base_commit": "1ea6247e912dfacfe5f4d892c1c5394a8b6d0bd7",
+  "selection": "浙江大学农业与生物技术学院（zju-cab）及医学院（zju-med）中国工程院院士批量发现：新增3位核实档案（喻景权、李兰娟、郑树森）；跳过已在 PR #4 的任其龙、陈纯、谭建荣；候选待核2位（高从堦、黄荷凤）。",
+  "metrics": {
+    "minutes": 15,
+    "discovered": 8,
+    "reviewed": 3,
+    "pending": 2
+  },
+  "org_units": [
+    {
+      "id": "zju-cab",
+      "name": "农业与生物技术学院",
+      "type": "school",
+      "school_id": "zju",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://person.zju.edu.cn/631119"
+    },
+    {
+      "id": "zju-med",
+      "name": "医学院",
+      "type": "school",
+      "school_id": "zju",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://www.cae.cn/cae/html/main/colys/25350892.html"
+    }
+  ],
+  "people": [
+    {
+      "person_id": "zju-yujingquan",
+      "name": "喻景权",
+      "school_id": "zju",
+      "department_id": "zju-cab",
+      "organization_id": "zju-cab",
+      "department": "农业与生物技术学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://person.zju.edu.cn/631119",
+      "listed_role": "博士生导师、中国工程院院士",
+      "listed_title": "博士生导师",
+      "education": [
+        {
+          "source_id": "zju-yujingquan-cae",
+          "source_url": "https://www.cae.cn/cae/html/main/colys/09586299.html",
+          "event_id": "zju-yujingquan-edu-1",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "Tottori University",
+          "field": null,
+          "start": null,
+          "end": "1994",
+          "degree_awarded": true,
+          "degree_awarded_date": "1994",
+          "degree_awarding_institution": "日本鸟取大学",
+          "degree_award_source_url": "https://www.cae.cn/cae/html/main/colys/09586299.html",
+          "country": "日本",
+          "region": "overseas",
+          "source_region": "海外",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类。",
+          "note": "1994年毕业于日本鸟取大学，获博士学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "zju-yujingquan-person",
+          "source_url": "https://person.zju.edu.cn/631119",
+          "institution": "浙江大学农业与生物技术学院",
+          "title": "博士生导师、农业生命环境学部主任",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "2025-06更新的浙江大学个人主页确认在任（并排除了电话与邮箱）。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "academic_honors": [
+        {
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2021",
+          "source_id": "zju-yujingquan-cae",
+          "source_url": "https://www.cae.cn/cae/html/main/colys/09586299.html",
+          "verification_status": "verified_award"
+        }
+      ],
+      "research_interests": [
+        "蔬菜学",
+        "设施蔬菜抗逆优质高产调控技术"
+      ],
+      "sources": [
+        {
+          "id": "zju-yujingquan-person",
+          "url": "https://person.zju.edu.cn/631119",
+          "title": "喻景权 - 浙江大学个人主页",
+          "note": "2025-06更新：农业与生物技术学院，院士、博士生导师，农业生命环境学部主任。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "zju-yujingquan-cae",
+          "url": "https://www.cae.cn/cae/html/main/colys/09586299.html",
+          "title": "喻景权 - 中国工程院",
+          "note": "1994年毕业于日本鸟取大学获博士学位，2021年当选中国工程院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "本科及硕士阶段学历信息、导师与代表性论文待后续官方来源补齐。"
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分职业档案（已核官方来源）",
+      "detail_count_eligible": true,
+      "fields_complete": false,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-zju-20261226-cab-med3"
+    },
+    {
+      "person_id": "zju-lilanjuan",
+      "name": "李兰娟",
+      "school_id": "zju",
+      "department_id": "zju-med",
+      "organization_id": "zju-med",
+      "department": "医学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www.cae.cn/cae/html/main/colys/71795027.html",
+      "listed_role": "教授、中国工程院院士",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "zju-lilanjuan-cae",
+          "source_url": "https://www.cae.cn/cae/html/main/colys/71795027.html",
+          "event_id": "zju-lilanjuan-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "浙江医科大学",
+          "field": null,
+          "start": null,
+          "end": "1973",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按原学校所在地分类（浙江医科大学后并入浙江大学）。",
+          "note": "1973年毕业于浙江医科大学（早于1981年学位条例实施，cae.cn简写“获学士学位”，按严格口径degree_awarded置空）。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "zju-lilanjuan-cae",
+          "source_url": "https://www.cae.cn/cae/html/main/colys/71795027.html",
+          "institution": "浙江大学医学院",
+          "title": "中国工程院院士、教授",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "中国工程院官方资料列示所属浙江大学体系。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "academic_honors": [
+        {
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2005",
+          "source_id": "zju-lilanjuan-cae",
+          "source_url": "https://www.cae.cn/cae/html/main/colys/71795027.html",
+          "verification_status": "verified_award"
+        }
+      ],
+      "research_interests": [
+        "感染病学",
+        "传染病学",
+        "感染性疾病防治"
+      ],
+      "sources": [
+        {
+          "id": "zju-lilanjuan-cae",
+          "url": "https://www.cae.cn/cae/html/main/colys/71795027.html",
+          "title": "李兰娟 - 中国工程院",
+          "note": "1973年毕业于浙江医科大学（1981年前），2005年当选中国工程院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "1973年浙江医科大学毕业早于1981年学位条例实施（cae.cn简写“获学士学位”），degree 与 degree_awarded 置空。",
+        "现行行政职务、导师与代表性论文待后续官方来源补齐。"
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分职业档案（已核官方来源）",
+      "detail_count_eligible": true,
+      "fields_complete": false,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-zju-20261226-cab-med3"
+    },
+    {
+      "person_id": "zju-zhengshusen",
+      "name": "郑树森",
+      "school_id": "zju",
+      "department_id": "zju-med",
+      "organization_id": "zju-med",
+      "department": "医学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www.cae.cn/cae/html/main/colys/25350892.html",
+      "listed_role": "教授、中国工程院院士",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "zju-zhengshusen-cae",
+          "source_url": "https://www.cae.cn/cae/html/main/colys/25350892.html",
+          "event_id": "zju-zhengshusen-edu-1",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "华西医科大学",
+          "field": null,
+          "start": null,
+          "end": "1989",
+          "degree_awarded": true,
+          "degree_awarded_date": "1989",
+          "degree_awarding_institution": "华西医科大学",
+          "degree_award_source_url": "https://www.cae.cn/cae/html/main/colys/25350892.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类（华西医科大学后并入四川大学）。",
+          "note": "1989年毕业于华西医科大学，获博士学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "zju-zhengshusen-cae-pdf",
+          "source_url": "https://www.cae.cn/cae/html/files/2013-07/29/20130729161036896768807.pdf",
+          "institution": "浙江大学医学院附属第一医院",
+          "title": "院长",
+          "start": null,
+          "end": null,
+          "status": "historical_or_unconfirmed_current",
+          "note": "2013年工程院文件所载院长职务，现任状态待最新官方领导名录核实。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "academic_honors": [
+        {
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2001",
+          "source_id": "zju-zhengshusen-cae",
+          "source_url": "https://www.cae.cn/cae/html/main/colys/25350892.html",
+          "verification_status": "verified_award"
+        }
+      ],
+      "research_interests": [
+        "肝胆胰外科",
+        "肝移植学",
+        "普通外科学"
+      ],
+      "sources": [
+        {
+          "id": "zju-zhengshusen-cae",
+          "url": "https://www.cae.cn/cae/html/main/colys/25350892.html",
+          "title": "郑树森 - 中国工程院",
+          "note": "1989年毕业于华西医科大学获博士学位，2001年当选中国工程院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_academy_biography_read"
+        },
+        {
+          "id": "zju-zhengshusen-cae-pdf",
+          "url": "https://www.cae.cn/cae/html/files/2013-07/29/20130729161036896768807.pdf",
+          "title": "病毒性肝炎和肝病—20年展望 - 中国工程院",
+          "note": "2013-07：浙江大学医学院附属第一医院院长，中国工程院院士（历史/待核）。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "2013年工程院文件所载附属第一医院院长职务已标 historical_or_unconfirmed_current。",
+        "本科及硕士阶段学历信息、导师与代表性论文待后续官方来源补齐。"
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分职业档案（已核官方来源）",
+      "detail_count_eligible": true,
+      "fields_complete": false,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-zju-20261226-cab-med3"
+    }
+  ],
+  "revisions": []
+}

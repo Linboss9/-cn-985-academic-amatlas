@@ -1,0 +1,549 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-pku-20261226-chem-ele4",
+  "school_id": "pku",
+  "retrieved_at": "2026-12-26",
+  "base_commit": "3692ff2ecfde128f7043ae9a29dbd03bfd7c865b",
+  "selection": "北京大学化学与分子工程学院（pku-chemistry）及电子学院（pku-ele）中科院院士批量发现：新增4位核实档案（席振峰、张锦、黄春辉、彭练矛）；候选待核2位（吴云东、俞大鹏）。",
+  "metrics": {
+    "minutes": 15,
+    "discovered": 6,
+    "reviewed": 4,
+    "pending": 2
+  },
+  "org_units": [
+    {
+      "id": "pku-chemistry",
+      "name": "化学与分子工程学院",
+      "type": "school",
+      "school_id": "pku",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://www.pku.edu.cn/detail/406.html"
+    },
+    {
+      "id": "pku-ele",
+      "name": "电子学院",
+      "type": "school",
+      "school_id": "pku",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://ele.pku.edu.cn/info/1023/1050.htm"
+    }
+  ],
+  "people": [
+    {
+      "person_id": "pku-xizhenfeng",
+      "name": "席振峰",
+      "school_id": "pku",
+      "department_id": "pku-chemistry",
+      "organization_id": "pku-chemistry",
+      "department": "化学与分子工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www.chem.pku.edu.cn/szll/ys/9hxyzww89595.htm",
+      "listed_role": "博雅讲席教授、中国科学院院士",
+      "listed_title": "博雅讲席教授",
+      "education": [
+        {
+          "source_id": "pku-xizhenfeng-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/hxb/201512/t20151224_4502124.html",
+          "event_id": "pku-xizhenfeng-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "厦门大学",
+          "field": "化学系",
+          "start": null,
+          "end": "1983",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按原学校所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1983年毕业于厦门大学化学系（CAS原文仅述毕业，未明言学士授位，故置空）。"
+        },
+        {
+          "source_id": "pku-xizhenfeng-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/hxb/201512/t20151224_4502124.html",
+          "event_id": "pku-xizhenfeng-edu-2",
+          "event_kind": "graduate_study",
+          "degree": null,
+          "institution": "南京大学 / 郑州大学 / 河南化学研究所",
+          "field": null,
+          "start": null,
+          "end": "1989",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "unknown",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "联合培养/多机构，授位机构未单列。",
+          "note": "1989年硕士研究生毕业于南京大学、郑州大学和河南化学研究所（未单列授位机构与授位表述，故置空）。"
+        },
+        {
+          "source_id": "pku-xizhenfeng-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/hxb/201512/t20151224_4502124.html",
+          "event_id": "pku-xizhenfeng-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "The Graduate University for Advanced Studies (SOKENDAI) / Institute for Molecular Science",
+          "field": null,
+          "start": null,
+          "end": "1996",
+          "degree_awarded": true,
+          "degree_awarded_date": "1996",
+          "degree_awarding_institution": "日本综合研究大学院大学分子科学研究所",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/hxb/201512/t20151224_4502124.html",
+          "country": "日本",
+          "region": "overseas",
+          "source_region": "海外",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类。",
+          "note": "1996年获日本综合研究大学院大学分子科学研究所博士学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "pku-xizhenfeng-chem",
+          "source_url": "https://www.chem.pku.edu.cn/szll/ys/9hxyzww89595.htm",
+          "institution": "北京大学化学与分子工程学院",
+          "title": "博雅讲席教授",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "北京大学化学与分子工程学院院士师资名录列示。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "academic_honors": [
+        {
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2015",
+          "source_id": "pku-xizhenfeng-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/hxb/201512/t20151224_4502124.html",
+          "verification_status": "verified_award"
+        }
+      ],
+      "research_interests": [
+        "氮气的活化与转化",
+        "金属有机化学",
+        "配位化学"
+      ],
+      "sources": [
+        {
+          "id": "pku-xizhenfeng-chem",
+          "url": "https://www.chem.pku.edu.cn/szll/ys/9hxyzww89595.htm",
+          "title": "席振峰 - 北京大学化学与分子工程学院",
+          "note": "北京大学博雅讲席教授，中国科学院院士；研究方向为氮气的活化与转化、金属有机化学、配位化学。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "pku-xizhenfeng-cas",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/hxb/201512/t20151224_4502124.html",
+          "title": "席振峰 - 中国科学院学部与院士",
+          "note": "1983年毕业于厦门大学化学系，1989年硕士研究生毕业于南京大学/郑州大学/河南化学研究所，1996年日本综合研究大学院大学博士，2015年中科院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "1983年厦大本科与1989年联合硕士仅述毕业且未单列授位机构，degree_awarded 置空。",
+        "导师与代表性论文待后续官方来源补齐。"
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分职业档案（已核官方来源）",
+      "detail_count_eligible": true,
+      "fields_complete": false,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-pku-20261226-chem-ele4"
+    },
+    {
+      "person_id": "pku-zhangjin",
+      "name": "张锦",
+      "school_id": "pku",
+      "department_id": "pku-chemistry",
+      "organization_id": "pku-chemistry",
+      "department": "化学与分子工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www.chem.pku.edu.cn/szll/ys/9hxyzww108463.htm",
+      "listed_role": "教授、博士生导师、中国科学院院士",
+      "listed_title": "教授、博士生导师",
+      "education": [
+        {
+          "source_id": "pku-zhangjin-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/hxb/201911/t20191121_4724673.html",
+          "event_id": "pku-zhangjin-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "兰州大学",
+          "field": "现代物理系",
+          "start": null,
+          "end": "1992",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按原学校所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1992年毕业于兰州大学现代物理系（CAS原文仅述毕业，未明言学士授位，故置空）。"
+        },
+        {
+          "source_id": "pku-zhangjin-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/hxb/201911/t20191121_4724673.html",
+          "event_id": "pku-zhangjin-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "兰州大学",
+          "field": "化学系",
+          "start": null,
+          "end": "1997",
+          "degree_awarded": true,
+          "degree_awarded_date": "1997",
+          "degree_awarding_institution": "兰州大学",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/hxb/201911/t20191121_4724673.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1997年获兰州大学化学系博士学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "pku-zhangjin-chem",
+          "source_url": "https://www.chem.pku.edu.cn/szll/ys/9hxyzww108463.htm",
+          "institution": "北京大学化学与分子工程学院",
+          "title": "教授、博士生导师",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "北京大学化学与分子工程学院院士师资名录列示。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "academic_honors": [
+        {
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2019",
+          "source_id": "pku-zhangjin-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/hxb/201911/t20191121_4724673.html",
+          "verification_status": "verified_award"
+        }
+      ],
+      "research_interests": [
+        "物理化学",
+        "纳米碳材料的物理化学",
+        "纳米材料化学"
+      ],
+      "sources": [
+        {
+          "id": "pku-zhangjin-chem",
+          "url": "https://www.chem.pku.edu.cn/szll/ys/9hxyzww108463.htm",
+          "title": "张锦 - 北京大学化学与分子工程学院",
+          "note": "教授，中国科学院院士，博士生导师，物理化学。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "pku-zhangjin-cas",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/hxb/201911/t20191121_4724673.html",
+          "title": "张锦 - 中国科学院学部与院士",
+          "note": "1992年毕业于兰州大学现代物理系，1997年获兰州大学化学系博士学位，2019年当选中国科学院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "1992年兰州大学本科仅述毕业，degree_awarded 置空待直接授位来源。",
+        "导师与代表性论文待后续官方来源补齐。"
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分职业档案（已核官方来源）",
+      "detail_count_eligible": true,
+      "fields_complete": false,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-pku-20261226-chem-ele4"
+    },
+    {
+      "person_id": "pku-huangchunhui",
+      "name": "黄春辉",
+      "school_id": "pku",
+      "department_id": "pku-chemistry",
+      "organization_id": "pku-chemistry",
+      "department": "化学与分子工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www.pku.edu.cn/detail/459.html",
+      "listed_role": "教授、中国科学院院士",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "pku-huangchunhui-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/hxb/200906/t20090624_1802273.html",
+          "event_id": "pku-huangchunhui-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "北京大学",
+          "field": "化学系",
+          "start": null,
+          "end": "1955",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按原学校所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1955年毕业于北京大学化学系（1981年学位条例实施前，仅确认毕业，不推断授位）。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "pku-huangchunhui-pku",
+          "source_url": "https://www.pku.edu.cn/detail/459.html",
+          "institution": "北京大学化学与分子工程学院",
+          "title": "教授（1955年起就职于北京大学化学系）",
+          "start": "1955",
+          "end": null,
+          "status": "source_reported",
+          "note": "北京大学官方介绍页记载。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "academic_honors": [
+        {
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2001",
+          "source_id": "pku-huangchunhui-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/hxb/200906/t20090624_1802273.html",
+          "verification_status": "verified_award"
+        }
+      ],
+      "research_interests": [
+        "稀土配位化学",
+        "光电功能材料",
+        "分子基功能膜材料"
+      ],
+      "sources": [
+        {
+          "id": "pku-huangchunhui-pku",
+          "url": "https://www.pku.edu.cn/detail/459.html",
+          "title": "黄春辉 - 北京大学",
+          "note": "无机化学家，中国科学院院士，1955年起就职于北京大学化学系。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "pku-huangchunhui-cas",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/hxb/200906/t20090624_1802273.html",
+          "title": "黄春辉 - 中国科学院学部与院士",
+          "note": "1955年毕业于北京大学化学系，2001年当选为中国科学院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "1955年北京大学化学系本科毕业早于1981年学位条例实施，degree_awarded 置空。",
+        "导师与代表性论文待后续官方来源补齐。"
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分职业档案（已核官方来源）",
+      "detail_count_eligible": true,
+      "fields_complete": false,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-pku-20261226-chem-ele4"
+    },
+    {
+      "person_id": "pku-penglianmao",
+      "name": "彭练矛",
+      "school_id": "pku",
+      "department_id": "pku-ele",
+      "organization_id": "pku-ele",
+      "department": "电子学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://ele.pku.edu.cn/info/1023/1050.htm",
+      "listed_role": "教授、电子学院院长、博士生导师、中国科学院院士",
+      "listed_title": "教授、博士生导师",
+      "education": [
+        {
+          "source_id": "pku-penglianmao-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/jskx/201911/t20191121_4724707.html",
+          "event_id": "pku-penglianmao-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "北京大学",
+          "field": "无线电电子学系",
+          "start": null,
+          "end": "1982",
+          "degree_awarded": true,
+          "degree_awarded_date": "1982",
+          "degree_awarding_institution": "北京大学",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/jskx/201911/t20191121_4724707.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1982年毕业于北京大学无线电电子学系并获学士学位（CAS与北大碳基中心一致）。"
+        },
+        {
+          "source_id": "pku-penglianmao-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/jskx/201911/t20191121_4724707.html",
+          "event_id": "pku-penglianmao-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "Arizona State University",
+          "field": null,
+          "start": null,
+          "end": "1988",
+          "degree_awarded": true,
+          "degree_awarded_date": "1988",
+          "degree_awarding_institution": "Arizona State University",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/jskx/201911/t20191121_4724707.html",
+          "country": "美国",
+          "region": "overseas",
+          "source_region": "海外",
+          "continent": "北美洲",
+          "continent_code": "north_america",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类。",
+          "note": "1988年于美国亚利桑那州立大学获博士学位（CAS与北大碳基中心一致）。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "pku-penglianmao-ele",
+          "source_url": "https://ele.pku.edu.cn/info/1023/1050.htm",
+          "institution": "北京大学电子学院",
+          "title": "教授、院长、博士生导师",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "北京大学电子学院官网及碳基电子学研究中心均列示为现为电子学院教授、院长。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "academic_honors": [
+        {
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2019",
+          "source_id": "pku-penglianmao-ele",
+          "source_url": "https://ele.pku.edu.cn/info/1023/1050.htm",
+          "verification_status": "verified_award"
+        },
+        {
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金",
+          "year": "1994",
+          "source_id": "pku-penglianmao-pku",
+          "source_url": "https://www.pku.edu.cn/detail/2358.html",
+          "verification_status": "verified_award"
+        },
+        {
+          "kind": "changjiang",
+          "label": "长江学者特聘教授",
+          "year": "1999",
+          "source_id": "pku-penglianmao-pku",
+          "source_url": "https://www.pku.edu.cn/detail/2358.html",
+          "verification_status": "verified_award"
+        }
+      ],
+      "research_interests": [
+        "碳基电子学",
+        "物理电子学",
+        "材料物理"
+      ],
+      "sources": [
+        {
+          "id": "pku-penglianmao-ele",
+          "url": "https://ele.pku.edu.cn/info/1023/1050.htm",
+          "title": "彭练矛 - 北京大学电子学院",
+          "note": "2019年11月当选中国科学院院士；现为北京大学电子学院教授、院长、博导；1994首批国家杰青。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "pku-penglianmao-pku",
+          "url": "https://www.pku.edu.cn/detail/2358.html",
+          "title": "彭练矛 - 北京大学",
+          "note": "1994年获首批国家杰出青年科学基金资助，1999年入选首届教育部“长江学者奖励计划”特聘教授。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "pku-penglianmao-cas",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/jskx/201911/t20191121_4724707.html",
+          "title": "彭练矛 - 中国科学院学部与院士",
+          "note": "1982年北京大学无线电电子学系学士，1988年亚利桑那州立大学博士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "导师与代表性论文待后续官方来源补齐。"
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分职业档案（已核官方来源）",
+      "detail_count_eligible": true,
+      "fields_complete": false,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-pku-20261226-chem-ele4"
+    }
+  ],
+  "revisions": []
+}

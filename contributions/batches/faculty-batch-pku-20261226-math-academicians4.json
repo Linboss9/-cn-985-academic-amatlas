@@ -1,0 +1,501 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-pku-20261226-math-academicians4",
+  "school_id": "pku",
+  "retrieved_at": "2026-12-26",
+  "base_commit": "d93bde0d0b4e7a985dfe2e4ebbf25f3a3f875cd4",
+  "selection": "北京大学数学科学学院（pku-math）中科院院士批量发现：新增4位核实档案（姜伯驹、张恭庆、文兰、王诗宬）；候选待核4位（丁伟岳已故待标、朱小华、莫小欢、关启安）暂留本地名录。",
+  "metrics": {
+    "minutes": 20,
+    "discovered": 8,
+    "reviewed": 4,
+    "pending": 4
+  },
+  "org_units": [],
+  "people": [
+    {
+      "person_id": "pku-jiangboju",
+      "name": "姜伯驹",
+      "school_id": "pku",
+      "department_id": "pku-math",
+      "organization_id": "pku-math",
+      "department": "数学科学学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www.pku.edu.cn/detail/279.html",
+      "listed_role": "教授、中国科学院院士",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "pku-jiangboju-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1792050.html",
+          "event_id": "pku-jiangboju-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "北京大学",
+          "field": null,
+          "start": null,
+          "end": "1957",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按原学校所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1957年毕业于北京大学（1981年学位条例实施前，仅确认毕业，不推断授位）。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "pku-jiangboju-pku",
+          "source_url": "https://www.pku.edu.cn/detail/279.html",
+          "institution": "北京大学数学科学学院",
+          "title": "教授（1957年留校任教）",
+          "start": "1957",
+          "end": null,
+          "status": "source_reported",
+          "note": "历任北京大学数学科学学院院长（历史职务）。"
+        },
+        {
+          "source_id": "pku-jiangboju-pku",
+          "source_url": "https://www.pku.edu.cn/detail/279.html",
+          "institution": "北京大学数学科学学院",
+          "title": "院长",
+          "start": null,
+          "end": null,
+          "status": "historical_or_unconfirmed_current",
+          "note": "北京大学主页表述为“历任北京大学数学科学学院院长”。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "academic_honors": [
+        {
+          "kind": "cas",
+          "label": "中国科学院学部委员（院士）",
+          "year": "1980",
+          "source_id": "pku-jiangboju-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1792050.html",
+          "verification_status": "verified_award"
+        }
+      ],
+      "research_interests": [
+        "拓扑学中的不动点理论",
+        "低维拓扑学"
+      ],
+      "sources": [
+        {
+          "id": "pku-jiangboju-pku",
+          "url": "https://www.pku.edu.cn/detail/279.html",
+          "title": "姜伯驹 - 北京大学",
+          "note": "北京大学官方介绍页：1957年毕业于北京大学并留校任教，历任北京大学数学科学学院院长，中国科学院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "pku-jiangboju-cas",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1792050.html",
+          "title": "姜伯驹 - 中国科学院学部与院士",
+          "note": "1957年毕业于北京大学，1980年当选为中国科学院学部委员（院士）。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "1957年本科毕业早于1981年学位条例实施，degree_awarded 置空。",
+        "北京大学数学科学学院院长职务为历史任职（historical_or_unconfirmed_current）。",
+        "导师与代表性论文待后续官方来源补齐。"
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分职业档案（已核官方来源）",
+      "detail_count_eligible": true,
+      "fields_complete": false,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-pku-20261226-math-academicians4"
+    },
+    {
+      "person_id": "pku-zhanggongqing",
+      "name": "张恭庆",
+      "school_id": "pku",
+      "department_id": "pku-math",
+      "organization_id": "pku-math",
+      "department": "数学科学学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www.pku.edu.cn/detail/273.html",
+      "listed_role": "教授、中国科学院院士",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "pku-zhanggongqing-pku",
+          "source_url": "https://www.pku.edu.cn/detail/273.html",
+          "event_id": "pku-zhanggongqing-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "北京大学",
+          "field": "数学力学系",
+          "start": null,
+          "end": "1959",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按原学校所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1959年毕业于北京大学数学力学系（1981年学位条例实施前，仅确认毕业，不推断授位）。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "pku-zhanggongqing-pku",
+          "source_url": "https://www.pku.edu.cn/detail/273.html",
+          "institution": "北京大学数学科学学院",
+          "title": "教授（1959年留校任教）",
+          "start": "1959",
+          "end": null,
+          "status": "source_reported",
+          "note": "北京大学官方介绍页记载1959年留校任教。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "academic_honors": [
+        {
+          "kind": "cas",
+          "label": "中国科学院学部委员（院士）",
+          "year": "1991",
+          "source_id": "pku-zhanggongqing-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1791973.html",
+          "verification_status": "verified_award"
+        }
+      ],
+      "research_interests": [
+        "非线性泛函分析",
+        "非线性偏微分方程理论"
+      ],
+      "sources": [
+        {
+          "id": "pku-zhanggongqing-pku",
+          "url": "https://www.pku.edu.cn/detail/273.html",
+          "title": "张恭庆 - 北京大学",
+          "note": "北京大学官方介绍页：1959年毕业于北京大学数学力学系并留校任教，中国科学院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "pku-zhanggongqing-cas",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1791973.html",
+          "title": "张恭庆 - 中国科学院学部与院士",
+          "note": "1959年毕业于北京大学数学系，1991年当选为中国科学院学部委员（院士）。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "1959年本科毕业早于1981年学位条例实施，degree_awarded 置空。",
+        "导师与代表性论文待后续官方来源补齐。"
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分职业档案（已核官方来源）",
+      "detail_count_eligible": true,
+      "fields_complete": false,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-pku-20261226-math-academicians4"
+    },
+    {
+      "person_id": "pku-wenlan",
+      "name": "文兰",
+      "school_id": "pku",
+      "department_id": "pku-math",
+      "organization_id": "pku-math",
+      "department": "数学科学学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www.pku.edu.cn/detail/259.html",
+      "listed_role": "教授、中国科学院院士",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "pku-wenlan-pku",
+          "source_url": "https://www.pku.edu.cn/detail/259.html",
+          "event_id": "pku-wenlan-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "北京大学",
+          "field": "数学力学系",
+          "start": null,
+          "end": null,
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按原学校所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "pku.edu.cn 与 casad.cas.cn 记为1969年毕业于北京大学数学力学系，北大校史馆记为1970年毕业；年份存在来源冲突且早于1981年，故毕业年份与授位均置空。"
+        },
+        {
+          "source_id": "pku-wenlan-pku",
+          "source_url": "https://www.pku.edu.cn/detail/259.html",
+          "event_id": "pku-wenlan-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "北京大学",
+          "field": "数学系",
+          "start": null,
+          "end": "1981",
+          "degree_awarded": true,
+          "degree_awarded_date": "1981",
+          "degree_awarding_institution": "北京大学",
+          "degree_award_source_url": "https://www.pku.edu.cn/detail/259.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "北京大学官方介绍页明确记载1981年于北京大学数学系获硕士学位。"
+        },
+        {
+          "source_id": "pku-wenlan-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1791996.html",
+          "event_id": "pku-wenlan-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "Northwestern University",
+          "field": "数学",
+          "start": null,
+          "end": "1986",
+          "degree_awarded": true,
+          "degree_awarded_date": "1986",
+          "degree_awarding_institution": "Northwestern University",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1791996.html",
+          "country": "美国",
+          "region": "overseas",
+          "source_region": "海外",
+          "continent": "北美洲",
+          "continent_code": "north_america",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类。",
+          "note": "1986年获美国西北大学博士学位（pku.edu.cn 与 casad.cas.cn 一致）。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "pku-wenlan-pku",
+          "source_url": "https://www.pku.edu.cn/detail/259.html",
+          "institution": "北京大学数学科学学院",
+          "title": "教授（1988年起在北京大学数学学院工作）",
+          "start": "1988",
+          "end": null,
+          "status": "source_reported",
+          "note": "北京大学校史馆同样记载1988年起任教于北京大学，现为北京大学数学科学学院教授。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "academic_honors": [
+        {
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "1999",
+          "source_id": "pku-wenlan-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1791996.html",
+          "verification_status": "verified_award"
+        }
+      ],
+      "research_interests": [
+        "微分动力系统"
+      ],
+      "sources": [
+        {
+          "id": "pku-wenlan-pku",
+          "url": "https://www.pku.edu.cn/detail/259.html",
+          "title": "文兰 - 北京大学",
+          "note": "1969年毕业于北京大学数学力学系，1981年获北京大学数学系硕士学位，1986年获美国西北大学数学系博士学位，1988年起在北京大学数学学院工作。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "pku-wenlan-cas",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1791996.html",
+          "title": "文兰 - 中国科学院学部与院士",
+          "note": "1969年毕业于北京大学数学力学系，1986年获美国西北大学博士学位，1999年当选中国科学院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_academy_biography_read"
+        },
+        {
+          "id": "pku-wenlan-xsg",
+          "url": "https://www.xsg.pku.edu.cn/heros/sciences/detail/1123.html",
+          "title": "文兰 - 北京大学校史馆",
+          "note": "记载1970年毕业于北京大学（与 pku.edu.cn / casad 1969年存在年份差异），1988年起任教于北京大学数学科学学院。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "北京大学本科毕业年份在官方来源间存在冲突（pku.edu.cn 与 casad.cas.cn 记1969年，校史馆记1970年），且早于1981年，end 与 degree_awarded 均置空。",
+        "导师与代表性论文待后续官方来源补齐。"
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分职业档案（已核官方来源）",
+      "detail_count_eligible": true,
+      "fields_complete": false,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-pku-20261226-math-academicians4"
+    },
+    {
+      "person_id": "pku-wangshicheng",
+      "name": "王诗宬",
+      "school_id": "pku",
+      "department_id": "pku-math",
+      "organization_id": "pku-math",
+      "department": "数学科学学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www.pku.edu.cn/detail/238.html",
+      "listed_role": "教授、中国科学院院士",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "pku-wangshicheng-pku",
+          "source_url": "https://www.pku.edu.cn/detail/238.html",
+          "event_id": "pku-wangshicheng-edu-1",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "北京大学",
+          "field": null,
+          "start": null,
+          "end": "1981",
+          "degree_awarded": true,
+          "degree_awarded_date": "1981",
+          "degree_awarding_institution": "北京大学",
+          "degree_award_source_url": "https://www.pku.edu.cn/detail/238.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "北京大学官方介绍页明确记载1981年获北京大学硕士学位。"
+        },
+        {
+          "source_id": "pku-wangshicheng-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1792005.html",
+          "event_id": "pku-wangshicheng-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "University of California, Los Angeles",
+          "field": "数学",
+          "start": null,
+          "end": "1988",
+          "degree_awarded": true,
+          "degree_awarded_date": "1988",
+          "degree_awarding_institution": "University of California, Los Angeles",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1792005.html",
+          "country": "美国",
+          "region": "overseas",
+          "source_region": "海外",
+          "continent": "北美洲",
+          "continent_code": "north_america",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类。",
+          "note": "1988年于美国加州大学洛杉矶分校（UCLA）获博士学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "pku-wangshicheng-pku",
+          "source_url": "https://www.pku.edu.cn/detail/238.html",
+          "institution": "北京大学数学科学学院",
+          "title": "教授（1981年留校任教至今）",
+          "start": "1981",
+          "end": null,
+          "status": "source_reported",
+          "note": "北京大学官方介绍页记载“现为北京大学数学科学学院教授”。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "academic_honors": [
+        {
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2005",
+          "source_id": "pku-wangshicheng-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1792005.html",
+          "verification_status": "verified_award"
+        }
+      ],
+      "research_interests": [
+        "低维拓扑",
+        "几何群论",
+        "不动点理论",
+        "动力系统",
+        "代数拓扑"
+      ],
+      "sources": [
+        {
+          "id": "pku-wangshicheng-pku",
+          "url": "https://www.pku.edu.cn/detail/238.html",
+          "title": "王诗宬 - 北京大学",
+          "note": "1981年获北京大学硕士，1988年获加州大学洛杉矶分校博士，2002年入选长江学者奖励计划（未写明特聘/讲座/青年子类），2005年当选中国科学院院士，现为北京大学数学科学学院教授。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "pku-wangshicheng-cas",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/sxwl/200906/t20090624_1792005.html",
+          "title": "王诗宬 - 中国科学院学部与院士",
+          "note": "1988年于美国加州大学洛杉矶分校获博士学位，2005年当选中国科学院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "北京大学主页记“2002年入选长江学者奖励计划”，未明言特聘教授/讲座教授/青年学者具体子类，按严格白名单暂不写入 academic_honors。",
+        "本科毕业院校及年份、导师与代表性论文待后续官方来源补齐。"
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分职业档案（已核官方来源）",
+      "detail_count_eligible": true,
+      "fields_complete": false,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-pku-20261226-math-academicians4"
+    }
+  ],
+  "revisions": []
+}

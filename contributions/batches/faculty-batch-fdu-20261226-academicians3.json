@@ -1,0 +1,530 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-fdu-20261226-academicians3",
+  "school_id": "fdu",
+  "retrieved_at": "2026-12-26",
+  "base_commit": "9485a0f8b410a145578cd2198d60b55ac5761720",
+  "selection": "复旦大学信息科学与工程学院（fdu-it）及上海医学院（fdu-shmc）中科院院士批量发现：新增3位核实档案（金亚秋、葛均波、樊嘉）；候选待核2位（陈芬儿、包信和，均因跨校任职待协调暂缓）。",
+  "metrics": {
+    "minutes": 15,
+    "discovered": 5,
+    "reviewed": 3,
+    "pending": 2
+  },
+  "org_units": [
+    {
+      "id": "fdu-it",
+      "name": "信息科学与工程学院",
+      "type": "school",
+      "school_id": "fdu",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://emwlab.fudan.edu.cn/dd/a1/c6994a56737/page.htm"
+    },
+    {
+      "id": "fdu-shmc",
+      "name": "上海医学院",
+      "type": "school",
+      "school_id": "fdu",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://shmc.fudan.edu.cn/sygk/list.htm"
+    }
+  ],
+  "people": [
+    {
+      "person_id": "fdu-jinyaqiu",
+      "name": "金亚秋",
+      "school_id": "fdu",
+      "department_id": "fdu-it",
+      "organization_id": "fdu-it",
+      "department": "信息科学与工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://emwlab.fudan.edu.cn/dd/a1/c6994a56737/page.htm",
+      "listed_role": "教授、博士生导师、中国科学院院士",
+      "listed_title": "教授、博士生导师",
+      "education": [
+        {
+          "source_id": "fdu-jinyaqiu-emw",
+          "source_url": "https://emwlab.fudan.edu.cn/dd/a1/c6994a56737/page.htm",
+          "event_id": "fdu-jinyaqiu-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "北京大学",
+          "field": null,
+          "start": null,
+          "end": "1970",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按原学校所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1970年毕业于北京大学（1981年学位条例实施前，仅确认毕业，不推断授位）。"
+        },
+        {
+          "source_id": "fdu-jinyaqiu-emw",
+          "source_url": "https://emwlab.fudan.edu.cn/dd/a1/c6994a56737/page.htm",
+          "event_id": "fdu-jinyaqiu-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "Massachusetts Institute of Technology",
+          "field": "Electrical Engineering and Computer Science",
+          "start": null,
+          "end": "1982",
+          "degree_awarded": true,
+          "degree_awarded_date": "1982",
+          "degree_awarding_institution": "Massachusetts Institute of Technology",
+          "degree_award_source_url": "https://emwlab.fudan.edu.cn/dd/a1/c6994a56737/page.htm",
+          "country": "美国",
+          "region": "overseas",
+          "source_region": "海外",
+          "continent": "北美洲",
+          "continent_code": "north_america",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类。",
+          "note": "1982年获MIT电气工程与计算机科学系科学硕士学位（MS）。"
+        },
+        {
+          "source_id": "fdu-jinyaqiu-emw",
+          "source_url": "https://emwlab.fudan.edu.cn/dd/a1/c6994a56737/page.htm",
+          "event_id": "fdu-jinyaqiu-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "Massachusetts Institute of Technology",
+          "field": "Electrical Engineering and Computer Science",
+          "start": null,
+          "end": "1985",
+          "degree_awarded": true,
+          "degree_awarded_date": "1985",
+          "degree_awarding_institution": "Massachusetts Institute of Technology",
+          "degree_award_source_url": "https://emwlab.fudan.edu.cn/dd/a1/c6994a56737/page.htm",
+          "country": "美国",
+          "region": "overseas",
+          "source_region": "海外",
+          "continent": "北美洲",
+          "continent_code": "north_america",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类。",
+          "note": "1985年获MIT电气工程与计算机科学系博士学位（PhD）；中间1983年另获电气工程师（EE）学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "fdu-jinyaqiu-lib",
+          "source_url": "https://library.fudan.edu.cn/e6/a7/c42723a517799/page.htm",
+          "institution": "复旦大学信息科学与工程学院",
+          "title": "教授、博士生导师",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "复旦大学图书馆（2023-11）及电磁波信息科学教育部重点实验室页面列示。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "academic_honors": [
+        {
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2011",
+          "source_id": "fdu-jinyaqiu-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/xxjs/201112/t20111213_3412391.html",
+          "verification_status": "verified_award"
+        }
+      ],
+      "research_interests": [
+        "电磁场与电磁波",
+        "电磁散射与辐射传输",
+        "空间微波遥感定量信息技术"
+      ],
+      "sources": [
+        {
+          "id": "fdu-jinyaqiu-emw",
+          "url": "https://emwlab.fudan.edu.cn/dd/a1/c6994a56737/page.htm",
+          "title": "金亚秋 - 复旦大学电磁波信息科学教育部重点实验室",
+          "note": "1970年毕业于北京大学；获MIT科学硕士（MS 1982）、电气工程师（EE 1983）、博士（PhD 1985）学位。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "fdu-jinyaqiu-lib",
+          "url": "https://library.fudan.edu.cn/e6/a7/c42723a517799/page.htm",
+          "title": "金亚秋 - 复旦大学图书馆",
+          "note": "复旦大学教授；1970年毕业于北京大学，1985年获MIT博士学位，2011年当选中国科学院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "fdu-jinyaqiu-cas",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/xxjs/201112/t20111213_3412391.html",
+          "title": "金亚秋 - 中国科学院学部与院士",
+          "note": "2011年当选为中国科学院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "1970年北京大学本科毕业早于1981年学位条例实施，degree_awarded 置空。",
+        "导师与代表性论文待后续官方来源补齐。"
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分职业档案（已核官方来源）",
+      "detail_count_eligible": true,
+      "fields_complete": false,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-fdu-20261226-academicians3"
+    },
+    {
+      "person_id": "fdu-gejunbo",
+      "name": "葛均波",
+      "school_id": "fdu",
+      "department_id": "fdu-shmc",
+      "organization_id": "fdu-shmc",
+      "department": "上海医学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://shmc.fudan.edu.cn/2021/1210/c2156a123632/page.htm",
+      "listed_role": "教授、博士生导师、中国科学院院士",
+      "listed_title": "教授、博士生导师",
+      "education": [
+        {
+          "source_id": "fdu-gejunbo-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/smkx/201112/t20111213_3412370.html",
+          "event_id": "fdu-gejunbo-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "青岛医学院",
+          "field": null,
+          "start": null,
+          "end": "1984",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按原学校所在地分类。",
+          "note": "1984年毕业于青岛医学院（CAS原文仅述毕业，未明言学士授位，故置空）。"
+        },
+        {
+          "source_id": "fdu-gejunbo-shmc",
+          "source_url": "https://shmc.fudan.edu.cn/2021/1210/c2156a123632/page.htm",
+          "event_id": "fdu-gejunbo-edu-2",
+          "event_kind": "graduate_study",
+          "degree": null,
+          "institution": "上海医科大学",
+          "field": null,
+          "start": null,
+          "end": "1990",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按原学校所在地分类（上海医科大学后并入复旦大学）。",
+          "note": "1990年毕业于上海医科大学（SHMC原文仅述毕业，未明言授位，故置空）。"
+        },
+        {
+          "source_id": "fdu-gejunbo-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/smkx/201112/t20111213_3412370.html",
+          "event_id": "fdu-gejunbo-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "Johannes Gutenberg University Mainz",
+          "field": "医学",
+          "start": null,
+          "end": "1993",
+          "degree_awarded": true,
+          "degree_awarded_date": "1993",
+          "degree_awarding_institution": "Johannes Gutenberg University Mainz",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/smkx/201112/t20111213_3412370.html",
+          "country": "德国",
+          "region": "overseas",
+          "source_region": "海外",
+          "continent": "欧洲",
+          "continent_code": "europe",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类。",
+          "note": "1993年于德国美因茨大学获医学博士学位（CAS与复旦IBS一致）。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "fdu-gejunbo-shmc",
+          "source_url": "https://shmc.fudan.edu.cn/2021/1210/c2156a123632/page.htm",
+          "institution": "复旦大学附属中山医院",
+          "title": "教授、博士生导师",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "复旦大学上海医学院院士风采页面列示。"
+        },
+        {
+          "source_id": "fdu-gejunbo-ibs",
+          "source_url": "https://ibs.fudan.edu.cn/ab/33/c21163a240435/page.htm",
+          "institution": "复旦大学附属中山医院",
+          "title": "心内科主任、上海市心血管病研究所所长",
+          "start": null,
+          "end": null,
+          "status": "historical_or_unconfirmed_current",
+          "note": "旧个人简介页所载行政职务，现任状态待最新官方领导名录核实。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "academic_honors": [
+        {
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2011",
+          "source_id": "fdu-gejunbo-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/smkx/201112/t20111213_3412370.html",
+          "verification_status": "verified_award"
+        },
+        {
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": null,
+          "source_id": "fdu-gejunbo-shmc",
+          "source_url": "https://shmc.fudan.edu.cn/2021/1210/c2156a123632/page.htm",
+          "verification_status": "verified_award"
+        },
+        {
+          "kind": "changjiang",
+          "label": "长江学者特聘教授",
+          "year": null,
+          "source_id": "fdu-gejunbo-shmc",
+          "source_url": "https://shmc.fudan.edu.cn/2021/1210/c2156a123632/page.htm",
+          "verification_status": "verified_award"
+        }
+      ],
+      "research_interests": [
+        "介入性心脏病学",
+        "血管内超声",
+        "冠心病发病机制与诊疗"
+      ],
+      "sources": [
+        {
+          "id": "fdu-gejunbo-shmc",
+          "url": "https://shmc.fudan.edu.cn/2021/1210/c2156a123632/page.htm",
+          "title": "葛均波 - 复旦大学上海医学院",
+          "note": "复旦大学附属中山医院教授、博导、长江学者特聘教授、国家杰出青年基金获得者；1990年毕业于上海医科大学，2011年当选中国科学院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "fdu-gejunbo-ibs",
+          "url": "https://ibs.fudan.edu.cn/ab/33/c21163a240435/page.htm",
+          "title": "葛均波 - 复旦大学生物医学研究院",
+          "note": "1993年德国美因茨大学医学博士；记载历史行政职务，现任待核。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "fdu-gejunbo-cas",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/smkx/201112/t20111213_3412370.html",
+          "title": "葛均波 - 中国科学院学部与院士",
+          "note": "1984年毕业于青岛医学院，1993年于德国美因茨大学获博士学位，2011年当选中国科学院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "国家杰青与长江学者特聘教授入选年份在官方简介中未披露，year 置空。",
+        "1984年青岛医学院、1990年上海医科大学仅述毕业，degree_awarded 置空。",
+        "行政职务（含历史上兼任职务）待对照最新官方领导名录核实，已标 historical_or_unconfirmed_current。"
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分职业档案（已核官方来源）",
+      "detail_count_eligible": true,
+      "fields_complete": false,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-fdu-20261226-academicians3"
+    },
+    {
+      "person_id": "fdu-fanjia",
+      "name": "樊嘉",
+      "school_id": "fdu",
+      "department_id": "fdu-shmc",
+      "organization_id": "fdu-shmc",
+      "department": "上海医学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://shmc.fudan.edu.cn/2021/1210/c2156a123635/page.htm",
+      "listed_role": "教授、主任医师、博士生导师、中国科学院院士",
+      "listed_title": "教授、主任医师、博士生导师",
+      "education": [
+        {
+          "source_id": "fdu-fanjia-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/smkx/201711/t20171129_4625064.html",
+          "event_id": "fdu-fanjia-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "南通医学院",
+          "field": null,
+          "start": null,
+          "end": "1983",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按原学校所在地分类。",
+          "note": "1983年毕业于南通医学院（CAS原文仅述毕业，未明言学士授位，故置空）。"
+        },
+        {
+          "source_id": "fdu-fanjia-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/smkx/201711/t20171129_4625064.html",
+          "event_id": "fdu-fanjia-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "南京铁道医学院",
+          "field": null,
+          "start": null,
+          "end": "1989",
+          "degree_awarded": true,
+          "degree_awarded_date": "1989",
+          "degree_awarding_institution": "南京铁道医学院",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/smkx/201711/t20171129_4625064.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类。",
+          "note": "1989年于南京铁道医学院获硕士学位。"
+        },
+        {
+          "source_id": "fdu-fanjia-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/smkx/201711/t20171129_4625064.html",
+          "event_id": "fdu-fanjia-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "上海医科大学",
+          "field": null,
+          "start": null,
+          "end": "1995",
+          "degree_awarded": true,
+          "degree_awarded_date": "1995",
+          "degree_awarding_institution": "上海医科大学",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/smkx/201711/t20171129_4625064.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类（上海医科大学后并入复旦大学）。",
+          "note": "1995年于上海医科大学获博士学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "fdu-fanjia-shmc",
+          "source_url": "https://shmc.fudan.edu.cn/2021/1210/c2156a123635/page.htm",
+          "institution": "复旦大学附属中山医院",
+          "title": "主任医师、教授、博士生导师",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "复旦大学上海医学院页面列示。"
+        },
+        {
+          "source_id": "fdu-fanjia-shmc",
+          "source_url": "https://shmc.fudan.edu.cn/2021/1210/c2156a123635/page.htm",
+          "institution": "复旦大学附属中山医院",
+          "title": "院长",
+          "start": null,
+          "end": null,
+          "status": "historical_or_unconfirmed_current",
+          "note": "2021-12 页面所载院长职务，现任状态待最新官方领导名录核实。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "academic_honors": [
+        {
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2017",
+          "source_id": "fdu-fanjia-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/smkx/201711/t20171129_4625064.html",
+          "verification_status": "verified_award"
+        }
+      ],
+      "research_interests": [
+        "肝胆肿瘤临床诊治",
+        "肝脏移植",
+        "肝癌转移复发机制及转化研究"
+      ],
+      "sources": [
+        {
+          "id": "fdu-fanjia-shmc",
+          "url": "https://shmc.fudan.edu.cn/2021/1210/c2156a123635/page.htm",
+          "title": "樊嘉 - 复旦大学上海医学院",
+          "note": "2021-12发布：主任医师、教授、博士生导师，复旦大学附属中山医院院长（历史/待核）。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "fdu-fanjia-cas",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/smkx/201711/t20171129_4625064.html",
+          "title": "樊嘉 - 中国科学院学部与院士",
+          "note": "1983年毕业于南通医学院，1989年南京铁道医学院硕士，1995年上海医科大学博士，2017年当选中国科学院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "1983年南通医学院仅述毕业，degree_awarded 置空待直接授位来源。",
+        "2021年页面所载附属中山医院院长职务已标 historical_or_unconfirmed_current。",
+        "导师与代表性论文待后续官方来源补齐。"
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分职业档案（已核官方来源）",
+      "detail_count_eligible": true,
+      "fields_complete": false,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-fdu-20261226-academicians3"
+    }
+  ],
+  "revisions": []
+}

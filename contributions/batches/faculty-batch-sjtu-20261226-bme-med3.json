@@ -1,0 +1,355 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-sjtu-20261226-bme-med3",
+  "school_id": "sjtu",
+  "retrieved_at": "2026-12-26",
+  "base_commit": "6ef0388ff8237f7fe5eba82c7b965ab0acd66ba8",
+  "selection": "上海交通大学生物医学工程学院（sjtu-bme）及医学院（sjtu-med）中国工程院院士批量发现：新增3位核实档案（陈亚珠、张志愿、杨胜利）；候选待核3位（王振义、陈竺、郑平）。",
+  "metrics": {
+    "minutes": 15,
+    "discovered": 6,
+    "reviewed": 3,
+    "pending": 3
+  },
+  "org_units": [
+    {
+      "id": "sjtu-bme",
+      "name": "生物医学工程学院",
+      "type": "school",
+      "school_id": "sjtu",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://bme.sjtu.edu.cn/Web/FacultyDetail/12"
+    },
+    {
+      "id": "sjtu-med",
+      "name": "医学院",
+      "type": "school",
+      "school_id": "sjtu",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://news.sjtu.edu.cn/jdyw/20211118/162789.html"
+    }
+  ],
+  "people": [
+    {
+      "person_id": "sjtu-chenyazhu",
+      "name": "陈亚珠",
+      "school_id": "sjtu",
+      "department_id": "sjtu-bme",
+      "organization_id": "sjtu-bme",
+      "department": "生物医学工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://bme.sjtu.edu.cn/Web/FacultyDetail/12",
+      "listed_role": "讲席教授、生物医学工程学院名誉院长、中国工程院院士",
+      "listed_title": "讲席教授",
+      "education": [
+        {
+          "source_id": "sjtu-chenyazhu-bme",
+          "source_url": "https://bme.sjtu.edu.cn/Web/FacultyDetail/12",
+          "event_id": "sjtu-chenyazhu-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "上海交通大学",
+          "field": "电机工程系",
+          "start": null,
+          "end": "1962",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按原学校所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1962年毕业于上海交通大学电机工程系（早于1981年学位条例实施，cae.cn简写“获学士学位”，按严格口径degree_awarded置空）。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "sjtu-chenyazhu-bme",
+          "source_url": "https://bme.sjtu.edu.cn/Web/FacultyDetail/12",
+          "institution": "上海交通大学生物医学工程学院",
+          "title": "讲席教授、名誉院长",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "上海交通大学生物医学工程学院师资主页列示。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "academic_honors": [
+        {
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "1996",
+          "source_id": "sjtu-chenyazhu-news",
+          "source_url": "https://news.sjtu.edu.cn/jdyw/20251217/218132.html",
+          "verification_status": "verified_award"
+        }
+      ],
+      "research_interests": [
+        "高电压技术",
+        "生物医学工程",
+        "无创伤医疗技术"
+      ],
+      "sources": [
+        {
+          "id": "sjtu-chenyazhu-bme",
+          "url": "https://bme.sjtu.edu.cn/Web/FacultyDetail/12",
+          "title": "陈亚珠 - 上海交通大学生物医学工程学院",
+          "note": "1962年毕业于上海交通大学电机工程系；讲席教授、生物医学工程学院名誉院长。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "sjtu-chenyazhu-cae",
+          "url": "https://www.cae.cn/cae/html/main/colys/12690033.html",
+          "title": "陈亚珠 - 中国工程院",
+          "note": "高电压技术与生物医学工程专家，1962年毕业。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_academy_biography_read"
+        },
+        {
+          "id": "sjtu-chenyazhu-news",
+          "url": "https://news.sjtu.edu.cn/jdyw/20251217/218132.html",
+          "title": "[交叉融合医工同行]陈亚珠：人生“三搏”推动无创医疗跨越发展",
+          "note": "2025-12-17：1996年当选中国工程院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "1962年上海交通大学电机工程系毕业早于1981年学位条例实施（cae.cn简写“获学士学位”），degree 与 degree_awarded 置空。",
+        "导师与代表性论文待后续官方来源补齐。"
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分职业档案（已核官方来源）",
+      "detail_count_eligible": true,
+      "fields_complete": false,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-sjtu-20261226-bme-med3"
+    },
+    {
+      "person_id": "sjtu-zhangzhiyuan",
+      "name": "张志愿",
+      "school_id": "sjtu",
+      "department_id": "sjtu-med",
+      "organization_id": "sjtu-med",
+      "department": "医学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www.sjtu.edu.cn/zggcyys/20181024/86177.html",
+      "listed_role": "特聘教授、主任医师、博士生导师、中国工程院院士",
+      "listed_title": "特聘教授、主任医师、博士生导师",
+      "education": [
+        {
+          "source_id": "sjtu-zhangzhiyuan-sjtu",
+          "source_url": "https://www.sjtu.edu.cn/zggcyys/20181024/86177.html",
+          "event_id": "sjtu-zhangzhiyuan-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "上海第二医学院",
+          "field": "口腔系",
+          "start": null,
+          "end": "1975",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按原学校所在地分类（上海第二医学院后为上海第二医科大学并入上海交通大学）。",
+          "note": "1975年毕业于上海第二医学院口腔系（1981年学位条例实施前，仅确认毕业，不推断授位）。"
+        },
+        {
+          "source_id": "sjtu-zhangzhiyuan-cae",
+          "source_url": "https://www.cae.cn/cae/html/main/colys/47860801.html",
+          "event_id": "sjtu-zhangzhiyuan-edu-2",
+          "event_kind": "degree",
+          "degree": "医学博士",
+          "institution": "上海第二医科大学",
+          "field": "口腔颌面外科学",
+          "start": null,
+          "end": "1991",
+          "degree_awarded": true,
+          "degree_awarded_date": "1991",
+          "degree_awarding_institution": "上海第二医科大学",
+          "degree_award_source_url": "https://www.cae.cn/cae/html/main/colys/47860801.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类（上海第二医科大学后并入上海交通大学）。",
+          "note": "1991年毕业于上海第二医科大学，获医学博士学位（SJTU与CAE一致）。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "sjtu-zhangzhiyuan-sjtu",
+          "source_url": "https://www.sjtu.edu.cn/zggcyys/20181024/86177.html",
+          "institution": "上海交通大学医学院附属第九人民医院",
+          "title": "特聘教授、主任医师、博士生导师",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "上海交通大学中国工程院院士官方主页列示。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "academic_honors": [
+        {
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2015",
+          "source_id": "sjtu-zhangzhiyuan-cae",
+          "source_url": "https://www.cae.cn/cae/html/main/colys/47860801.html",
+          "verification_status": "verified_award"
+        }
+      ],
+      "research_interests": [
+        "口腔颌面外科学",
+        "口腔颌面部与头颈部肿瘤",
+        "脉管畸形"
+      ],
+      "sources": [
+        {
+          "id": "sjtu-zhangzhiyuan-sjtu",
+          "url": "https://www.sjtu.edu.cn/zggcyys/20181024/86177.html",
+          "title": "张志愿 - 中国工程院院士 - 上海交通大学",
+          "note": "1975年毕业于上海第二医学院口腔系，1991年获医学博士学位；特聘教授、附属第九人民医院主任医师。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "sjtu-zhangzhiyuan-cae",
+          "url": "https://www.cae.cn/cae/html/main/colys/47860801.html",
+          "title": "张志愿 - 中国工程院",
+          "note": "1991年毕业于上海第二医科大学获博士学位，2015年当选中国工程院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "1975年上海第二医学院口腔系毕业早于1981年学位条例实施，degree_awarded 置空。",
+        "导师与代表性论文待后续官方来源补齐。"
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分职业档案（已核官方来源）",
+      "detail_count_eligible": true,
+      "fields_complete": false,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-sjtu-20261226-bme-med3"
+    },
+    {
+      "person_id": "sjtu-yangshengli",
+      "name": "杨胜利",
+      "school_id": "sjtu",
+      "department_id": "sjtu-med",
+      "organization_id": "sjtu-med",
+      "department": "医学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www.sjtu.edu.cn/zggcyys/20181024/86155.html",
+      "listed_role": "教授、中国工程院院士",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "sjtu-yangshengli-sjtu",
+          "source_url": "https://www.sjtu.edu.cn/zggcyys/20181024/86155.html",
+          "event_id": "sjtu-yangshengli-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "华东理工大学",
+          "field": null,
+          "start": null,
+          "end": "1962",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按原学校所在地分类。",
+          "note": "1962年毕业于华东理工大学（1981年学位条例实施前，仅确认毕业，不推断授位）。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "sjtu-yangshengli-sjtu",
+          "source_url": "https://www.sjtu.edu.cn/zggcyys/20181024/86155.html",
+          "institution": "上海交通大学肿瘤研究所癌基因及相关基因国家重点实验室",
+          "title": "学术委员会主任",
+          "start": null,
+          "end": null,
+          "status": "historical_or_unconfirmed_current",
+          "note": "2018-10页面所载兼任职务，现任状态待最新官方领导名录核实。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "academic_honors": [
+        {
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "1997",
+          "source_id": "sjtu-yangshengli-sjtu",
+          "source_url": "https://www.sjtu.edu.cn/zggcyys/20181024/86155.html",
+          "verification_status": "verified_award"
+        }
+      ],
+      "research_interests": [
+        "医药生物技术",
+        "肿瘤与分子生物学"
+      ],
+      "sources": [
+        {
+          "id": "sjtu-yangshengli-sjtu",
+          "url": "https://www.sjtu.edu.cn/zggcyys/20181024/86155.html",
+          "title": "杨胜利 - 中国工程院院士 - 上海交通大学",
+          "note": "1962年毕业于华东理工大学，1997年当选为中国工程院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "1962年华东理工大学毕业早于1981年学位条例实施，degree_awarded 置空。",
+        "2018年页面所载学术委员会主任等行政职务已标 historical_or_unconfirmed_current。",
+        "导师与代表性论文待后续官方来源补齐。"
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分职业档案（已核官方来源）",
+      "detail_count_eligible": true,
+      "fields_complete": false,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-sjtu-20261226-bme-med3"
+    }
+  ],
+  "revisions": []
+}

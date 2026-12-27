@@ -1,0 +1,427 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-fdu-20261226-shmc3",
+  "school_id": "fdu",
+  "retrieved_at": "2026-12-26",
+  "base_commit": "c0e44491f24596c0cdea0a9dd1e3b27729cf8f3b",
+  "selection": "复旦大学上海医学院（fdu-shmc）两院院士批量发现：新增3位在世核实档案（闻玉梅、周良辅、马兰）；候选待核3位（顾玉东[2025已故]、王威琪[2022已故]、汤钊猷）。",
+  "metrics": {
+    "minutes": 15,
+    "discovered": 6,
+    "reviewed": 3,
+    "pending": 3
+  },
+  "org_units": [
+    {
+      "id": "fdu-shmc",
+      "name": "上海医学院",
+      "type": "school",
+      "school_id": "fdu",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://shmc.fudan.edu.cn/sygk/list.htm"
+    }
+  ],
+  "people": [
+    {
+      "person_id": "fdu-wenyumei",
+      "name": "闻玉梅",
+      "school_id": "fdu",
+      "department_id": "fdu-shmc",
+      "organization_id": "fdu-shmc",
+      "department": "上海医学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://shmc.fudan.edu.cn/sygk/list.htm",
+      "listed_role": "教授、博士生导师、中国工程院院士",
+      "listed_title": "教授、博士生导师",
+      "education": [
+        {
+          "source_id": "fdu-wenyumei-shmc",
+          "source_url": "https://shmc.fudan.edu.cn/sygk/list.htm",
+          "event_id": "fdu-wenyumei-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "上海第一医学院",
+          "field": null,
+          "start": null,
+          "end": "1956",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按原学校所在地分类（上海第一医学院后为上海医科大学并入复旦大学）。",
+          "note": "1956年毕业于上海第一医学院（1981年学位条例实施前，仅确认毕业，不推断授位）。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "fdu-wenyumei-shmc",
+          "source_url": "https://shmc.fudan.edu.cn/sygk/list.htm",
+          "institution": "复旦大学上海医学院",
+          "title": "教授、博士生导师",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "复旦大学上海医学院院士风采页面及中国工程院2022小传列示。"
+        },
+        {
+          "source_id": "fdu-wenyumei-cae",
+          "source_url": "https://www.cae.cn/cae/html/main/col336/2022-03/29/20220329085456527805768_1.html",
+          "institution": "教育部/卫健委医学分子病毒学重点实验室",
+          "title": "主任",
+          "start": null,
+          "end": null,
+          "status": "historical_or_unconfirmed_current",
+          "note": "中国工程院2022-03小传记载为“曾任”重点实验室主任。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "academic_honors": [
+        {
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "1999",
+          "source_id": "fdu-wenyumei-cae",
+          "source_url": "https://www.cae.cn/cae/html/main/col336/2022-03/29/20220329085456527805768_1.html",
+          "verification_status": "verified_award"
+        }
+      ],
+      "research_interests": [
+        "医学微生物学",
+        "医学分子病毒学",
+        "乙型肝炎防治"
+      ],
+      "sources": [
+        {
+          "id": "fdu-wenyumei-shmc",
+          "url": "https://shmc.fudan.edu.cn/sygk/list.htm",
+          "title": "院士风采 - 复旦大学上海医学院",
+          "note": "复旦大学教授、博士研究生导师，1956年毕业于上海第一医学院。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "fdu-wenyumei-cae",
+          "url": "https://www.cae.cn/cae/html/main/col336/2022-03/29/20220329085456527805768_1.html",
+          "title": "闻玉梅：科研的目的是为人民服务 - 中国工程院",
+          "note": "医学微生物学家，1999年当选为中国工程院院士，曾任医学分子病毒学重点实验室主任。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "1956年上海第一医学院本科毕业早于1981年学位条例实施，degree_awarded 置空。",
+        "重点实验室主任为历史任职（historical_or_unconfirmed_current）。",
+        "导师与代表性论文待后续官方来源补齐。"
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分职业档案（已核官方来源）",
+      "detail_count_eligible": true,
+      "fields_complete": false,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-fdu-20261226-shmc3"
+    },
+    {
+      "person_id": "fdu-zhouliangfu",
+      "name": "周良辅",
+      "school_id": "fdu",
+      "department_id": "fdu-shmc",
+      "organization_id": "fdu-shmc",
+      "department": "上海医学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://ist.fudan.edu.cn/Data/View/1422",
+      "listed_role": "教授、博士生导师、中国工程院院士",
+      "listed_title": "教授、博士生导师",
+      "education": [
+        {
+          "source_id": "fdu-zhouliangfu-ist",
+          "source_url": "https://ist.fudan.edu.cn/Data/View/1422",
+          "event_id": "fdu-zhouliangfu-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "上海第一医学院",
+          "field": "医学系",
+          "start": null,
+          "end": "1965",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按原学校所在地分类（上海第一医学院后为上海医科大学并入复旦大学）。",
+          "note": "1965年毕业于上海第一医学院医学系（1981年学位条例实施前，仅确认毕业，不推断授位）。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "fdu-zhouliangfu-shmc",
+          "source_url": "https://shmc.fudan.edu.cn/2021/1210/c2157a123629/page.htm",
+          "institution": "复旦大学附属华山医院",
+          "title": "教授、博士生导师",
+          "start": "1965",
+          "end": null,
+          "status": "source_reported",
+          "note": "复旦大学上海医学院及科研院页面列示。"
+        },
+        {
+          "source_id": "fdu-zhouliangfu-shmc",
+          "source_url": "https://shmc.fudan.edu.cn/2021/1210/c2157a123629/page.htm",
+          "institution": "上海市神经外科临床医学中心",
+          "title": "主任",
+          "start": null,
+          "end": null,
+          "status": "historical_or_unconfirmed_current",
+          "note": "2021-12页面所载中心主任职务，现任状态待最新领导名录核实。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "academic_honors": [
+        {
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2009",
+          "source_id": "fdu-zhouliangfu-cae",
+          "source_url": "https://www.cae.cn/cae/html/main/col284/2012-02/27/20120227140304000962108_1.html",
+          "verification_status": "verified_award"
+        }
+      ],
+      "research_interests": [
+        "神经外科",
+        "脑血管病与颅脑肿瘤诊治"
+      ],
+      "sources": [
+        {
+          "id": "fdu-zhouliangfu-ist",
+          "url": "https://ist.fudan.edu.cn/Data/View/1422",
+          "title": "周良辅 - 复旦大学科学技术研究院",
+          "note": "1965年上海第一医学院医学系毕业，2009年当选中国工程院院士，所属复旦大学附属华山医院。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "fdu-zhouliangfu-shmc",
+          "url": "https://shmc.fudan.edu.cn/2021/1210/c2157a123629/page.htm",
+          "title": "周良辅 - 复旦大学上海医学院",
+          "note": "2021-12发布：附属华山医院教授、博导，2009年中国工程院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "fdu-zhouliangfu-cae",
+          "url": "https://www.cae.cn/cae/html/main/col284/2012-02/27/20120227140304000962108_1.html",
+          "title": "中国工程院2009年当选院士名单",
+          "note": "周良辅，复旦大学附属华山医院，2009年当选中国工程院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_academy_list_read"
+        }
+      ],
+      "unknowns": [
+        "1965年上海第一医学院本科毕业早于1981年学位条例实施，degree_awarded 置空。",
+        "2021年页面所载中心主任职务已标 historical_or_unconfirmed_current。",
+        "导师与代表性论文待后续官方来源补齐。"
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分职业档案（已核官方来源）",
+      "detail_count_eligible": true,
+      "fields_complete": false,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-fdu-20261226-shmc3"
+    },
+    {
+      "person_id": "fdu-malan",
+      "name": "马兰",
+      "school_id": "fdu",
+      "department_id": "fdu-shmc",
+      "organization_id": "fdu-shmc",
+      "department": "上海医学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://basicmed.fudan.edu.cn/c8/d7/c28574a444631/page.htm",
+      "listed_role": "教授、脑科学研究院院长、中国科学院院士",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "fdu-malan-basicmed",
+          "source_url": "https://basicmed.fudan.edu.cn/c8/d7/c28574a444631/page.htm",
+          "event_id": "fdu-malan-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "沈阳药科大学",
+          "field": "药学",
+          "start": "1978",
+          "end": "1982",
+          "degree_awarded": true,
+          "degree_awarded_date": "1982",
+          "degree_awarding_institution": "沈阳药科大学",
+          "degree_award_source_url": "https://basicmed.fudan.edu.cn/c8/d7/c28574a444631/page.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类（当时校名为沈阳药学院）。",
+          "note": "1978.02-1982.01 沈阳药科大学药学专业学士。"
+        },
+        {
+          "source_id": "fdu-malan-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/smkx/201911/t20191121_4724678.html",
+          "event_id": "fdu-malan-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "中国医科大学",
+          "field": "免疫学",
+          "start": "1982",
+          "end": "1984",
+          "degree_awarded": true,
+          "degree_awarded_date": "1984",
+          "degree_awarding_institution": "中国医科大学",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/smkx/201911/t20191121_4724678.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类。",
+          "note": "1984年于中国医科大学获免疫学硕士学位。"
+        },
+        {
+          "source_id": "fdu-malan-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/smkx/201911/t20191121_4724678.html",
+          "event_id": "fdu-malan-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "University of North Carolina at Chapel Hill",
+          "field": "生物化学",
+          "start": "1986",
+          "end": "1990",
+          "degree_awarded": true,
+          "degree_awarded_date": "1990",
+          "degree_awarding_institution": "University of North Carolina at Chapel Hill",
+          "degree_award_source_url": "https://casad.cas.cn/ysxx2022/ysmd/smkx/201911/t20191121_4724678.html",
+          "country": "美国",
+          "region": "overseas",
+          "source_region": "海外",
+          "continent": "北美洲",
+          "continent_code": "north_america",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类。",
+          "note": "1990年获美国北卡罗来纳大学教堂山分校生物化学博士学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "fdu-malan-basicmed",
+          "source_url": "https://basicmed.fudan.edu.cn/c8/d7/c28574a444631/page.htm",
+          "institution": "复旦大学上海医学院",
+          "title": "教授",
+          "start": "1995",
+          "end": null,
+          "status": "source_reported",
+          "note": "1995年12月起任上海医科大学/复旦大学上海医学院教授至今。"
+        },
+        {
+          "source_id": "fdu-malan-ghforum",
+          "source_url": "https://ghforum.fudan.edu.cn/e1/37/c13206a123191/page.htm",
+          "institution": "复旦大学脑科学研究院",
+          "title": "院长",
+          "start": "2007",
+          "end": null,
+          "status": "source_reported",
+          "note": "2026-12-21 复旦大学光华青年学者论坛页面确认现任院长为马兰院士。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "academic_honors": [
+        {
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2019",
+          "source_id": "fdu-malan-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/smkx/201911/t20191121_4724678.html",
+          "verification_status": "verified_award"
+        },
+        {
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金",
+          "year": "1999",
+          "source_id": "fdu-malan-basicmed",
+          "source_url": "https://basicmed.fudan.edu.cn/c8/d7/c28574a444631/page.htm",
+          "verification_status": "verified_award"
+        }
+      ],
+      "research_interests": [
+        "神经药理学",
+        "药物成瘾机制",
+        "记忆形成与提取机制"
+      ],
+      "sources": [
+        {
+          "id": "fdu-malan-basicmed",
+          "url": "https://basicmed.fudan.edu.cn/c8/d7/c28574a444631/page.htm",
+          "title": "马兰 - 复旦大学基础医学院",
+          "note": "1982沈阳药科大学学士，1984中国医科大学硕士，1990北卡罗来纳大学博士，1999国家杰青。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "fdu-malan-cas",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/smkx/201911/t20191121_4724678.html",
+          "title": "马兰 - 中国科学院学部与院士",
+          "note": "1982沈阳药学院毕业，1984中国医科大学硕士，1990 UNC-Chapel Hill博士，2019年中科院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_academy_biography_read"
+        },
+        {
+          "id": "fdu-malan-ghforum",
+          "url": "https://ghforum.fudan.edu.cn/e1/37/c13206a123191/page.htm",
+          "title": "脑功能与脑疾病前沿分论坛 - 复旦大学光华青年学者论坛",
+          "note": "2026-12-21：复旦大学脑科学研究院现任院长为中国科学院院士马兰教授。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "导师与代表性论文待后续官方来源补齐。"
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分职业档案（已核官方来源）",
+      "detail_count_eligible": true,
+      "fields_complete": false,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-fdu-20261226-shmc3"
+    }
+  ],
+  "revisions": []
+}

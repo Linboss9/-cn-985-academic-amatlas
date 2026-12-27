@@ -1,0 +1,641 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-zju-20261226-academicians4",
+  "school_id": "zju",
+  "retrieved_at": "2026-12-26",
+  "base_commit": "c5927b28a59e8e4290ed78048909adfa4ffd174e",
+  "selection": "浙江大学材料（zju-mse）、地球科学（zju-earth-sciences）、环境与资源（zju-env）、计算机（zju-cs）两院院士批量发现：新增4位核实档案（张泽、杨树锋、朱利中、潘云鹤）；候选待核3位（沈之荃[2026已故]、高从堦、吴朝晖）。",
+  "metrics": {
+    "minutes": 15,
+    "discovered": 7,
+    "reviewed": 4,
+    "pending": 3
+  },
+  "org_units": [
+    {
+      "id": "zju-mse",
+      "name": "材料科学与工程学院",
+      "type": "school",
+      "school_id": "zju",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://www.zju.edu.cn/2019/1217/c32708a1828699/pagem.htm"
+    },
+    {
+      "id": "zju-cs",
+      "name": "计算机科学与技术学院",
+      "type": "school",
+      "school_id": "zju",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "http://ac.zju.edu.cn/2016/0728/c26279a785253/page.htm"
+    },
+    {
+      "id": "zju-earth-sciences",
+      "name": "地球科学学院",
+      "type": "school",
+      "school_id": "zju",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "http://gs.zju.edu.cn/2021/0301/c56517a2252782/page.htm"
+    },
+    {
+      "id": "zju-env",
+      "name": "环境与资源学院",
+      "type": "school",
+      "school_id": "zju",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "http://www.cers.zju.edu.cn/cercn/2017/1127/c10818a1643416/page.htm"
+    }
+  ],
+  "people": [
+    {
+      "person_id": "zju-zhangze",
+      "name": "张泽",
+      "school_id": "zju",
+      "department_id": "zju-mse",
+      "organization_id": "zju-mse",
+      "department": "材料科学与工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "http://talent.zju.edu.cn/2023/0112/c72922a2709112/page.htm",
+      "listed_role": "教授、博士生导师、中国科学院院士",
+      "listed_title": "教授、博士生导师",
+      "education": [
+        {
+          "source_id": "zju-zhangze-talent",
+          "source_url": "http://talent.zju.edu.cn/2023/0112/c72922a2709112/page.htm",
+          "event_id": "zju-zhangze-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "吉林大学",
+          "field": "物理系",
+          "start": null,
+          "end": "1980",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按原学校所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1980年毕业于吉林大学物理系（1981年学位条例实施前，仅确认毕业，不推断授位）。"
+        },
+        {
+          "source_id": "zju-zhangze-talent",
+          "source_url": "http://talent.zju.edu.cn/2023/0112/c72922a2709112/page.htm",
+          "event_id": "zju-zhangze-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "中国科学院金属研究所",
+          "field": null,
+          "start": null,
+          "end": "1983",
+          "degree_awarded": true,
+          "degree_awarded_date": "1983",
+          "degree_awarding_institution": "中国科学院金属研究所",
+          "degree_award_source_url": "http://talent.zju.edu.cn/2023/0112/c72922a2709112/page.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类。",
+          "note": "1983年获中国科学院金属研究所硕士学位。"
+        },
+        {
+          "source_id": "zju-zhangze-talent",
+          "source_url": "http://talent.zju.edu.cn/2023/0112/c72922a2709112/page.htm",
+          "event_id": "zju-zhangze-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "中国科学院金属研究所",
+          "field": null,
+          "start": null,
+          "end": "1987",
+          "degree_awarded": true,
+          "degree_awarded_date": "1987",
+          "degree_awarding_institution": "中国科学院金属研究所",
+          "degree_award_source_url": "http://talent.zju.edu.cn/2023/0112/c72922a2709112/page.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类。",
+          "note": "1987年获中国科学院金属研究所博士学位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "zju-zhangze-talent",
+          "source_url": "http://talent.zju.edu.cn/2023/0112/c72922a2709112/page.htm",
+          "institution": "浙江大学材料科学与工程学院",
+          "title": "教授、博士生导师",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "浙江大学人才工作办公室（2023-01）及电镜中心页面列示。"
+        },
+        {
+          "source_id": "zju-zhangze-cem",
+          "source_url": "https://cem.zju.edu.cn/2022/0317/c65894a2507842/page.psp",
+          "institution": "浙江大学",
+          "title": "学术委员会咨询委员会主任",
+          "start": null,
+          "end": null,
+          "status": "historical_or_unconfirmed_current",
+          "note": "2022-03页面所载校内职务，现任状态待最新领导名录核实。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "academic_honors": [
+        {
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2001",
+          "source_id": "zju-zhangze-cem",
+          "source_url": "https://cem.zju.edu.cn/2022/0317/c65894a2507842/page.psp",
+          "verification_status": "verified_award"
+        }
+      ],
+      "research_interests": [
+        "先进材料的电子显微结构",
+        "晶体结构",
+        "显微结构与材料性能"
+      ],
+      "sources": [
+        {
+          "id": "zju-zhangze-talent",
+          "url": "http://talent.zju.edu.cn/2023/0112/c72922a2709112/page.htm",
+          "title": "张泽 - 浙江大学人才工作办公室",
+          "note": "1980年吉林大学物理系毕业，1983/1987年中科院金属研究所硕士/博士；浙江大学材料科学与工程学院教授、博导。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "zju-zhangze-cem",
+          "url": "https://cem.zju.edu.cn/2022/0317/c65894a2507842/page.psp",
+          "title": "张泽院士 - 浙江大学电子显微镜中心",
+          "note": "2001年当选中国科学院院士；现为材料科学与工程学院教授、浙江大学学术委员会咨询委员会主任。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "1980年吉林大学本科毕业早于1981年学位条例实施，degree_awarded 置空。",
+        "2022年页面所载学术委员会咨询委员会主任已标 historical_or_unconfirmed_current。",
+        "导师与代表性论文待后续官方来源补齐。"
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分职业档案（已核官方来源）",
+      "detail_count_eligible": true,
+      "fields_complete": false,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-zju-20261226-academicians4"
+    },
+    {
+      "person_id": "zju-yangshufeng",
+      "name": "杨树锋",
+      "school_id": "zju",
+      "department_id": "zju-earth-sciences",
+      "organization_id": "zju-earth-sciences",
+      "department": "地球科学学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "http://gs.zju.edu.cn/2021/0301/c56517a2252782/page.htm",
+      "listed_role": "教授、博士生导师、中国科学院院士",
+      "listed_title": "教授、博士生导师",
+      "education": [
+        {
+          "source_id": "zju-yangshufeng-cas",
+          "source_url": "https://casad.cas.cn/ysxx2022/ysmd/dxb/201512/t20151224_4502630.html",
+          "event_id": "zju-yangshufeng-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "南京大学",
+          "field": "地质学系",
+          "start": null,
+          "end": "1975",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按原学校所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1975年毕业于南京大学地质学系（1981年学位条例实施前，仅确认毕业，不推断授位）。"
+        },
+        {
+          "source_id": "zju-yangshufeng-gs",
+          "source_url": "http://gs.zju.edu.cn/2021/0301/c56517a2252782/page.htm",
+          "event_id": "zju-yangshufeng-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "南京大学",
+          "field": "地质学",
+          "start": null,
+          "end": "1981",
+          "degree_awarded": true,
+          "degree_awarded_date": "1981",
+          "degree_awarding_institution": "南京大学",
+          "degree_award_source_url": "http://gs.zju.edu.cn/2021/0301/c56517a2252782/page.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1981年获南京大学硕士学位（地球科学学院与CAS一致）。"
+        },
+        {
+          "source_id": "zju-yangshufeng-gs",
+          "source_url": "http://gs.zju.edu.cn/2021/0301/c56517a2252782/page.htm",
+          "event_id": "zju-yangshufeng-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "南京大学",
+          "field": "地质学",
+          "start": null,
+          "end": "1984",
+          "degree_awarded": true,
+          "degree_awarded_date": "1984",
+          "degree_awarding_institution": "南京大学",
+          "degree_award_source_url": "http://gs.zju.edu.cn/2021/0301/c56517a2252782/page.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1984年获南京大学博士学位（地球科学学院、人才办与CAS一致）。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "zju-yangshufeng-gs",
+          "source_url": "http://gs.zju.edu.cn/2021/0301/c56517a2252782/page.htm",
+          "institution": "浙江大学地球科学学院",
+          "title": "教授、博士生导师",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "浙江大学地球科学学院及人才办页面列示。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "academic_honors": [
+        {
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2015",
+          "source_id": "zju-yangshufeng-gs",
+          "source_url": "http://gs.zju.edu.cn/2021/0301/c56517a2252782/page.htm",
+          "verification_status": "verified_award"
+        }
+      ],
+      "research_interests": [
+        "构造地质学",
+        "岩石学",
+        "地球化学"
+      ],
+      "sources": [
+        {
+          "id": "zju-yangshufeng-gs",
+          "url": "http://gs.zju.edu.cn/2021/0301/c56517a2252782/page.htm",
+          "title": "杨树锋 - 浙江大学地球科学学院",
+          "note": "1975年毕业于南京大学地质学系，1981/1984年获南京大学硕士、博士学位，2015年当选中国科学院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "zju-yangshufeng-cas",
+          "url": "https://casad.cas.cn/ysxx2022/ysmd/dxb/201512/t20151224_4502630.html",
+          "title": "杨树锋 - 中国科学院学部与院士",
+          "note": "构造地质学家；1975年毕业于南京大学地质学系，1981/1984年分别获该校硕士和博士学位。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_academy_biography_read"
+        }
+      ],
+      "unknowns": [
+        "1975年南京大学本科毕业早于1981年学位条例实施，degree_awarded 置空。",
+        "导师与代表性论文待后续官方来源补齐。"
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分职业档案（已核官方来源）",
+      "detail_count_eligible": true,
+      "fields_complete": false,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-zju-20261226-academicians4"
+    },
+    {
+      "person_id": "zju-zhulizhong",
+      "name": "朱利中",
+      "school_id": "zju",
+      "department_id": "zju-env",
+      "organization_id": "zju-env",
+      "department": "环境与资源学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www.zju.edu.cn/2017/1129/c32708a1512295/pagem.htm",
+      "listed_role": "教授、博士生导师、中国工程院院士",
+      "listed_title": "教授、博士生导师",
+      "education": [
+        {
+          "source_id": "zju-zhulizhong-zju",
+          "source_url": "https://www.zju.edu.cn/2017/1129/c32708a1512295/pagem.htm",
+          "event_id": "zju-zhulizhong-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "杭州大学",
+          "field": "化学系分析化学",
+          "start": null,
+          "end": "1982",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按原学校所在地分类（杭州大学后并入浙江大学）。",
+          "note": "1982年6月毕业于原杭州大学化学系（官方原文仅述毕业，未明言学士授位，故置空）。"
+        },
+        {
+          "source_id": "zju-zhulizhong-cae",
+          "source_url": "https://www.cae.cn/cae/html/main/colys/03166757.html",
+          "event_id": "zju-zhulizhong-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "杭州大学",
+          "field": null,
+          "start": null,
+          "end": "1985",
+          "degree_awarded": true,
+          "degree_awarded_date": "1985",
+          "degree_awarding_institution": "杭州大学",
+          "degree_award_source_url": "https://www.cae.cn/cae/html/main/colys/03166757.html",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按学位授予机构所在地分类（杭州大学后并入浙江大学）。",
+          "note": "1985年毕业于杭州大学，获硕士学位（中国工程院院士百科）。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "zju-zhulizhong-zju",
+          "source_url": "https://www.zju.edu.cn/2017/1129/c32708a1512295/pagem.htm",
+          "institution": "浙江大学环境与资源学院",
+          "title": "教授、博士生导师",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "浙江大学官网及环境与资源学院页面列示。"
+        },
+        {
+          "source_id": "zju-zhulizhong-ereh",
+          "source_url": "https://ereh.zju.edu.cn/2021/0527/c58345a2379048/page.htm",
+          "institution": "浙江大学",
+          "title": "农业生命环境学部主任",
+          "start": null,
+          "end": null,
+          "status": "historical_or_unconfirmed_current",
+          "note": "2021-05页面所载学部主任职务，现任状态待最新领导名录核实。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "academic_honors": [
+        {
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2017",
+          "source_id": "zju-zhulizhong-cae",
+          "source_url": "https://www.cae.cn/cae/html/main/colys/03166757.html",
+          "verification_status": "verified_award"
+        },
+        {
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": null,
+          "source_id": "zju-zhulizhong-ereh",
+          "source_url": "https://ereh.zju.edu.cn/2021/0527/c58345a2379048/page.htm",
+          "verification_status": "verified_award"
+        }
+      ],
+      "research_interests": [
+        "土壤污染防治",
+        "污染物界面行为调控",
+        "土-水污染协同防治"
+      ],
+      "sources": [
+        {
+          "id": "zju-zhulizhong-zju",
+          "url": "https://www.zju.edu.cn/2017/1129/c32708a1512295/pagem.htm",
+          "title": "朱利中 - 浙江大学",
+          "note": "浙江大学环境与资源学院教授、博导，1982年毕业，2017年当选中国工程院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "zju-zhulizhong-cae",
+          "url": "https://www.cae.cn/cae/html/main/colys/03166757.html",
+          "title": "朱利中 - 中国工程院",
+          "note": "1985年毕业于杭州大学获硕士学位，2017年当选中国工程院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_academy_biography_read"
+        },
+        {
+          "id": "zju-zhulizhong-ereh",
+          "url": "https://ereh.zju.edu.cn/2021/0527/c58345a2379048/page.htm",
+          "title": "朱利中 - 浙江大学污染环境修复与生态健康教育部重点实验室",
+          "note": "2021-05：中国工程院院士，国家杰出青年基金获得者，农业生命环境学部主任（待核）。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "1982年原杭州大学本科仅述毕业，degree_awarded 置空待直接授位来源。",
+        "国家杰青获批年份未披露，year 置空。",
+        "2021年页面所载农业生命环境学部主任职务已标 historical_or_unconfirmed_current。"
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分职业档案（已核官方来源）",
+      "detail_count_eligible": true,
+      "fields_complete": false,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-zju-20261226-academicians4"
+    },
+    {
+      "person_id": "zju-panyunhe",
+      "name": "潘云鹤",
+      "school_id": "zju",
+      "department_id": "zju-cs",
+      "organization_id": "zju-cs",
+      "department": "计算机科学与技术学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "http://talent.zju.edu.cn/2023/0113/c72923a2709298/page.htm",
+      "listed_role": "教授、博士生导师、中国工程院院士",
+      "listed_title": "教授、博士生导师",
+      "education": [
+        {
+          "source_id": "zju-panyunhe-talent",
+          "source_url": "http://talent.zju.edu.cn/2023/0113/c72923a2709298/page.htm",
+          "event_id": "zju-panyunhe-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": null,
+          "institution": "同济大学",
+          "field": null,
+          "start": null,
+          "end": "1970",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按原学校所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1970年毕业于同济大学（1981年学位条例实施前，仅确认毕业，不推断授位）。"
+        },
+        {
+          "source_id": "zju-panyunhe-talent",
+          "source_url": "http://talent.zju.edu.cn/2023/0113/c72923a2709298/page.htm",
+          "event_id": "zju-panyunhe-edu-2",
+          "event_kind": "graduate_study",
+          "degree": null,
+          "institution": "浙江大学",
+          "field": "计算机科学与工程学系",
+          "start": null,
+          "end": "1981",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按原学校所在地分类；历史985口径，不表示就读时已经入选。",
+          "note": "1981年在浙江大学计算机科学与工程学系研究生毕业（原文仅述毕业，未明言授位，故置空）。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "zju-panyunhe-talent",
+          "source_url": "http://talent.zju.edu.cn/2023/0113/c72923a2709298/page.htm",
+          "institution": "浙江大学计算机科学与技术学院",
+          "title": "教授、博士生导师",
+          "start": "1981",
+          "end": null,
+          "status": "source_reported",
+          "note": "浙江大学人才工作办公室（2023-01）列示。"
+        },
+        {
+          "source_id": "zju-panyunhe-zju",
+          "source_url": "https://www.zju.edu.cn/2016/0728/c32708a1512167/pagem.htm",
+          "institution": "浙江大学",
+          "title": "校长",
+          "start": "1995",
+          "end": "2006",
+          "status": "historical_or_unconfirmed_current",
+          "note": "1995年至2006年任浙江大学校长（历史职务）。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "academic_honors": [
+        {
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "1997",
+          "source_id": "zju-panyunhe-talent",
+          "source_url": "http://talent.zju.edu.cn/2023/0113/c72923a2709298/page.htm",
+          "verification_status": "verified_award"
+        }
+      ],
+      "research_interests": [
+        "人工智能",
+        "计算机图形学",
+        "计算机辅助设计",
+        "工业设计"
+      ],
+      "sources": [
+        {
+          "id": "zju-panyunhe-talent",
+          "url": "http://talent.zju.edu.cn/2023/0113/c72923a2709298/page.htm",
+          "title": "潘云鹤 - 浙江大学人才工作办公室",
+          "note": "1970年毕业于同济大学，1981年浙江大学计算机科学与工程学系研究生毕业，1997年当选中国工程院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "zju-panyunhe-zju",
+          "url": "https://www.zju.edu.cn/2016/0728/c32708a1512167/pagem.htm",
+          "title": "潘云鹤 - 浙江大学",
+          "note": "1995年至2006年任浙江大学校长，1997年当选中国工程院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-26",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "1970年同济本科早于1981年学位条例实施、1981年浙大研究生仅述毕业，degree_awarded 均置空。",
+        "1995-2006年浙江大学校长为历史任职（historical_or_unconfirmed_current）。",
+        "导师与代表性论文待后续官方来源补齐。"
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "部分职业档案（已核官方来源）",
+      "detail_count_eligible": true,
+      "fields_complete": false,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-zju-20261226-academicians4"
+    }
+  ],
+  "revisions": []
+}
