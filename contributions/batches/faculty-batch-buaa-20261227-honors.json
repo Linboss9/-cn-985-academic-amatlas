@@ -1,0 +1,1499 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-buaa-20261227-honors",
+  "school_id": "buaa",
+  "retrieved_at": "2026-12-27",
+  "base_commit": "5ddc78ced9fe247c1b49efc83d72799c4d11b078",
+  "selection": "北航两院院士官方名录35位；与既有档案去重，本轮核验9位官网履历，未核实其余候选不提交。",
+  "metrics": {
+    "minutes": 4,
+    "discovered": 35,
+    "reviewed": 9,
+    "pending": 21
+  },
+  "org_units": [
+    {
+      "id": "buaa-materials",
+      "school_id": "buaa",
+      "name": "材料科学与工程学院",
+      "type": "school",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://buaa.edu.cn/info/1300/6071.htm"
+    },
+    {
+      "id": "buaa-space-earth",
+      "school_id": "buaa",
+      "name": "空间与地球科学学院",
+      "type": "school",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://buaa.edu.cn/info/1300/6085.htm"
+    },
+    {
+      "id": "buaa-electronic-information",
+      "school_id": "buaa",
+      "name": "电子信息工程学院",
+      "type": "school",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://buaa.edu.cn/info/1300/6072.htm"
+    }
+  ],
+  "people": [
+    {
+      "person_id": "buaa-gong-shengkai",
+      "name": "宫声凯",
+      "school_id": "buaa",
+      "department_id": "buaa-materials",
+      "organization_id": "buaa-materials",
+      "department": "材料科学与工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://buaa.edu.cn/info/1300/6071.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "buaa-gong-shengkai-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6071.htm",
+          "event_id": "buaa-gong-shengkai-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "东北工学院",
+          "field": null,
+          "start": null,
+          "end": "1982",
+          "degree_awarded": true,
+          "degree_awarded_date": "1982",
+          "degree_awarding_institution": "东北工学院",
+          "degree_award_source_url": "https://buaa.edu.cn/info/1300/6071.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按来源所载授位机构所在地；合并沿革不明确时留待核。",
+          "note": "现东北大学；历史校名"
+        },
+        {
+          "source_id": "buaa-gong-shengkai-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6071.htm",
+          "event_id": "buaa-gong-shengkai-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "东京工业大学",
+          "field": null,
+          "start": null,
+          "end": "1985",
+          "degree_awarded": true,
+          "degree_awarded_date": "1985",
+          "degree_awarding_institution": "东京工业大学",
+          "degree_award_source_url": "https://buaa.edu.cn/info/1300/6071.htm",
+          "country": "日本",
+          "region": "overseas",
+          "source_region": "日本",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按来源所载授位机构所在地；合并沿革不明确时留待核。",
+          "note": ""
+        },
+        {
+          "source_id": "buaa-gong-shengkai-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6071.htm",
+          "event_id": "buaa-gong-shengkai-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "东京工业大学",
+          "field": null,
+          "start": null,
+          "end": "1988",
+          "degree_awarded": true,
+          "degree_awarded_date": "1988",
+          "degree_awarding_institution": "东京工业大学",
+          "degree_award_source_url": "https://buaa.edu.cn/info/1300/6071.htm",
+          "country": "日本",
+          "region": "overseas",
+          "source_region": "日本",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按来源所载授位机构所在地；合并沿革不明确时留待核。",
+          "note": ""
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "buaa-gong-shengkai-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6071.htm",
+          "title": "教授",
+          "institution": "北京航空航天大学",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "院士履历列示，起始时间未披露"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "buaa-gong-shengkai-s0",
+          "url": "https://buaa.edu.cn/info/1300/6071.htm",
+          "title": "北京航空航天大学院士履历：宫声凯",
+          "note": "官方公开学术履历；仅提取职业事实。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "buaa-gong-shengkai-s1",
+          "url": "https://buaa.edu.cn/szdw/lyys1.htm",
+          "title": "北京航空航天大学两院院士名录",
+          "note": "官方公开学术履历；仅提取职业事实。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未确认的导师、论文和具体授位年月留空。"
+      ],
+      "research_interests": [
+        "材料科学",
+        "金属材料"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "buaa-gong-shengkai-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6071.htm",
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2019",
+          "verification_status": "verified_award",
+          "note": "官方院士履历明确记载。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "学校荣誉名录及官方学术履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-buaa-20261227-honors"
+    },
+    {
+      "person_id": "buaa-wang-yunpeng",
+      "name": "王云鹏",
+      "school_id": "buaa",
+      "department_id": "buaa-transportation",
+      "organization_id": "buaa-transportation",
+      "department": "交通科学与工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://buaa.edu.cn/info/1300/6076.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "buaa-wang-yunpeng-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6076.htm",
+          "event_id": "buaa-wang-yunpeng-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "吉林工业大学",
+          "field": null,
+          "start": null,
+          "end": "1988",
+          "degree_awarded": true,
+          "degree_awarded_date": "1988",
+          "degree_awarding_institution": "吉林工业大学",
+          "degree_award_source_url": "https://buaa.edu.cn/info/1300/6076.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "unknown",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按来源所载授位机构所在地；合并沿革不明确时留待核。",
+          "note": "历史院校；后并入吉林大学"
+        },
+        {
+          "source_id": "buaa-wang-yunpeng-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6076.htm",
+          "event_id": "buaa-wang-yunpeng-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "吉林工业大学",
+          "field": null,
+          "start": null,
+          "end": "1994",
+          "degree_awarded": true,
+          "degree_awarded_date": "1994",
+          "degree_awarding_institution": "吉林工业大学",
+          "degree_award_source_url": "https://buaa.edu.cn/info/1300/6076.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "unknown",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按来源所载授位机构所在地；合并沿革不明确时留待核。",
+          "note": ""
+        },
+        {
+          "source_id": "buaa-wang-yunpeng-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6076.htm",
+          "event_id": "buaa-wang-yunpeng-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "吉林工业大学",
+          "field": null,
+          "start": null,
+          "end": "1997",
+          "degree_awarded": true,
+          "degree_awarded_date": "1997",
+          "degree_awarding_institution": "吉林工业大学",
+          "degree_award_source_url": "https://buaa.edu.cn/info/1300/6076.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "unknown",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按来源所载授位机构所在地；合并沿革不明确时留待核。",
+          "note": ""
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "buaa-wang-yunpeng-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6076.htm",
+          "title": "教授",
+          "institution": "北京航空航天大学",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "院士履历列示，起始时间未披露"
+        },
+        {
+          "source_id": "buaa-wang-yunpeng-s2",
+          "source_url": "https://news.buaa.edu.cn/info/1031/69957.htm",
+          "title": "党委书记",
+          "institution": "北京航空航天大学",
+          "start": "2026-09-30",
+          "end": null,
+          "status": "source_reported",
+          "note": "现任校级领导；非校长"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "buaa-wang-yunpeng-s0",
+          "url": "https://buaa.edu.cn/info/1300/6076.htm",
+          "title": "北京航空航天大学院士履历：王云鹏",
+          "note": "官方公开学术履历；仅提取职业事实。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "buaa-wang-yunpeng-s1",
+          "url": "https://buaa.edu.cn/szdw/lyys1.htm",
+          "title": "北京航空航天大学两院院士名录",
+          "note": "官方公开学术履历；仅提取职业事实。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "buaa-wang-yunpeng-s2",
+          "url": "https://news.buaa.edu.cn/info/1031/69957.htm",
+          "title": "官方职业履历：王云鹏",
+          "note": "官方公开学术履历；仅提取职业事实。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未确认的导师、论文和具体授位年月留空。"
+      ],
+      "research_interests": [
+        "智能交通"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "buaa-wang-yunpeng-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6076.htm",
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2021",
+          "verification_status": "verified_award",
+          "note": "官方院士履历明确记载。"
+        },
+        {
+          "source_id": "buaa-wang-yunpeng-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6076.htm",
+          "kind": "changjiang",
+          "label": "长江学者特聘教授",
+          "year": "2012",
+          "verification_status": "verified_award",
+          "note": "官方院士履历明确记载。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "学校荣誉名录及官方学术履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-buaa-20261227-honors"
+    },
+    {
+      "person_id": "buaa-jiang-chengbao",
+      "name": "蒋成保",
+      "school_id": "buaa",
+      "department_id": "buaa-materials",
+      "organization_id": "buaa-materials",
+      "department": "材料科学与工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://buaa.edu.cn/info/1300/6078.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "buaa-jiang-chengbao-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6078.htm",
+          "event_id": "buaa-jiang-chengbao-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "合肥工业大学",
+          "field": null,
+          "start": null,
+          "end": "1990",
+          "degree_awarded": true,
+          "degree_awarded_date": "1990",
+          "degree_awarding_institution": "合肥工业大学",
+          "degree_award_source_url": "https://buaa.edu.cn/info/1300/6078.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按来源所载授位机构所在地；合并沿革不明确时留待核。",
+          "note": ""
+        },
+        {
+          "source_id": "buaa-jiang-chengbao-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6078.htm",
+          "event_id": "buaa-jiang-chengbao-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "北京科技大学",
+          "field": null,
+          "start": null,
+          "end": "1993",
+          "degree_awarded": true,
+          "degree_awarded_date": "1993",
+          "degree_awarding_institution": "北京科技大学",
+          "degree_award_source_url": "https://buaa.edu.cn/info/1300/6078.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按来源所载授位机构所在地；合并沿革不明确时留待核。",
+          "note": ""
+        },
+        {
+          "source_id": "buaa-jiang-chengbao-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6078.htm",
+          "event_id": "buaa-jiang-chengbao-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "北京科技大学",
+          "field": null,
+          "start": null,
+          "end": "1996",
+          "degree_awarded": true,
+          "degree_awarded_date": "1996",
+          "degree_awarding_institution": "北京科技大学",
+          "degree_award_source_url": "https://buaa.edu.cn/info/1300/6078.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按来源所载授位机构所在地；合并沿革不明确时留待核。",
+          "note": ""
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "buaa-jiang-chengbao-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6078.htm",
+          "title": "教授",
+          "institution": "北京航空航天大学",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "院士履历列示，起始时间未披露"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "buaa-jiang-chengbao-s0",
+          "url": "https://buaa.edu.cn/info/1300/6078.htm",
+          "title": "北京航空航天大学院士履历：蒋成保",
+          "note": "官方公开学术履历；仅提取职业事实。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "buaa-jiang-chengbao-s1",
+          "url": "https://buaa.edu.cn/szdw/lyys1.htm",
+          "title": "北京航空航天大学两院院士名录",
+          "note": "官方公开学术履历；仅提取职业事实。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未确认的导师、论文和具体授位年月留空。"
+      ],
+      "research_interests": [
+        "磁性材料"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "buaa-jiang-chengbao-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6078.htm",
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2023",
+          "verification_status": "verified_award",
+          "note": "官方院士履历明确记载。"
+        },
+        {
+          "source_id": "buaa-jiang-chengbao-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6078.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": "2009",
+          "verification_status": "verified_award",
+          "note": "官方院士履历明确记载。"
+        },
+        {
+          "source_id": "buaa-jiang-chengbao-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6078.htm",
+          "kind": "changjiang",
+          "label": "长江学者特聘教授",
+          "year": "2011",
+          "verification_status": "verified_award",
+          "note": "官方院士履历明确记载。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "学校荣誉名录及官方学术履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-buaa-20261227-honors"
+    },
+    {
+      "person_id": "buaa-shi-chuang",
+      "name": "施闯",
+      "school_id": "buaa",
+      "department_id": "buaa-space-earth",
+      "organization_id": "buaa-space-earth",
+      "department": "空间与地球科学学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://buaa.edu.cn/info/1300/6085.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "buaa-shi-chuang-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6085.htm",
+          "event_id": "buaa-shi-chuang-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "武汉测绘科技大学",
+          "field": null,
+          "start": null,
+          "end": "1991",
+          "degree_awarded": true,
+          "degree_awarded_date": "1991",
+          "degree_awarding_institution": "武汉测绘科技大学",
+          "degree_award_source_url": "https://buaa.edu.cn/info/1300/6085.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "unknown",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按来源所载授位机构所在地；合并沿革不明确时留待核。",
+          "note": "历史院校；后并入武汉大学"
+        },
+        {
+          "source_id": "buaa-shi-chuang-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6085.htm",
+          "event_id": "buaa-shi-chuang-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "武汉测绘科技大学",
+          "field": null,
+          "start": null,
+          "end": "1995",
+          "degree_awarded": true,
+          "degree_awarded_date": "1995",
+          "degree_awarding_institution": "武汉测绘科技大学",
+          "degree_award_source_url": "https://buaa.edu.cn/info/1300/6085.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "unknown",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按来源所载授位机构所在地；合并沿革不明确时留待核。",
+          "note": ""
+        },
+        {
+          "source_id": "buaa-shi-chuang-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6085.htm",
+          "event_id": "buaa-shi-chuang-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "武汉测绘科技大学",
+          "field": null,
+          "start": null,
+          "end": "1998",
+          "degree_awarded": true,
+          "degree_awarded_date": "1998",
+          "degree_awarding_institution": "武汉测绘科技大学",
+          "degree_award_source_url": "https://buaa.edu.cn/info/1300/6085.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "unknown",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按来源所载授位机构所在地；合并沿革不明确时留待核。",
+          "note": ""
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "buaa-shi-chuang-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6085.htm",
+          "title": "教授",
+          "institution": "北京航空航天大学",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "院士履历列示，起始时间未披露"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "buaa-shi-chuang-s0",
+          "url": "https://buaa.edu.cn/info/1300/6085.htm",
+          "title": "北京航空航天大学院士履历：施闯",
+          "note": "官方公开学术履历；仅提取职业事实。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "buaa-shi-chuang-s1",
+          "url": "https://buaa.edu.cn/szdw/lyys1.htm",
+          "title": "北京航空航天大学两院院士名录",
+          "note": "官方公开学术履历；仅提取职业事实。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未确认的导师、论文和具体授位年月留空。"
+      ],
+      "research_interests": [
+        "卫星导航"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "buaa-shi-chuang-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6085.htm",
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2025",
+          "verification_status": "verified_award",
+          "note": "官方院士履历明确记载。"
+        },
+        {
+          "source_id": "buaa-shi-chuang-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6085.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": "2013",
+          "verification_status": "verified_award",
+          "note": "官方院士履历明确记载。"
+        },
+        {
+          "source_id": "buaa-shi-chuang-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6085.htm",
+          "kind": "changjiang",
+          "label": "长江学者特聘教授",
+          "year": "2014",
+          "verification_status": "verified_award",
+          "note": "官方院士履历明确记载。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "学校荣誉名录及官方学术履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-buaa-20261227-honors"
+    },
+    {
+      "person_id": "buaa-xu-huibin",
+      "name": "徐惠彬",
+      "school_id": "buaa",
+      "department_id": "buaa-materials",
+      "organization_id": "buaa-materials",
+      "department": "材料科学与工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://buaa.edu.cn/info/1300/6064.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "buaa-xu-huibin-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6064.htm",
+          "event_id": "buaa-xu-huibin-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "阜新矿业学院",
+          "field": null,
+          "start": null,
+          "end": "1982",
+          "degree_awarded": true,
+          "degree_awarded_date": "1982",
+          "degree_awarding_institution": "阜新矿业学院",
+          "degree_award_source_url": "https://buaa.edu.cn/info/1300/6064.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按来源所载授位机构所在地；合并沿革不明确时留待核。",
+          "note": ""
+        },
+        {
+          "source_id": "buaa-xu-huibin-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6064.htm",
+          "event_id": "buaa-xu-huibin-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "克劳斯塔尔工业大学",
+          "field": null,
+          "start": null,
+          "end": "1987",
+          "degree_awarded": true,
+          "degree_awarded_date": "1987",
+          "degree_awarding_institution": "克劳斯塔尔工业大学",
+          "degree_award_source_url": "https://buaa.edu.cn/info/1300/6064.htm",
+          "country": "德国",
+          "region": "overseas",
+          "source_region": "德国",
+          "continent": "欧洲",
+          "continent_code": "europe",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按来源所载授位机构所在地；合并沿革不明确时留待核。",
+          "note": ""
+        },
+        {
+          "source_id": "buaa-xu-huibin-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6064.htm",
+          "event_id": "buaa-xu-huibin-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "柏林工业大学",
+          "field": null,
+          "start": null,
+          "end": "1992",
+          "degree_awarded": true,
+          "degree_awarded_date": "1992",
+          "degree_awarding_institution": "柏林工业大学",
+          "degree_award_source_url": "https://buaa.edu.cn/info/1300/6064.htm",
+          "country": "德国",
+          "region": "overseas",
+          "source_region": "德国",
+          "continent": "欧洲",
+          "continent_code": "europe",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按来源所载授位机构所在地；合并沿革不明确时留待核。",
+          "note": ""
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "buaa-xu-huibin-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6064.htm",
+          "title": "教授",
+          "institution": "北京航空航天大学",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "院士履历列示，起始时间未披露"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "buaa-xu-huibin-s0",
+          "url": "https://buaa.edu.cn/info/1300/6064.htm",
+          "title": "北京航空航天大学院士履历：徐惠彬",
+          "note": "官方公开学术履历；仅提取职业事实。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "buaa-xu-huibin-s1",
+          "url": "https://buaa.edu.cn/szdw/lyys1.htm",
+          "title": "北京航空航天大学两院院士名录",
+          "note": "官方公开学术履历；仅提取职业事实。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未确认的导师、论文和具体授位年月留空。"
+      ],
+      "research_interests": [
+        "材料科学"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "buaa-xu-huibin-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6064.htm",
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2011",
+          "verification_status": "verified_award",
+          "note": "官方院士履历明确记载。"
+        },
+        {
+          "source_id": "buaa-xu-huibin-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6064.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": "1994",
+          "verification_status": "verified_award",
+          "note": "官方院士履历明确记载。"
+        },
+        {
+          "source_id": "buaa-xu-huibin-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6064.htm",
+          "kind": "changjiang",
+          "label": "长江学者特聘教授",
+          "year": "2000",
+          "verification_status": "verified_award",
+          "note": "官方院士履历明确记载。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "学校荣誉名录及官方学术履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-buaa-20261227-honors"
+    },
+    {
+      "person_id": "buaa-yao-yangping",
+      "name": "姚仰平",
+      "school_id": "buaa",
+      "department_id": "buaa-transportation",
+      "organization_id": "buaa-transportation",
+      "department": "交通科学与工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://buaa.edu.cn/info/1300/6086.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "buaa-yao-yangping-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6086.htm",
+          "event_id": "buaa-yao-yangping-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "西安建筑科技大学",
+          "field": "工民建",
+          "start": "1978-09",
+          "end": "1982",
+          "degree_awarded": true,
+          "degree_awarded_date": "1982",
+          "degree_awarding_institution": "西安建筑科技大学",
+          "degree_award_source_url": "https://buaa.edu.cn/info/1300/6086.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按来源所载授位机构所在地；合并沿革不明确时留待核。",
+          "note": "来源使用现校名；就读起始见官方个人主页 https://shi.buaa.edu.cn/yaoyangping/en/index.htm"
+        },
+        {
+          "source_id": "buaa-yao-yangping-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6086.htm",
+          "event_id": "buaa-yao-yangping-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "西安建筑科技大学",
+          "field": "结构工程",
+          "start": "1984-09",
+          "end": "1987",
+          "degree_awarded": true,
+          "degree_awarded_date": "1987",
+          "degree_awarding_institution": "西安建筑科技大学",
+          "degree_award_source_url": "https://buaa.edu.cn/info/1300/6086.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按来源所载授位机构所在地；合并沿革不明确时留待核。",
+          "note": "来源使用现校名；就读起始见官方个人主页 https://shi.buaa.edu.cn/yaoyangping/en/index.htm"
+        },
+        {
+          "source_id": "buaa-yao-yangping-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6086.htm",
+          "event_id": "buaa-yao-yangping-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "西安理工大学",
+          "field": "岩土工程",
+          "start": "1991-02",
+          "end": "1995",
+          "degree_awarded": true,
+          "degree_awarded_date": "1995",
+          "degree_awarding_institution": "西安理工大学",
+          "degree_award_source_url": "https://buaa.edu.cn/info/1300/6086.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按来源所载授位机构所在地；合并沿革不明确时留待核。",
+          "note": "来源使用现校名；就读起始见官方个人主页 https://shi.buaa.edu.cn/yaoyangping/en/index.htm"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "buaa-yao-yangping-s2",
+          "source_url": "https://shi.buaa.edu.cn/yaoyangping/en/index.htm",
+          "title": "教授",
+          "institution": "北京航空航天大学",
+          "start": "1999-09",
+          "end": null,
+          "status": "source_reported",
+          "note": "个人官方履历"
+        },
+        {
+          "source_id": "buaa-yao-yangping-s2",
+          "source_url": "https://shi.buaa.edu.cn/yaoyangping/en/index.htm",
+          "title": "士嘉书院院长",
+          "institution": "北京航空航天大学",
+          "start": "2017-09",
+          "end": null,
+          "status": "source_reported",
+          "note": "个人官方履历"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "buaa-yao-yangping-s0",
+          "url": "https://buaa.edu.cn/info/1300/6086.htm",
+          "title": "北京航空航天大学院士履历：姚仰平",
+          "note": "官方公开学术履历；仅提取职业事实。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "buaa-yao-yangping-s1",
+          "url": "https://buaa.edu.cn/szdw/lyys1.htm",
+          "title": "北京航空航天大学两院院士名录",
+          "note": "官方公开学术履历；仅提取职业事实。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "buaa-yao-yangping-s2",
+          "url": "https://shi.buaa.edu.cn/yaoyangping/en/index.htm",
+          "title": "官方职业履历：姚仰平",
+          "note": "官方公开学术履历；仅提取职业事实。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未确认的导师、论文和具体授位年月留空。"
+      ],
+      "research_interests": [
+        "岩土工程"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "buaa-yao-yangping-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6086.htm",
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2025",
+          "verification_status": "verified_award",
+          "note": "官方院士履历明确记载。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "学校荣誉名录及官方学术履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-buaa-20261227-honors"
+    },
+    {
+      "person_id": "buaa-wang-jinjun",
+      "name": "王晋军",
+      "school_id": "buaa",
+      "department_id": "buaa-aeronautic-science-engineering",
+      "organization_id": "buaa-aeronautic-science-engineering",
+      "department": "航空科学与工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://buaa.edu.cn/info/1300/6083.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "buaa-wang-jinjun-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6083.htm",
+          "event_id": "buaa-wang-jinjun-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "武汉水利电力学院",
+          "field": null,
+          "start": null,
+          "end": "1983",
+          "degree_awarded": true,
+          "degree_awarded_date": "1983",
+          "degree_awarding_institution": "武汉水利电力学院",
+          "degree_award_source_url": "https://buaa.edu.cn/info/1300/6083.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "unknown",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按来源所载授位机构所在地；合并沿革不明确时留待核。",
+          "note": "历史院校；后并入武汉大学"
+        },
+        {
+          "source_id": "buaa-wang-jinjun-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6083.htm",
+          "event_id": "buaa-wang-jinjun-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "武汉水利电力学院",
+          "field": null,
+          "start": null,
+          "end": "1986",
+          "degree_awarded": true,
+          "degree_awarded_date": "1986",
+          "degree_awarding_institution": "武汉水利电力学院",
+          "degree_award_source_url": "https://buaa.edu.cn/info/1300/6083.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "unknown",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按来源所载授位机构所在地；合并沿革不明确时留待核。",
+          "note": "历史院校；后并入武汉大学"
+        },
+        {
+          "source_id": "buaa-wang-jinjun-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6083.htm",
+          "event_id": "buaa-wang-jinjun-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "清华大学",
+          "field": null,
+          "start": null,
+          "end": "1990",
+          "degree_awarded": true,
+          "degree_awarded_date": "1990",
+          "degree_awarding_institution": "清华大学",
+          "degree_award_source_url": "https://buaa.edu.cn/info/1300/6083.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按来源所载授位机构所在地；合并沿革不明确时留待核。",
+          "note": ""
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "buaa-wang-jinjun-s2",
+          "source_url": "https://ltlx.buaa.edu.cn/info/1051/1626.htm",
+          "title": "教授",
+          "institution": "北京航空航天大学",
+          "start": "1993",
+          "end": null,
+          "status": "source_reported",
+          "note": "来源记载晋升教授年份"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "buaa-wang-jinjun-s0",
+          "url": "https://buaa.edu.cn/info/1300/6083.htm",
+          "title": "北京航空航天大学院士履历：王晋军",
+          "note": "官方公开学术履历；仅提取职业事实。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "buaa-wang-jinjun-s1",
+          "url": "https://buaa.edu.cn/szdw/lyys1.htm",
+          "title": "北京航空航天大学两院院士名录",
+          "note": "官方公开学术履历；仅提取职业事实。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "buaa-wang-jinjun-s2",
+          "url": "https://ltlx.buaa.edu.cn/info/1051/1626.htm",
+          "title": "官方职业履历：王晋军",
+          "note": "官方公开学术履历；仅提取职业事实。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未确认的导师、论文和具体授位年月留空。"
+      ],
+      "research_interests": [
+        "实验流体力学"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "buaa-wang-jinjun-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6083.htm",
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2025",
+          "verification_status": "verified_award",
+          "note": "官方院士履历明确记载。"
+        },
+        {
+          "source_id": "buaa-wang-jinjun-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6083.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": "2004",
+          "verification_status": "verified_award",
+          "note": "官方院士履历明确记载。"
+        },
+        {
+          "source_id": "buaa-wang-jinjun-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6083.htm",
+          "kind": "changjiang",
+          "label": "长江学者特聘教授",
+          "year": "2009",
+          "verification_status": "verified_award",
+          "note": "官方院士履历明确记载。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "学校荣誉名录及官方学术履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-buaa-20261227-honors"
+    },
+    {
+      "person_id": "buaa-wang-huaming",
+      "name": "王华明",
+      "school_id": "buaa",
+      "department_id": "buaa-materials",
+      "organization_id": "buaa-materials",
+      "department": "材料科学与工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://buaa.edu.cn/info/1300/6069.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "buaa-wang-huaming-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6069.htm",
+          "event_id": "buaa-wang-huaming-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "四川工业学院",
+          "field": null,
+          "start": null,
+          "end": "1983",
+          "degree_awarded": true,
+          "degree_awarded_date": "1983",
+          "degree_awarding_institution": "四川工业学院",
+          "degree_award_source_url": "https://buaa.edu.cn/info/1300/6069.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按来源所载授位机构所在地；合并沿革不明确时留待核。",
+          "note": ""
+        },
+        {
+          "source_id": "buaa-wang-huaming-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6069.htm",
+          "event_id": "buaa-wang-huaming-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "西安交通大学",
+          "field": null,
+          "start": null,
+          "end": "1986",
+          "degree_awarded": true,
+          "degree_awarded_date": "1986",
+          "degree_awarding_institution": "西安交通大学",
+          "degree_award_source_url": "https://buaa.edu.cn/info/1300/6069.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按来源所载授位机构所在地；合并沿革不明确时留待核。",
+          "note": ""
+        },
+        {
+          "source_id": "buaa-wang-huaming-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6069.htm",
+          "event_id": "buaa-wang-huaming-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "中国矿业大学北京研究生部",
+          "field": null,
+          "start": null,
+          "end": "1989",
+          "degree_awarded": true,
+          "degree_awarded_date": "1989",
+          "degree_awarding_institution": "中国矿业大学北京研究生部",
+          "degree_award_source_url": "https://buaa.edu.cn/info/1300/6069.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按来源所载授位机构所在地；合并沿革不明确时留待核。",
+          "note": ""
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "buaa-wang-huaming-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6069.htm",
+          "title": "教授",
+          "institution": "北京航空航天大学",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "院士履历列示，起始时间未披露"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "buaa-wang-huaming-s0",
+          "url": "https://buaa.edu.cn/info/1300/6069.htm",
+          "title": "北京航空航天大学院士履历：王华明",
+          "note": "官方公开学术履历；仅提取职业事实。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "buaa-wang-huaming-s1",
+          "url": "https://buaa.edu.cn/szdw/lyys1.htm",
+          "title": "北京航空航天大学两院院士名录",
+          "note": "官方公开学术履历；仅提取职业事实。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未确认的导师、论文和具体授位年月留空。"
+      ],
+      "research_interests": [
+        "金属增材制造",
+        "材料表面工程"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "buaa-wang-huaming-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6069.htm",
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2015",
+          "verification_status": "verified_award",
+          "note": "官方院士履历明确记载。"
+        },
+        {
+          "source_id": "buaa-wang-huaming-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6069.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": "2006",
+          "verification_status": "verified_award",
+          "note": "官方院士履历明确记载。"
+        },
+        {
+          "source_id": "buaa-wang-huaming-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6069.htm",
+          "kind": "changjiang",
+          "label": "长江学者特聘教授",
+          "year": "2005",
+          "verification_status": "verified_award",
+          "note": "官方院士履历明确记载。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "学校荣誉名录及官方学术履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-buaa-20261227-honors"
+    },
+    {
+      "person_id": "buaa-su-donglin",
+      "name": "苏东林",
+      "school_id": "buaa",
+      "department_id": "buaa-electronic-information",
+      "organization_id": "buaa-electronic-information",
+      "department": "电子信息工程学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://buaa.edu.cn/info/1300/6072.htm",
+      "listed_role": "教授",
+      "listed_title": "教授",
+      "education": [
+        {
+          "source_id": "buaa-su-donglin-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6072.htm",
+          "event_id": "buaa-su-donglin-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "北京航空航天大学",
+          "field": null,
+          "start": null,
+          "end": "1983",
+          "degree_awarded": true,
+          "degree_awarded_date": "1983",
+          "degree_awarding_institution": "北京航空航天大学",
+          "degree_award_source_url": "https://buaa.edu.cn/info/1300/6072.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按来源所载授位机构所在地；合并沿革不明确时留待核。",
+          "note": "院士履历使用现校名"
+        },
+        {
+          "source_id": "buaa-su-donglin-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6072.htm",
+          "event_id": "buaa-su-donglin-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "北京航空航天大学",
+          "field": null,
+          "start": null,
+          "end": "1986",
+          "degree_awarded": true,
+          "degree_awarded_date": "1986",
+          "degree_awarding_institution": "北京航空航天大学",
+          "degree_award_source_url": "https://buaa.edu.cn/info/1300/6072.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按来源所载授位机构所在地；合并沿革不明确时留待核。",
+          "note": "院士履历使用现校名"
+        },
+        {
+          "source_id": "buaa-su-donglin-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6072.htm",
+          "event_id": "buaa-su-donglin-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "北京航空航天大学",
+          "field": null,
+          "start": null,
+          "end": "1999",
+          "degree_awarded": true,
+          "degree_awarded_date": "1999",
+          "degree_awarding_institution": "北京航空航天大学",
+          "degree_award_source_url": "https://buaa.edu.cn/info/1300/6072.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按来源所载授位机构所在地；合并沿革不明确时留待核。",
+          "note": ""
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "buaa-su-donglin-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6072.htm",
+          "title": "教授",
+          "institution": "北京航空航天大学",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "院士履历列示，起始时间未披露"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "buaa-su-donglin-s0",
+          "url": "https://buaa.edu.cn/info/1300/6072.htm",
+          "title": "北京航空航天大学院士履历：苏东林",
+          "note": "官方公开学术履历；仅提取职业事实。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "buaa-su-donglin-s1",
+          "url": "https://buaa.edu.cn/szdw/lyys1.htm",
+          "title": "北京航空航天大学两院院士名录",
+          "note": "官方公开学术履历；仅提取职业事实。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未确认的导师、论文和具体授位年月留空。"
+      ],
+      "research_interests": [
+        "电磁兼容"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "buaa-su-donglin-s0",
+          "source_url": "https://buaa.edu.cn/info/1300/6072.htm",
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2019",
+          "verification_status": "verified_award",
+          "note": "官方院士履历明确记载。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "学校荣誉名录及官方学术履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-buaa-20261227-honors"
+    }
+  ],
+  "revisions": []
+}

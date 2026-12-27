@@ -11661,6 +11661,366 @@
       "career_source": null,
       "notes": "学校现任领导名录：https://www.nwsuaf.edu.cn/xxgk/xrld/index.htm。仅收录公开职业履历；未核教育机构不推断。",
       "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "buaa-wang-yunpeng",
+      "school_id": "buaa",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校级领导",
+      "name": "王云鹏",
+      "role": "党委书记、党委常委",
+      "role_date": "2026-09-30",
+      "role_date_type": "官方党委书记任命报道；党委常委起始未核",
+      "role_source": {
+        "title": "王云鹏同志任北京航空航天大学党委书记",
+        "url": "https://news.buaa.edu.cn/info/1031/69957.htm"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "吉林工业大学",
+          "field": null,
+          "date": "1988",
+          "note": ""
+        },
+        {
+          "stage": "硕士",
+          "institution": "吉林工业大学",
+          "field": null,
+          "date": "1994",
+          "note": ""
+        },
+        {
+          "stage": "博士",
+          "institution": "吉林工业大学",
+          "field": null,
+          "date": "1997",
+          "note": ""
+        }
+      ],
+      "education_source": {
+        "title": "官方公开教育履历：王云鹏",
+        "url": "https://buaa.edu.cn/info/1300/6076.htm"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "学校现任领导名录：https://buaa.edu.cn/xygk/xxld.htm。只记录网页已列职务；校长栏暂无姓名，不推断。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "buaa-liu-shuchun",
+      "school_id": "buaa",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校级领导",
+      "name": "刘树春",
+      "role": "党委副书记、党委常委",
+      "role_date": null,
+      "role_date_type": "现任名录；任命日期未披露",
+      "role_source": {
+        "title": "北京航空航天大学学校领导",
+        "url": "https://buaa.edu.cn/xygk/xxld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "学校现任领导名录：https://buaa.edu.cn/xygk/xxld.htm。只记录网页已列职务；校长栏暂无姓名，不推断。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "buaa-liu-hongcang",
+      "school_id": "buaa",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校级领导",
+      "name": "刘洪仓",
+      "role": "党委副书记、纪委书记、国家监委驻北京航空航天大学监察专员、党委常委",
+      "role_date": null,
+      "role_date_type": "现任名录；任命日期未披露",
+      "role_source": {
+        "title": "北京航空航天大学学校领导",
+        "url": "https://buaa.edu.cn/xygk/xxld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "学校现任领导名录：https://buaa.edu.cn/xygk/xxld.htm。只记录网页已列职务；校长栏暂无姓名，不推断。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "buaa-cheng-bo",
+      "school_id": "buaa",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校级领导",
+      "name": "程波",
+      "role": "党委副书记、党委常委",
+      "role_date": null,
+      "role_date_type": "现任名录；任命日期未披露",
+      "role_source": {
+        "title": "北京航空航天大学学校领导",
+        "url": "https://buaa.edu.cn/xygk/xxld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "学校现任领导名录：https://buaa.edu.cn/xygk/xxld.htm。只记录网页已列职务；校长栏暂无姓名，不推断。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "buaa-lv-weifeng",
+      "school_id": "buaa",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校级领导",
+      "name": "吕卫锋",
+      "role": "副校长、党委常委",
+      "role_date": "2021-10",
+      "role_date_type": "副校长起始月，党委常委起始未核",
+      "role_source": {
+        "title": "北京航空航天大学学校领导",
+        "url": "https://buaa.edu.cn/xygk/xxld.htm"
+      },
+      "education": [
+        {
+          "stage": "本科就读",
+          "institution": "山东大学",
+          "field": "计算机情报",
+          "date": "1992-06",
+          "note": "1988-09至1992-06；未明确授位"
+        },
+        {
+          "stage": "博士研究生",
+          "institution": "北京航空航天大学",
+          "field": "计算机软件与理论",
+          "date": "1998-03",
+          "note": "1992-09至1998-03；未单列硕士"
+        }
+      ],
+      "education_source": {
+        "title": "官方公开教育履历：吕卫锋",
+        "url": "https://scse.buaa.edu.cn/info/1131/3262.htm"
+      },
+      "career": [
+        {
+          "date": "2012-01至2021-04",
+          "text": "计算机学院教授、院长"
+        }
+      ],
+      "career_source": {
+        "title": "计算机学院官方履历",
+        "url": "https://scse.buaa.edu.cn/info/1131/3262.htm"
+      },
+      "notes": "学校现任领导名录：https://buaa.edu.cn/xygk/xxld.htm。只记录网页已列职务；校长栏暂无姓名，不推断。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "buaa-zhao-weisheng",
+      "school_id": "buaa",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校级领导",
+      "name": "赵巍胜",
+      "role": "副校长、党委常委",
+      "role_date": null,
+      "role_date_type": "现任名录；任命日期未披露",
+      "role_source": {
+        "title": "北京航空航天大学学校领导",
+        "url": "https://buaa.edu.cn/xygk/xxld.htm"
+      },
+      "education": [
+        {
+          "stage": "本科",
+          "institution": "西安电子科技大学",
+          "field": "信息工程",
+          "date": "2002",
+          "note": "1998–2002"
+        },
+        {
+          "stage": "硕士",
+          "institution": "法国图卢兹国立综合理工学院",
+          "field": "电子信息工程",
+          "date": "2004",
+          "note": "2002–2004"
+        },
+        {
+          "stage": "博士",
+          "institution": "法国南巴黎大学",
+          "field": "微电子与纳米电子",
+          "date": "2007",
+          "note": "2004–2007"
+        }
+      ],
+      "education_source": {
+        "title": "官方公开教育履历：赵巍胜",
+        "url": "https://ic.buaa.edu.cn/info/1132/4689.htm"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "学校现任领导名录：https://buaa.edu.cn/xygk/xxld.htm。只记录网页已列职务；校长栏暂无姓名，不推断。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "buaa-lv-jinhu",
+      "school_id": "buaa",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校级领导",
+      "name": "吕金虎",
+      "role": "副校长、党委常委",
+      "role_date": null,
+      "role_date_type": "现任名录；任命日期未披露",
+      "role_source": {
+        "title": "北京航空航天大学学校领导",
+        "url": "https://buaa.edu.cn/xygk/xxld.htm"
+      },
+      "education": [
+        {
+          "stage": "博士",
+          "institution": "中国科学院研究生院",
+          "field": null,
+          "date": null,
+          "note": "官方个人主页明确理学博士；日期未披露"
+        }
+      ],
+      "education_source": {
+        "title": "官方公开教育履历：吕金虎",
+        "url": "https://shi.buaa.edu.cn/jhlu/zh_CN/index/36192/list/"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "学校现任领导名录：https://buaa.edu.cn/xygk/xxld.htm。只记录网页已列职务；校长栏暂无姓名，不推断。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "buaa-deng-yi",
+      "school_id": "buaa",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校级领导",
+      "name": "邓怡",
+      "role": "副校长、党委常委",
+      "role_date": null,
+      "role_date_type": "现任名录；任命日期未披露",
+      "role_source": {
+        "title": "北京航空航天大学学校领导",
+        "url": "https://buaa.edu.cn/xygk/xxld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "学校现任领导名录：https://buaa.edu.cn/xygk/xxld.htm。只记录网页已列职务；校长栏暂无姓名，不推断。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "buaa-wu-jianghao",
+      "school_id": "buaa",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校级领导",
+      "name": "吴江浩",
+      "role": "副校长、党委常委",
+      "role_date": null,
+      "role_date_type": "现任名录；任命日期未披露",
+      "role_source": {
+        "title": "北京航空航天大学学校领导",
+        "url": "https://buaa.edu.cn/xygk/xxld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "学校现任领导名录：https://buaa.edu.cn/xygk/xxld.htm。只记录网页已列职务；校长栏暂无姓名，不推断。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "buaa-yan-xiaojun",
+      "school_id": "buaa",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校级领导",
+      "name": "闫晓军",
+      "role": "副校长、党委常委",
+      "role_date": null,
+      "role_date_type": "现任名录；任命日期未披露",
+      "role_source": {
+        "title": "北京航空航天大学学校领导",
+        "url": "https://buaa.edu.cn/xygk/xxld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "学校现任领导名录：https://buaa.edu.cn/xygk/xxld.htm。只记录网页已列职务；校长栏暂无姓名，不推断。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "buaa-li-jianwei",
+      "school_id": "buaa",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校级领导",
+      "name": "李建伟",
+      "role": "党委常委",
+      "role_date": null,
+      "role_date_type": "现任名录；任命日期未披露",
+      "role_source": {
+        "title": "北京航空航天大学学校领导",
+        "url": "https://buaa.edu.cn/xygk/xxld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "学校现任领导名录：https://buaa.edu.cn/xygk/xxld.htm。只记录网页已列职务；校长栏暂无姓名，不推断。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "buaa-dong-zhuoning",
+      "school_id": "buaa",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校级领导",
+      "name": "董卓宁",
+      "role": "校长助理",
+      "role_date": null,
+      "role_date_type": "现任名录；任命日期未披露",
+      "role_source": {
+        "title": "北京航空航天大学学校领导",
+        "url": "https://buaa.edu.cn/xygk/xxld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "学校现任领导名录：https://buaa.edu.cn/xygk/xxld.htm。只记录网页已列职务；校长栏暂无姓名，不推断。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "buaa-zhang-yi",
+      "school_id": "buaa",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校级领导",
+      "name": "张义",
+      "role": "校长助理",
+      "role_date": null,
+      "role_date_type": "现任名录；任命日期未披露",
+      "role_source": {
+        "title": "北京航空航天大学学校领导",
+        "url": "https://buaa.edu.cn/xygk/xxld.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "学校现任领导名录：https://buaa.edu.cn/xygk/xxld.htm。只记录网页已列职务；校长栏暂无姓名，不推断。",
+      "retrieved_at": "2026-12-27"
     }
   ]
 }
