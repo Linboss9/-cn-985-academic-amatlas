@@ -1,0 +1,1428 @@
+{
+  "format": "academic-atlas-contribution-v1",
+  "batch_id": "faculty-batch-bnu-20261227-honors",
+  "school_id": "bnu",
+  "retrieved_at": "2026-12-27",
+  "base_commit": "2a5b1161368921cbbf156a4014ef29a11df75059",
+  "selection": "批量发现学校七位院士，核验院系师资和官方履历；既有人物原记录保留并补录荣誉。",
+  "metrics": {
+    "minutes": 11,
+    "discovered": 7,
+    "reviewed": 7,
+    "pending": 0
+  },
+  "org_units": [
+    {
+      "id": "bnu-environment",
+      "school_id": "bnu",
+      "name": "环境学院",
+      "type": "学院",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://env.bnu.edu.cn/xwtzgg/7c8ca81141da4c639a6ff23cd612def8.htm"
+    },
+    {
+      "id": "bnu-satellite",
+      "school_id": "bnu",
+      "name": "卫星应用前沿交叉研究院",
+      "type": "研究院",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://aiisa.bnu.edu.cn/szdw/index.htm"
+    },
+    {
+      "id": "bnu-future-tech",
+      "school_id": "bnu",
+      "name": "未来技术学院",
+      "type": "学院",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://tecs.bnu.edu.cn/gywm/xrld/index.htm"
+    },
+    {
+      "id": "bnu-advanced-studies",
+      "school_id": "bnu",
+      "name": "高等研究院",
+      "type": "研究院",
+      "parent_id": null,
+      "campus_ids": [],
+      "source_url": "https://gdyjy.bnu.edu.cn/szll/wzzhywttkzx1/6d9b4402212744e89c98c76f91341c3e.htm"
+    }
+  ],
+  "people": [
+    {
+      "person_id": "bnu-wang-zikun",
+      "name": "王梓坤",
+      "school_id": "bnu",
+      "department_id": "bnu-math",
+      "organization_id": "bnu-math",
+      "department": "数学科学学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www.bnu.edu.cn/xxgk/zmxz/lyys/86602.htm",
+      "listed_role": "教授、原校长",
+      "listed_title": "教授、原校长",
+      "education": [
+        {
+          "source_id": "bnu-wang-zikun-s0",
+          "source_url": "https://www.bnu.edu.cn/xxgk/zmxz/lyys/86602.htm",
+          "event_id": "bnu-wang-zikun-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": "本科",
+          "institution": "武汉大学",
+          "field": "数学",
+          "start": null,
+          "end": "1952",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "仅确认就读或毕业，不推断授位。"
+        },
+        {
+          "source_id": "bnu-wang-zikun-s0",
+          "source_url": "https://www.bnu.edu.cn/xxgk/zmxz/lyys/86602.htm",
+          "event_id": "bnu-wang-zikun-edu-2",
+          "event_kind": "degree",
+          "degree": "副博士",
+          "institution": "莫斯科大学",
+          "field": "数学力学",
+          "start": "1955",
+          "end": "1958",
+          "degree_awarded": true,
+          "degree_awarded_date": "1958",
+          "degree_awarding_institution": "莫斯科大学",
+          "degree_award_source_url": "https://www.bnu.edu.cn/xxgk/zmxz/lyys/86602.htm",
+          "country": "苏联",
+          "region": "overseas",
+          "source_region": "苏联",
+          "continent": "欧洲",
+          "continent_code": "europe",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "官方明确授位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "bnu-wang-zikun-s0",
+          "source_url": "https://www.bnu.edu.cn/xxgk/zmxz/lyys/86602.htm",
+          "title": "教授",
+          "institution": "北京师范大学",
+          "start": "1984",
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职，不推断当前招生或未明任期。"
+        },
+        {
+          "source_id": "bnu-wang-zikun-s0",
+          "source_url": "https://www.bnu.edu.cn/xxgk/zmxz/lyys/86602.htm",
+          "title": "校长",
+          "institution": "北京师范大学",
+          "start": "1984",
+          "end": "1989",
+          "status": "historical_source_reported",
+          "note": "官方资料所载任职，不推断当前招生或未明任期。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "bnu-wang-zikun-s0",
+          "url": "https://www.bnu.edu.cn/xxgk/zmxz/lyys/86602.htm",
+          "title": "北京师范大学：王梓坤",
+          "note": "1952武大毕业，1958苏联副博士，1984北师大教授，1984–1989校长，1991院士；荣誉博士不纳入学位。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "bnu-wang-zikun-s1",
+          "url": "https://www.bnu.edu.cn/xxgk/zmxz/index.htm",
+          "title": "北京师范大学著名学者名录",
+          "note": "学校两院院士名录。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未披露的独立授位、任期或导师留空，不推断。"
+      ],
+      "research_interests": [
+        "概率论",
+        "马尔可夫过程"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "bnu-wang-zikun-s0",
+          "source_url": "https://www.bnu.edu.cn/xxgk/zmxz/lyys/86602.htm",
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "1991",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方荣誉名录与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-bnu-20261227-honors"
+    },
+    {
+      "person_id": "bnu-fang-weihai",
+      "name": "方维海",
+      "school_id": "bnu",
+      "department_id": "bnu-chemistry",
+      "organization_id": "bnu-chemistry",
+      "department": "化学学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://www.bnu.edu.cn/xxgk/zmxz/lyys/86608.htm",
+      "listed_role": "教授、博士生导师",
+      "listed_title": "教授、博士生导师",
+      "education": [
+        {
+          "source_id": "bnu-fang-weihai-s0",
+          "source_url": "https://www.bnu.edu.cn/xxgk/zmxz/lyys/86608.htm",
+          "event_id": "bnu-fang-weihai-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "阜阳师范学院",
+          "field": "化学",
+          "start": "1978",
+          "end": "1982",
+          "degree_awarded": true,
+          "degree_awarded_date": "1982",
+          "degree_awarding_institution": "阜阳师范学院",
+          "degree_award_source_url": "https://www.bnu.edu.cn/xxgk/zmxz/lyys/86608.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "官方明确授位。"
+        },
+        {
+          "source_id": "bnu-fang-weihai-s0",
+          "source_url": "https://www.bnu.edu.cn/xxgk/zmxz/lyys/86608.htm",
+          "event_id": "bnu-fang-weihai-edu-2",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "北京师范大学",
+          "field": "化学",
+          "start": "1990",
+          "end": "1993",
+          "degree_awarded": true,
+          "degree_awarded_date": "1993",
+          "degree_awarding_institution": "北京师范大学",
+          "degree_award_source_url": "https://www.bnu.edu.cn/xxgk/zmxz/lyys/86608.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "官方明确授位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "bnu-fang-weihai-s0",
+          "source_url": "https://www.bnu.edu.cn/xxgk/zmxz/lyys/86608.htm",
+          "title": "任教，历任副教授、教授",
+          "institution": "北京师范大学",
+          "start": "1998",
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职，不推断当前招生或未明任期。"
+        },
+        {
+          "source_id": "bnu-fang-weihai-s0",
+          "source_url": "https://www.bnu.edu.cn/xxgk/zmxz/lyys/86608.htm",
+          "title": "化学学院院长",
+          "institution": "北京师范大学",
+          "start": "2005",
+          "end": "2018",
+          "status": "historical_source_reported",
+          "note": "官方资料所载任职，不推断当前招生或未明任期。"
+        }
+      ],
+      "mentors": [
+        {
+          "source_id": "bnu-fang-weihai-s0",
+          "source_url": "https://www.bnu.edu.cn/xxgk/zmxz/lyys/86608.htm",
+          "name": "刘若庄",
+          "type": "博士导师",
+          "education_stage": "博士",
+          "description": "学校履历明确博士阶段师从刘若庄。",
+          "employment_status": "unknown",
+          "employment_status_note": "不推断任职状态。",
+          "official_url": null,
+          "education_event_id": "bnu-fang-weihai-edu-2",
+          "education_event_link_basis": "reviewed_explicit_guidance_relation_and_named_institution"
+        }
+      ],
+      "publications": [],
+      "sources": [
+        {
+          "id": "bnu-fang-weihai-s0",
+          "url": "https://www.bnu.edu.cn/xxgk/zmxz/lyys/86608.htm",
+          "title": "北京师范大学：方维海",
+          "note": "1982学士、1993博士，师从刘若庄；1998任职，2005–2018院长，2013院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "bnu-fang-weihai-s1",
+          "url": "https://www.bnu.edu.cn/xxgk/zmxz/index.htm",
+          "title": "北京师范大学著名学者名录",
+          "note": "学校两院院士名录。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未披露的独立授位、任期或导师留空，不推断。"
+      ],
+      "research_interests": [
+        "理论及计算光化学",
+        "光功能材料"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "bnu-fang-weihai-s0",
+          "source_url": "https://www.bnu.edu.cn/xxgk/zmxz/lyys/86608.htm",
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2013",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方荣誉名录与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-bnu-20261227-honors"
+    },
+    {
+      "person_id": "bnu-yang-zhifeng",
+      "name": "杨志峰",
+      "school_id": "bnu",
+      "department_id": "bnu-environment",
+      "organization_id": "bnu-environment",
+      "department": "环境学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://tecs.bnu.edu.cn/szdw/ys/ca745ea8b93347e99f78f28f833ac4e5.htm",
+      "listed_role": "教授、博士生导师",
+      "listed_title": "教授、博士生导师",
+      "education": [
+        {
+          "source_id": "bnu-yang-zhifeng-s2",
+          "source_url": "https://tzb.bnu.edu.cn/dptt/mzdp/mm/gzdtmm/2a81f1f491e742c0a980e852c444b7ee.htm",
+          "event_id": "bnu-yang-zhifeng-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "河北农业大学",
+          "field": null,
+          "start": null,
+          "end": "1982",
+          "degree_awarded": true,
+          "degree_awarded_date": "1982",
+          "degree_awarding_institution": "河北农业大学",
+          "degree_award_source_url": "https://tzb.bnu.edu.cn/dptt/mzdp/mm/gzdtmm/2a81f1f491e742c0a980e852c444b7ee.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "官方明确授位。"
+        },
+        {
+          "source_id": "bnu-yang-zhifeng-s2",
+          "source_url": "https://tzb.bnu.edu.cn/dptt/mzdp/mm/gzdtmm/2a81f1f491e742c0a980e852c444b7ee.htm",
+          "event_id": "bnu-yang-zhifeng-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "大连理工大学",
+          "field": null,
+          "start": null,
+          "end": "1986",
+          "degree_awarded": true,
+          "degree_awarded_date": "1986",
+          "degree_awarding_institution": "大连理工大学",
+          "degree_award_source_url": "https://tzb.bnu.edu.cn/dptt/mzdp/mm/gzdtmm/2a81f1f491e742c0a980e852c444b7ee.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "官方明确授位。"
+        },
+        {
+          "source_id": "bnu-yang-zhifeng-s2",
+          "source_url": "https://tzb.bnu.edu.cn/dptt/mzdp/mm/gzdtmm/2a81f1f491e742c0a980e852c444b7ee.htm",
+          "event_id": "bnu-yang-zhifeng-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "清华大学",
+          "field": null,
+          "start": null,
+          "end": "1989",
+          "degree_awarded": true,
+          "degree_awarded_date": "1989",
+          "degree_awarding_institution": "清华大学",
+          "degree_award_source_url": "https://tzb.bnu.edu.cn/dptt/mzdp/mm/gzdtmm/2a81f1f491e742c0a980e852c444b7ee.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "官方明确授位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "bnu-yang-zhifeng-s3",
+          "source_url": "https://www.bnu.edu.cn/xxgk/zmxz/lyys/86609.htm",
+          "title": "任职",
+          "institution": "北京师范大学",
+          "start": "1992",
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职，不推断当前招生或未明任期。"
+        },
+        {
+          "source_id": "bnu-yang-zhifeng-s3",
+          "source_url": "https://www.bnu.edu.cn/xxgk/zmxz/lyys/86609.htm",
+          "title": "环境学院院长",
+          "institution": "北京师范大学",
+          "start": null,
+          "end": null,
+          "status": "historical_source_reported",
+          "note": "官方资料所载任职，不推断当前招生或未明任期。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "bnu-yang-zhifeng-s0",
+          "url": "https://tecs.bnu.edu.cn/szdw/ys/ca745ea8b93347e99f78f28f833ac4e5.htm",
+          "title": "北京师范大学：杨志峰",
+          "note": "列环境学院教授、博导、工程院院士及杰青。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "bnu-yang-zhifeng-s1",
+          "url": "https://www.bnu.edu.cn/xxgk/zmxz/index.htm",
+          "title": "北京师范大学著名学者名录",
+          "note": "学校两院院士名录。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "bnu-yang-zhifeng-s2",
+          "url": "https://tzb.bnu.edu.cn/dptt/mzdp/mm/gzdtmm/2a81f1f491e742c0a980e852c444b7ee.htm",
+          "title": "北师大当选院士报道",
+          "note": "2015院士；1982/1986/1989三阶段授位，杰青与长江特聘。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "bnu-yang-zhifeng-s3",
+          "url": "https://www.bnu.edu.cn/xxgk/zmxz/lyys/86609.htm",
+          "title": "北师大院士简介",
+          "note": "1992起在校工作，曾任环境学院院长。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未披露的独立授位、任期或导师留空，不推断。"
+      ],
+      "research_interests": [
+        "环境生态规划与修复",
+        "水环境"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "bnu-yang-zhifeng-s2",
+          "source_url": "https://tzb.bnu.edu.cn/dptt/mzdp/mm/gzdtmm/2a81f1f491e742c0a980e852c444b7ee.htm",
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2015",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        },
+        {
+          "source_id": "bnu-yang-zhifeng-s2",
+          "source_url": "https://tzb.bnu.edu.cn/dptt/mzdp/mm/gzdtmm/2a81f1f491e742c0a980e852c444b7ee.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": null,
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        },
+        {
+          "source_id": "bnu-yang-zhifeng-s2",
+          "source_url": "https://tzb.bnu.edu.cn/dptt/mzdp/mm/gzdtmm/2a81f1f491e742c0a980e852c444b7ee.htm",
+          "kind": "changjiang",
+          "label": "长江学者特聘教授",
+          "year": null,
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方荣誉名录与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-bnu-20261227-honors"
+    },
+    {
+      "person_id": "bnu-wang-qiao",
+      "name": "王桥",
+      "school_id": "bnu",
+      "department_id": "bnu-satellite",
+      "organization_id": "bnu-satellite",
+      "department": "卫星应用前沿交叉研究院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://aiisa.bnu.edu.cn/szdw/jxky/ys/912e96c06f9046f591279ffc1a982555.htm",
+      "listed_role": "院士、首席科学家",
+      "listed_title": "院士、首席科学家",
+      "education": [
+        {
+          "source_id": "bnu-wang-qiao-s2",
+          "source_url": "https://wenku.bnu.edu.cn/xrinfo.action?num=bnuwangq1957",
+          "event_id": "bnu-wang-qiao-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": "本科",
+          "institution": "南开大学",
+          "field": "数学",
+          "start": null,
+          "end": "1980",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "仅确认就读或毕业，不推断授位。"
+        },
+        {
+          "source_id": "bnu-wang-qiao-s2",
+          "source_url": "https://wenku.bnu.edu.cn/xrinfo.action?num=bnuwangq1957",
+          "event_id": "bnu-wang-qiao-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "武汉测绘科技大学",
+          "field": null,
+          "start": null,
+          "end": "1993",
+          "degree_awarded": true,
+          "degree_awarded_date": "1993",
+          "degree_awarding_institution": "武汉测绘科技大学",
+          "degree_award_source_url": "https://wenku.bnu.edu.cn/xrinfo.action?num=bnuwangq1957",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "unknown",
+          "classification_source": null,
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "官方明确授位。"
+        },
+        {
+          "source_id": "bnu-wang-qiao-s2",
+          "source_url": "https://wenku.bnu.edu.cn/xrinfo.action?num=bnuwangq1957",
+          "event_id": "bnu-wang-qiao-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "武汉测绘科技大学",
+          "field": "地图学与地理信息系统",
+          "start": null,
+          "end": "1996",
+          "degree_awarded": true,
+          "degree_awarded_date": "1996",
+          "degree_awarding_institution": "武汉测绘科技大学",
+          "degree_award_source_url": "https://wenku.bnu.edu.cn/xrinfo.action?num=bnuwangq1957",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "unknown",
+          "classification_source": null,
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "官方明确授位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "bnu-wang-qiao-s4",
+          "source_url": "https://news.bnu.edu.cn/zx/xzdt/818479119a714d989f3b8150a6fad170.htm",
+          "title": "首席科学家",
+          "institution": "北京师范大学",
+          "start": null,
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职，不推断当前招生或未明任期。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "bnu-wang-qiao-s0",
+          "url": "https://aiisa.bnu.edu.cn/szdw/jxky/ys/912e96c06f9046f591279ffc1a982555.htm",
+          "title": "北京师范大学：王桥",
+          "note": "卫星院教学科研院士名录。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "bnu-wang-qiao-s1",
+          "url": "https://www.bnu.edu.cn/xxgk/zmxz/index.htm",
+          "title": "北京师范大学著名学者名录",
+          "note": "学校两院院士名录。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "bnu-wang-qiao-s2",
+          "url": "https://wenku.bnu.edu.cn/xrinfo.action?num=bnuwangq1957",
+          "title": "京师学人：王桥",
+          "note": "1980南开毕业，1993/1996武汉测绘科技大学硕博。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "bnu-wang-qiao-s3",
+          "url": "https://www.cae.cn/cae/sites/main/jump.jsp?ljzxyear=2019&oid=20191125183626361179403",
+          "title": "中国工程院院士百科：王桥",
+          "note": "2019当选。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "bnu-wang-qiao-s4",
+          "url": "https://news.bnu.edu.cn/zx/xzdt/818479119a714d989f3b8150a6fad170.htm",
+          "title": "北师大2026即时遥感研讨会",
+          "note": "校方列卫星院首席科学家。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未披露的独立授位、任期或导师留空，不推断。"
+      ],
+      "research_interests": [
+        "环境遥感",
+        "环境信息化"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "bnu-wang-qiao-s3",
+          "source_url": "https://www.cae.cn/cae/sites/main/jump.jsp?ljzxyear=2019&oid=20191125183626361179403",
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2019",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方荣誉名录与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-bnu-20261227-honors"
+    },
+    {
+      "person_id": "bnu-yu-gang",
+      "name": "余刚",
+      "school_id": "bnu",
+      "department_id": "bnu-future-tech",
+      "organization_id": "bnu-future-tech",
+      "department": "未来技术学院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://tecs.bnu.edu.cn/szdw/ys/65435fdb602e49079daf6a74778269e9.htm",
+      "listed_role": "教授、院长",
+      "listed_title": "教授、院长",
+      "education": [
+        {
+          "source_id": "bnu-yu-gang-s2",
+          "source_url": "https://www.bnu.edu.cn/xxgk/zmxz/lyys/d9466b467ea4406daf0f9514c250c412.htm",
+          "event_id": "bnu-yu-gang-edu-1",
+          "event_kind": "degree",
+          "degree": "学士",
+          "institution": "南京大学",
+          "field": "有机化学",
+          "start": null,
+          "end": "1986",
+          "degree_awarded": true,
+          "degree_awarded_date": "1986",
+          "degree_awarding_institution": "南京大学",
+          "degree_award_source_url": "https://www.bnu.edu.cn/xxgk/zmxz/lyys/d9466b467ea4406daf0f9514c250c412.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "官方明确授位。"
+        },
+        {
+          "source_id": "bnu-yu-gang-s2",
+          "source_url": "https://www.bnu.edu.cn/xxgk/zmxz/lyys/d9466b467ea4406daf0f9514c250c412.htm",
+          "event_id": "bnu-yu-gang-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "南京大学",
+          "field": "环境化学",
+          "start": null,
+          "end": "1989",
+          "degree_awarded": true,
+          "degree_awarded_date": "1989",
+          "degree_awarding_institution": "南京大学",
+          "degree_award_source_url": "https://www.bnu.edu.cn/xxgk/zmxz/lyys/d9466b467ea4406daf0f9514c250c412.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "官方明确授位。"
+        },
+        {
+          "source_id": "bnu-yu-gang-s2",
+          "source_url": "https://www.bnu.edu.cn/xxgk/zmxz/lyys/d9466b467ea4406daf0f9514c250c412.htm",
+          "event_id": "bnu-yu-gang-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "中国科学院生态环境研究中心",
+          "field": "环境化学",
+          "start": null,
+          "end": "1992",
+          "degree_awarded": true,
+          "degree_awarded_date": "1992",
+          "degree_awarding_institution": "中国科学院生态环境研究中心",
+          "degree_award_source_url": "https://www.bnu.edu.cn/xxgk/zmxz/lyys/d9466b467ea4406daf0f9514c250c412.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "no",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "官方明确授位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "bnu-yu-gang-s0",
+          "source_url": "https://tecs.bnu.edu.cn/szdw/ys/65435fdb602e49079daf6a74778269e9.htm",
+          "title": "教授、未来技术学院院长",
+          "institution": "北京师范大学",
+          "start": "2024-10",
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职，不推断当前招生或未明任期。"
+        },
+        {
+          "source_id": "bnu-yu-gang-s2",
+          "source_url": "https://www.bnu.edu.cn/xxgk/zmxz/lyys/d9466b467ea4406daf0f9514c250c412.htm",
+          "title": "环境与生态前沿交叉研究院院长",
+          "institution": "北京师范大学",
+          "start": "2022",
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职，不推断当前招生或未明任期。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "bnu-yu-gang-s0",
+          "url": "https://tecs.bnu.edu.cn/szdw/ys/65435fdb602e49079daf6a74778269e9.htm",
+          "title": "北京师范大学：余刚",
+          "note": "2024-10起教授、院长，杰青。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "bnu-yu-gang-s1",
+          "url": "https://www.bnu.edu.cn/xxgk/zmxz/index.htm",
+          "title": "北京师范大学著名学者名录",
+          "note": "学校两院院士名录。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "bnu-yu-gang-s2",
+          "url": "https://www.bnu.edu.cn/xxgk/zmxz/lyys/d9466b467ea4406daf0f9514c250c412.htm",
+          "title": "北师大院士简介：余刚",
+          "note": "1986南京大学学士、1989硕士、1992中科院博士；1998清华教授，2022入北师大。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "bnu-yu-gang-s3",
+          "url": "https://news.bnu.edu.cn/zx/ttgz/61cd01ce7df44a8097f312c9f37442a9.htm",
+          "title": "北师大2023院士当选报道",
+          "note": "2023工程院院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未披露的独立授位、任期或导师留空，不推断。"
+      ],
+      "research_interests": [
+        "新污染物控制",
+        "环境化学"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "bnu-yu-gang-s0",
+          "source_url": "https://tecs.bnu.edu.cn/szdw/ys/65435fdb602e49079daf6a74778269e9.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": null,
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        },
+        {
+          "source_id": "bnu-yu-gang-s3",
+          "source_url": "https://news.bnu.edu.cn/zx/ttgz/61cd01ce7df44a8097f312c9f37442a9.htm",
+          "kind": "cae",
+          "label": "中国工程院院士",
+          "year": "2023",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方荣誉名录与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-bnu-20261227-honors"
+    },
+    {
+      "person_id": "bnu-yu-jihong",
+      "name": "于吉红",
+      "school_id": "bnu",
+      "department_id": "bnu-advanced-studies",
+      "organization_id": "bnu-advanced-studies",
+      "department": "高等研究院",
+      "campus_ids": [],
+      "campus": null,
+      "official_url": "https://gdyjy.bnu.edu.cn/szll/wzzhywttkzx1/6d9b4402212744e89c98c76f91341c3e.htm",
+      "listed_role": "教授、校长",
+      "listed_title": "教授、校长",
+      "education": [
+        {
+          "source_id": "bnu-yu-jihong-s2",
+          "source_url": "https://www.bnu.edu.cn/xxgk/zmxz/lyys/5c7ed7a3fdd24b1cba346e5db6dad2ae.htm",
+          "event_id": "bnu-yu-jihong-edu-1",
+          "event_kind": "undergraduate_study",
+          "degree": "本科",
+          "institution": "吉林大学",
+          "field": "化学",
+          "start": null,
+          "end": "1989",
+          "degree_awarded": null,
+          "degree_awarded_date": null,
+          "degree_awarding_institution": null,
+          "degree_award_source_url": null,
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "仅确认就读或毕业，不推断授位。"
+        },
+        {
+          "source_id": "bnu-yu-jihong-s2",
+          "source_url": "https://www.bnu.edu.cn/xxgk/zmxz/lyys/5c7ed7a3fdd24b1cba346e5db6dad2ae.htm",
+          "event_id": "bnu-yu-jihong-edu-2",
+          "event_kind": "degree",
+          "degree": "硕士",
+          "institution": "吉林大学",
+          "field": null,
+          "start": null,
+          "end": "1992",
+          "degree_awarded": true,
+          "degree_awarded_date": "1992",
+          "degree_awarding_institution": "吉林大学",
+          "degree_award_source_url": "https://www.bnu.edu.cn/xxgk/zmxz/lyys/5c7ed7a3fdd24b1cba346e5db6dad2ae.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "官方明确授位。"
+        },
+        {
+          "source_id": "bnu-yu-jihong-s2",
+          "source_url": "https://www.bnu.edu.cn/xxgk/zmxz/lyys/5c7ed7a3fdd24b1cba346e5db6dad2ae.htm",
+          "event_id": "bnu-yu-jihong-edu-3",
+          "event_kind": "degree",
+          "degree": "博士",
+          "institution": "吉林大学",
+          "field": null,
+          "start": null,
+          "end": "1995",
+          "degree_awarded": true,
+          "degree_awarded_date": "1995",
+          "degree_awarding_institution": "吉林大学",
+          "degree_award_source_url": "https://www.bnu.edu.cn/xxgk/zmxz/lyys/5c7ed7a3fdd24b1cba346e5db6dad2ae.htm",
+          "country": "中国",
+          "region": "mainland",
+          "source_region": "中国内地",
+          "continent": "亚洲",
+          "continent_code": "asia",
+          "institution_985": "yes",
+          "classification_source": "https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html",
+          "geography_basis": "按就读或授位机构所在地分类。",
+          "note": "官方明确授位。"
+        }
+      ],
+      "appointments": [
+        {
+          "source_id": "bnu-yu-jihong-s2",
+          "source_url": "https://www.bnu.edu.cn/xxgk/zmxz/lyys/5c7ed7a3fdd24b1cba346e5db6dad2ae.htm",
+          "title": "教授",
+          "institution": "吉林大学",
+          "start": "1999",
+          "end": null,
+          "status": "historical_source_reported",
+          "note": "官方资料所载任职，不推断当前招生或未明任期。"
+        },
+        {
+          "source_id": "bnu-yu-jihong-s2",
+          "source_url": "https://www.bnu.edu.cn/xxgk/zmxz/lyys/5c7ed7a3fdd24b1cba346e5db6dad2ae.htm",
+          "title": "校长、党委副书记",
+          "institution": "北京师范大学",
+          "start": "2024",
+          "end": null,
+          "status": "source_reported",
+          "note": "官方资料所载任职，不推断当前招生或未明任期。"
+        }
+      ],
+      "mentors": [],
+      "publications": [],
+      "sources": [
+        {
+          "id": "bnu-yu-jihong-s0",
+          "url": "https://gdyjy.bnu.edu.cn/szll/wzzhywttkzx1/6d9b4402212744e89c98c76f91341c3e.htm",
+          "title": "北京师范大学：于吉红",
+          "note": "高等研究院师资页；2001杰青，2015院士。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "bnu-yu-jihong-s1",
+          "url": "https://www.bnu.edu.cn/xxgk/zmxz/index.htm",
+          "title": "北京师范大学著名学者名录",
+          "note": "学校两院院士名录。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        },
+        {
+          "id": "bnu-yu-jihong-s2",
+          "url": "https://www.bnu.edu.cn/xxgk/zmxz/lyys/5c7ed7a3fdd24b1cba346e5db6dad2ae.htm",
+          "title": "北师大院士简介：于吉红",
+          "note": "1989吉林大学毕业、1992/1995硕博；1999教授；现任校长党委副书记。",
+          "source_type": "official_institution_or_publisher",
+          "retrieved_at": "2026-12-27",
+          "evidence_status": "official_public_body_read"
+        }
+      ],
+      "unknowns": [
+        "未披露的独立授位、任期或导师留空，不推断。"
+      ],
+      "research_interests": [
+        "无机多孔材料",
+        "分子筛"
+      ],
+      "academic_honors": [
+        {
+          "source_id": "bnu-yu-jihong-s2",
+          "source_url": "https://www.bnu.edu.cn/xxgk/zmxz/lyys/5c7ed7a3fdd24b1cba346e5db6dad2ae.htm",
+          "kind": "cas",
+          "label": "中国科学院院士",
+          "year": "2015",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        },
+        {
+          "source_id": "bnu-yu-jihong-s2",
+          "source_url": "https://www.bnu.edu.cn/xxgk/zmxz/lyys/5c7ed7a3fdd24b1cba346e5db6dad2ae.htm",
+          "kind": "nsfc_a",
+          "label": "国家杰出青年科学基金获得者",
+          "year": "2001",
+          "verification_status": "verified_award",
+          "note": "官方来源明确列示。"
+        }
+      ],
+      "profile_status": "partial_professional_source_checked",
+      "profile_coverage_label": "官方荣誉名录与职业履历核验",
+      "fields_complete": false,
+      "detail_count_eligible": true,
+      "established_professional_count_eligible": true,
+      "complete_profile_count_eligible": false,
+      "data_batch_id": "faculty-batch-bnu-20261227-honors"
+    }
+  ],
+  "revisions": [
+    {
+      "person_id": "bnu-chenmufa",
+      "expected_sha256": "afcc16ff24d174f9c4dbadcbddb83c3304d61d3562f35fae489d81059f452629",
+      "replacement": {
+        "person_id": "bnu-chenmufa",
+        "name": "陈木法",
+        "school_id": "bnu",
+        "department_id": "bnu-math",
+        "organization_id": "bnu-math",
+        "department": "数学科学学院",
+        "campus": null,
+        "campus_ids": [],
+        "roster_entry_id": null,
+        "official_url": "https://math.bnu.edu.cn/jzg/szdw/ac/212966.htm",
+        "official_profile_availability": "available",
+        "official_profile_navigation_eligible": true,
+        "official_profile_link_label": "官方来源人物条目",
+        "official_profile_availability_label": "独立离线核对采集者保留的文本读取证据；不是独立重新访问原页；非实时网页或人事认证",
+        "profile_status": "partial_professional_source_checked",
+        "detail_count_eligible": true,
+        "include_in_current_faculty_count": false,
+        "fields_complete": false,
+        "evidence_tier": "independent_offline_review_of_collector_reader_evidence",
+        "independent_original_review_on": null,
+        "independent_offline_review_on": "2026-11-01",
+        "profile_coverage_label": "部分来源经历；独立离线核对采集者保留的文本读取片段，不代表完整传记、独立证书核验或当前任职认证。",
+        "data_batch_id": "faculty-batch-new109-group28-bnu-math5-20261104",
+        "research_interests": null,
+        "source_profile_id": "bnu-chenmufa",
+        "canonical_merge_allowed": false,
+        "globally_unique_person_established": false,
+        "source_title_as_source": "北京师范大学数学科学学院；标题职称院士；简介教授、博士生导师、院士",
+        "affiliation_evidence": "北京师范大学数学科学学院；标题职称院士；简介教授、博士生导师、院士",
+        "source_observed_date": "2026-11-01",
+        "source_date": null,
+        "source_date_type": null,
+        "source_profile_grouping_only": false,
+        "source_affiliation_only": true,
+        "reader_reported_url": "https://math.bnu.edu.cn/jzg/szdw/ac/212966.htm",
+        "facts_partial": true,
+        "source_record": {
+          "name": "陈木法",
+          "school": "北京师范大学",
+          "unit": "数学科学学院",
+          "source_profile_id": "bnu-chenmufa",
+          "source_url": "https://math.bnu.edu.cn/jzg/szdw/ac/212966.htm",
+          "reader_reported_url": "https://math.bnu.edu.cn/jzg/szdw/ac/212966.htm",
+          "source_date": null,
+          "source_date_type": null,
+          "observed_date": "2026-11-01",
+          "title_as_source": "北京师范大学数学科学学院；标题职称院士；简介教授、博士生导师、院士",
+          "affiliation_evidence": "北京师范大学数学科学学院；标题职称院士；简介教授、博士生导师、院士",
+          "education": [
+            {
+              "institution": "北京师范大学",
+              "level": "理学博士",
+              "start": null,
+              "end": "1983-11",
+              "field": null,
+              "degree_awarded": true,
+              "source_wording": "获...理学博士学位"
+            }
+          ],
+          "career": [
+            {
+              "institution": "北京师范大学",
+              "role": "任教（初始职称未列明）",
+              "start": "1980",
+              "end": null,
+              "unit_as_source": "数学系（今数学学院）"
+            },
+            {
+              "institution": "北京师范大学",
+              "role": "教授",
+              "start": "1985",
+              "end": null,
+              "source_end_wording": "起"
+            },
+            {
+              "institution": "北京师范大学",
+              "role": "博士生导师",
+              "start": "1990",
+              "end": null,
+              "role_type": "指导资格/岗位"
+            },
+            {
+              "institution": "英国Edinburgh大学",
+              "role": "海外研究员",
+              "start": "1986-10",
+              "end": "1987-09",
+              "degree_awarded": false
+            }
+          ],
+          "courses": [],
+          "books": [],
+          "mentorship": [],
+          "evidence_tier": "independent_offline_review_of_collector_reader_evidence",
+          "independent_original_review_on": null,
+          "independent_offline_review_on": "2026-11-01",
+          "facts_partial": true,
+          "status": "REVIEWED_SOURCE_PROFILE_NOT_CANONICALLY_INTEGRATED",
+          "canonical_merge_allowed": false,
+          "limitations": [
+            "Independent offline assessment of selected collector-retained reader academic excerpts, not independent original refetch.",
+            "Source date unknown; source titles and open-ended statements do not independently certify current employment.",
+            "Partial academic history; no detailed works or own-adviser relationships inferred from titles or unexamined links.",
+            "Global identity uniqueness is not established; no automatic identity merge is asserted.",
+            "1980 teaching start overlaps doctorate awarded1983; no chronology repair.",
+            "Academician/Fellow elections are academic recognitions, not employment or education; supervisory status does not identify an own adviser."
+          ],
+          "academic_honors": [
+            {
+              "institution": "中国科学院",
+              "recognition": "院士",
+              "source_date": "2003"
+            },
+            {
+              "institution": "第3世界（也称为发展中国家）科学院",
+              "recognition": "院士",
+              "source_date": "2009"
+            },
+            {
+              "institution": "美国数学会",
+              "recognition": "Fellow",
+              "source_date": "2012"
+            }
+          ]
+        },
+        "education": [
+          {
+            "institution": "北京师范大学",
+            "level": "理学博士",
+            "start": null,
+            "end": "1983-11",
+            "field": null,
+            "degree_awarded": true,
+            "source_wording": "获...理学博士学位",
+            "event_id": "bnu-chenmufa-education-1",
+            "event_kind": "degree",
+            "degree": "理学博士",
+            "institution_985": "unknown",
+            "region": "unknown",
+            "continent_code": "unknown",
+            "degree_awarded_date": "1983",
+            "degree_awarded_date_precision": "year",
+            "degree_award_source_url": "https://math.bnu.edu.cn/jzg/szdw/ac/212966.htm",
+            "source_id": "bnu-chenmufa-source-20261101",
+            "source_url": "https://math.bnu.edu.cn/jzg/szdw/ac/212966.htm",
+            "source_education_observation_id": "bnu-chenmufa-source-learning-1",
+            "source_education_index": 0,
+            "source_record": {
+              "institution": "北京师范大学",
+              "level": "理学博士",
+              "start": null,
+              "end": "1983-11",
+              "field": null,
+              "degree_awarded": true,
+              "source_wording": "获...理学博士学位"
+            },
+            "note": "来源学习记载：institution：北京师范大学；level：理学博士；start：未知；end：1983-11；field：未知；degree_awarded：是；source_wording：获...理学博士学位。完整保留原始学习层次、机构、来源顺序和时间精度；授位日期只依明确授位文字，不以学习结束日期推断。来源限制明确1983年获博士；1983-11仅保留为学习结束值，不据此推授位月份；1980年任教与学习重叠不修订。"
+          }
+        ],
+        "appointments": [
+          {
+            "institution": "北京师范大学",
+            "role": "任教（初始职称未列明）",
+            "start": "1980",
+            "end": null,
+            "unit_as_source": "数学系（今数学学院）",
+            "event_id": "bnu-chenmufa-appointment-1",
+            "source_career_index": 0,
+            "title": "任教（初始职称未列明）",
+            "source_id": "bnu-chenmufa-source-20261101",
+            "source_url": "https://math.bnu.edu.cn/jzg/szdw/ac/212966.htm",
+            "source_record": {
+              "institution": "北京师范大学",
+              "role": "任教（初始职称未列明）",
+              "start": "1980",
+              "end": null,
+              "unit_as_source": "数学系（今数学学院）"
+            },
+            "include_in_current_employment_certification": false,
+            "note": "来源职业或研究经历：institution：北京师范大学；role：任教（初始职称未列明）；start：1980；end：未知；unit_as_source：数学系（今数学学院）。保留原始日期、任职时点和空起止；不推完整任期或当前在岗，不以职称晋升结束前项；任职或研究容器不认证雇佣合同。"
+          },
+          {
+            "institution": "北京师范大学",
+            "role": "教授",
+            "start": "1985",
+            "end": null,
+            "source_end_wording": "起",
+            "event_id": "bnu-chenmufa-appointment-2",
+            "source_career_index": 1,
+            "title": "教授",
+            "source_id": "bnu-chenmufa-source-20261101",
+            "source_url": "https://math.bnu.edu.cn/jzg/szdw/ac/212966.htm",
+            "source_record": {
+              "institution": "北京师范大学",
+              "role": "教授",
+              "start": "1985",
+              "end": null,
+              "source_end_wording": "起"
+            },
+            "include_in_current_employment_certification": false,
+            "note": "来源职业或研究经历：institution：北京师范大学；role：教授；start：1985；end：未知；source_end_wording：起。保留原始日期、任职时点和空起止；不推完整任期或当前在岗，不以职称晋升结束前项；任职或研究容器不认证雇佣合同。"
+          },
+          {
+            "institution": "英国Edinburgh大学",
+            "role": "海外研究员",
+            "start": "1986-10",
+            "end": "1987-09",
+            "degree_awarded": false,
+            "event_id": "bnu-chenmufa-appointment-4",
+            "source_career_index": 3,
+            "title": "海外研究员",
+            "source_id": "bnu-chenmufa-source-20261101",
+            "source_url": "https://math.bnu.edu.cn/jzg/szdw/ac/212966.htm",
+            "source_record": {
+              "institution": "英国Edinburgh大学",
+              "role": "海外研究员",
+              "start": "1986-10",
+              "end": "1987-09",
+              "degree_awarded": false
+            },
+            "include_in_current_employment_certification": false,
+            "note": "来源职业或研究经历：institution：英国Edinburgh大学；role：海外研究员；start：1986-10；end：1987-09；degree_awarded：否。保留原始日期、任职时点和空起止；不推完整任期或当前在岗，不以职称晋升结束前项；任职或研究容器不认证雇佣合同。本条为非学位经历，不增加学位或本人导师；多机构合并原文不拆分机构任期。"
+          }
+        ],
+        "mentors": [],
+        "professional_research_advisors": [],
+        "publications": [],
+        "teaching": [],
+        "source_relationship_observations": [],
+        "source_education_observations": [
+          {
+            "observation_id": "bnu-chenmufa-source-learning-1",
+            "source_record": {
+              "institution": "北京师范大学",
+              "level": "理学博士",
+              "start": null,
+              "end": "1983-11",
+              "field": null,
+              "degree_awarded": true,
+              "source_wording": "获...理学博士学位"
+            },
+            "source_id": "bnu-chenmufa-source-20261101",
+            "source_url": "https://math.bnu.edu.cn/jzg/szdw/ac/212966.htm"
+          }
+        ],
+        "source_academic_service_observations": [],
+        "source_teaching_team_observations": [],
+        "source_laboratory_founding_observations": [],
+        "source_administrative_role_observations": [],
+        "source_unresolved_career_observations": [],
+        "source_affiliation_observations": [],
+        "source_credential_observations": [],
+        "source_honorary_observations": [
+          {
+            "observation_id": "bnu-chenmufa-academic-honor-1",
+            "source_honor_index": 0,
+            "source_record": {
+              "institution": "中国科学院",
+              "recognition": "院士",
+              "source_date": "2003"
+            },
+            "source_id": "bnu-chenmufa-source-20261101",
+            "source_url": "https://math.bnu.edu.cn/jzg/szdw/ac/212966.htm",
+            "note": "来源学术荣誉观察：institution：中国科学院；recognition：院士；source_date：2003。作为独立荣誉观察保留，不作为学历、普通任职、本人导师或当前任职认证。"
+          },
+          {
+            "observation_id": "bnu-chenmufa-academic-honor-2",
+            "source_honor_index": 1,
+            "source_record": {
+              "institution": "第3世界（也称为发展中国家）科学院",
+              "recognition": "院士",
+              "source_date": "2009"
+            },
+            "source_id": "bnu-chenmufa-source-20261101",
+            "source_url": "https://math.bnu.edu.cn/jzg/szdw/ac/212966.htm",
+            "note": "来源学术荣誉观察：institution：第3世界（也称为发展中国家）科学院；recognition：院士；source_date：2009。作为独立荣誉观察保留，不作为学历、普通任职、本人导师或当前任职认证。"
+          },
+          {
+            "observation_id": "bnu-chenmufa-academic-honor-3",
+            "source_honor_index": 2,
+            "source_record": {
+              "institution": "美国数学会",
+              "recognition": "Fellow",
+              "source_date": "2012"
+            },
+            "source_id": "bnu-chenmufa-source-20261101",
+            "source_url": "https://math.bnu.edu.cn/jzg/szdw/ac/212966.htm",
+            "note": "来源学术荣誉观察：institution：美国数学会；recognition：Fellow；source_date：2012。作为独立荣誉观察保留，不作为学历、普通任职、本人导师或当前任职认证。"
+          }
+        ],
+        "source_supervisory_status_observations": [
+          {
+            "institution": "北京师范大学",
+            "role": "博士生导师",
+            "start": "1990",
+            "end": null,
+            "role_type": "指导资格/岗位",
+            "event_id": "bnu-chenmufa-appointment-3",
+            "source_career_index": 2,
+            "title": "博士生导师",
+            "source_id": "bnu-chenmufa-source-20261101",
+            "source_url": "https://math.bnu.edu.cn/jzg/szdw/ac/212966.htm",
+            "source_record": {
+              "institution": "北京师范大学",
+              "role": "博士生导师",
+              "start": "1990",
+              "end": null,
+              "role_type": "指导资格/岗位"
+            },
+            "include_in_current_employment_certification": false,
+            "note": "来源职业或研究经历：institution：北京师范大学；role：博士生导师；start：1990；end：未知；role_type：指导资格/岗位。保留原始日期、任职时点和空起止；不推完整任期或当前在岗，不以职称晋升结束前项；任职或研究容器不认证雇佣合同。本人指导资格或岗位观察，不建立其本人受指导关系、不增加incoming导师或授位事实。",
+            "observation_id": "bnu-chenmufa-qualified-career-3",
+            "observation_qualification": "本人指导资格或岗位观察，不建立其本人受指导关系、不增加incoming导师或授位事实。"
+          }
+        ],
+        "unknowns": [
+          "Independent offline assessment of selected collector-retained reader academic excerpts, not independent original refetch.",
+          "Source date unknown; source titles and open-ended statements do not independently certify current employment.",
+          "Partial academic history; no detailed works or own-adviser relationships inferred from titles or unexamined links.",
+          "Global identity uniqueness is not established; no automatic identity merge is asserted.",
+          "1980 teaching start overlaps doctorate awarded1983; no chronology repair.",
+          "Academician/Fellow elections are academic recognitions, not employment or education; supervisory status does not identify an own adviser.",
+          "来源职称：北京师范大学数学科学学院；标题职称院士；简介教授、博士生导师、院士；人物条目单位：数学科学学院；来源归属证据：北京师范大学数学科学学院；标题职称院士；简介教授、博士生导师、院士。不推当前任职、校区、下属组织或全球身份唯一。",
+          "原人物URL：https://math.bnu.edu.cn/jzg/szdw/ac/212966.htm；文本读取报告URL：https://math.bnu.edu.cn/jzg/szdw/ac/212966.htm；原页面日期：未知；日期类型：未知；观察日期：2026-11-01。观察日期不是网页发布日期、授位日期或当前任职核验日期。",
+          "复用数学科学学院组织bnu-math；来源历史机构、部门名及职称原样保留，不新增组织、校区或推断任职时间。",
+          "来源职业或研究经历：institution：北京师范大学；role：博士生导师；start：1990；end：未知；role_type：指导资格/岗位。保留原始日期、任职时点和空起止；不推完整任期或当前在岗，不以职称晋升结束前项；任职或研究容器不认证雇佣合同。本人指导资格或岗位观察，不建立其本人受指导关系、不增加incoming导师或授位事实。",
+          "来源学术荣誉观察：institution：中国科学院；recognition：院士；source_date：2003。作为独立荣誉观察保留，不作为学历、普通任职、本人导师或当前任职认证。",
+          "来源学术荣誉观察：institution：第3世界（也称为发展中国家）科学院；recognition：院士；source_date：2009。作为独立荣誉观察保留，不作为学历、普通任职、本人导师或当前任职认证。",
+          "来源学术荣誉观察：institution：美国数学会；recognition：Fellow；source_date：2012。作为独立荣誉观察保留，不作为学历、普通任职、本人导师或当前任职认证。"
+        ],
+        "sources": [
+          {
+            "id": "bnu-chenmufa-source-20261101",
+            "url": "https://math.bnu.edu.cn/jzg/szdw/ac/212966.htm",
+            "title": "北京师范大学数学科学学院官方人物来源条目",
+            "retrieved_at": "2026-11-01",
+            "retrieved_at_scope": "采集者观察日期，不表示重新读取原页、网页发布日期或当前就业核验。",
+            "source_date": null,
+            "source_date_type": null,
+            "evidence_status": "independent_offline_review_of_collector_reader_evidence",
+            "evidence_label": "独立离线核对采集者保留的文本读取证据；不是独立重新访问原页",
+            "independent_original_review_on": null,
+            "independent_offline_review_on": "2026-11-01",
+            "reader_reported_url": "https://math.bnu.edu.cn/jzg/szdw/ac/212966.htm"
+          },
+          {
+            "id": "bnu-chenmufa-s0",
+            "url": "https://www.bnu.edu.cn/xxgk/zmxz/lyys/86607.htm",
+            "title": "北师大院士简介：陈木法",
+            "note": "2003院士、1983博士。",
+            "source_type": "official_institution_or_publisher",
+            "retrieved_at": "2026-12-27",
+            "evidence_status": "official_public_body_read"
+          }
+        ],
+        "academic_honors": [
+          {
+            "source_id": "bnu-chenmufa-s0",
+            "source_url": "https://www.bnu.edu.cn/xxgk/zmxz/lyys/86607.htm",
+            "kind": "cas",
+            "label": "中国科学院院士",
+            "year": "2003",
+            "verification_status": "verified_award",
+            "note": "官方来源明确列示。"
+          }
+        ]
+      },
+      "reason": "学校官网确认2003年当选中国科学院院士。"
+    }
+  ]
+}

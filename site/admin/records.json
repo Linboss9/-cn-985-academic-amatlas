@@ -10393,6 +10393,472 @@
       "career_source": null,
       "notes": "公开职业任职；未核教育及任命时间不推断。",
       "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "bnu-cheng-jianping",
+      "school_id": "bnu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校级领导",
+      "name": "程建平",
+      "role": "党委书记",
+      "role_date": "2016-12",
+      "role_date_type": "任命月份",
+      "role_source": {
+        "title": "北京师范大学现任领导：程建平",
+        "url": "https://www.bnu.edu.cn/xxgk/xrld/dwsjx/127998.htm"
+      },
+      "education": [
+        {
+          "stage": "本科毕业",
+          "institution": "清华大学",
+          "field": "工程物理",
+          "date": "1986"
+        },
+        {
+          "stage": "硕士",
+          "institution": "清华大学",
+          "field": null,
+          "date": "1991"
+        }
+      ],
+      "education_source": {
+        "title": "北京师范大学现任领导：程建平",
+        "url": "https://www.bnu.edu.cn/xxgk/xrld/dwsjx/127998.htm"
+      },
+      "career": [
+        {
+          "date": "2013-05",
+          "text": "清华大学常务副校长"
+        }
+      ],
+      "career_source": {
+        "title": "北京师范大学现任领导：程建平",
+        "url": "https://www.bnu.edu.cn/xxgk/xrld/dwsjx/127998.htm"
+      },
+      "notes": "未披露或未确认的经历留空。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "bnu-yu-jihong",
+      "school_id": "bnu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校级领导",
+      "name": "于吉红",
+      "role": "校长、党委副书记",
+      "role_date": null,
+      "role_date_type": "官方现任领导名录，起始日期未核",
+      "role_source": {
+        "title": "北京师范大学现任领导：于吉红",
+        "url": "https://www.bnu.edu.cn/xxgk/xrld/dwfsj/128004.htm"
+      },
+      "education": [
+        {
+          "stage": "本科毕业",
+          "institution": "吉林大学",
+          "field": "化学",
+          "date": "1989"
+        },
+        {
+          "stage": "硕士",
+          "institution": "吉林大学",
+          "field": null,
+          "date": "1992"
+        },
+        {
+          "stage": "博士",
+          "institution": "吉林大学",
+          "field": null,
+          "date": "1995"
+        }
+      ],
+      "education_source": {
+        "title": "北京师范大学现任领导：于吉红",
+        "url": "https://www.bnu.edu.cn/xxgk/xrld/dwfsj/128004.htm"
+      },
+      "career": [
+        {
+          "date": "1999",
+          "text": "吉林大学教授"
+        }
+      ],
+      "career_source": {
+        "title": "北京师范大学现任领导：于吉红",
+        "url": "https://www.bnu.edu.cn/xxgk/xrld/dwfsj/128004.htm"
+      },
+      "notes": "2024年任北师大校长；具体月份本条未核。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "bnu-wang-shoujun",
+      "school_id": "bnu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校级领导",
+      "name": "王守军",
+      "role": "常务副校长、党委常委、珠海分校校长",
+      "role_date": null,
+      "role_date_type": "官方现任领导名录，起始日期未核",
+      "role_source": {
+        "title": "北京师范大学现任领导：王守军",
+        "url": "https://www.bnu.edu.cn/xxgk/xrld/dwcw/128012.htm"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "中国人民大学",
+          "field": "经济学",
+          "date": null
+        },
+        {
+          "stage": "硕士",
+          "institution": "清华大学",
+          "field": "工商管理",
+          "date": null
+        },
+        {
+          "stage": "博士",
+          "institution": "清华大学",
+          "field": "管理学",
+          "date": null
+        }
+      ],
+      "education_source": {
+        "title": "北京师范大学现任领导：王守军",
+        "url": "https://www.bnu.edu.cn/xxgk/xrld/dwcw/128012.htm"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "未披露或未确认的经历留空。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "bnu-liu-hui",
+      "school_id": "bnu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校级领导",
+      "name": "刘辉",
+      "role": "党委副书记、纪委书记",
+      "role_date": "2024-10",
+      "role_date_type": "任命月份",
+      "role_source": {
+        "title": "北京师范大学现任领导：刘辉",
+        "url": "https://www.bnu.edu.cn/xxgk/xrld/dwfsj/ecb65552e1604c88b84d41d853bfa5fc.htm"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "中国人民大学",
+          "field": "经济学",
+          "date": "1994"
+        },
+        {
+          "stage": "硕士",
+          "institution": "中国人民大学",
+          "field": "管理学",
+          "date": "2005"
+        },
+        {
+          "stage": "博士",
+          "institution": "武汉理工大学",
+          "field": "经济学",
+          "date": "2012"
+        }
+      ],
+      "education_source": {
+        "title": "北京师范大学现任领导：刘辉",
+        "url": "https://www.bnu.edu.cn/xxgk/xrld/dwfsj/ecb65552e1604c88b84d41d853bfa5fc.htm"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "未披露或未确认的经历留空。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "bnu-wei-wei",
+      "school_id": "bnu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校级领导",
+      "name": "韦蔚",
+      "role": "党委副书记、珠海校区管委会主任（兼）、珠海分校党委书记",
+      "role_date": null,
+      "role_date_type": "官方现任领导名录，起始日期未核",
+      "role_source": {
+        "title": "北京师范大学现任领导：韦蔚",
+        "url": "https://www.bnu.edu.cn/xxgk/xrld/dwfsj/128016.htm"
+      },
+      "education": [
+        {
+          "stage": "硕士研究生",
+          "institution": "北京师范大学",
+          "field": "经济学",
+          "date": "1998"
+        }
+      ],
+      "education_source": {
+        "title": "北京师范大学现任领导：韦蔚",
+        "url": "https://www.bnu.edu.cn/xxgk/xrld/dwfsj/128016.htm"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "学校履历列经济学硕士及北师大硕士研究生经历。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "bnu-zhang-yanyun",
+      "school_id": "bnu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校级领导",
+      "name": "张雁云",
+      "role": "党委副书记、组织部部长、机关党委书记（兼）",
+      "role_date": "2024-11",
+      "role_date_type": "任命月份",
+      "role_source": {
+        "title": "北京师范大学现任领导：张雁云",
+        "url": "https://www.bnu.edu.cn/xxgk/xrld/dwfsj/2fc05b4d144c431984c8c32588f5c4f1.htm"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "北京师范大学",
+          "field": "生物学",
+          "date": "1993"
+        },
+        {
+          "stage": "博士",
+          "institution": "北京师范大学",
+          "field": "生命科学",
+          "date": "2001"
+        }
+      ],
+      "education_source": {
+        "title": "北京师范大学现任领导：张雁云",
+        "url": "https://www.bnu.edu.cn/xxgk/xrld/dwfsj/2fc05b4d144c431984c8c32588f5c4f1.htm"
+      },
+      "career": [
+        {
+          "date": "2023",
+          "text": "党委组织部部长"
+        }
+      ],
+      "career_source": {
+        "title": "北京师范大学现任领导：张雁云",
+        "url": "https://www.bnu.edu.cn/xxgk/xrld/dwfsj/2fc05b4d144c431984c8c32588f5c4f1.htm"
+      },
+      "notes": "未披露或未确认的经历留空。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "bnu-sun-hongpei",
+      "school_id": "bnu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校级领导",
+      "name": "孙红培",
+      "role": "党委常委、珠海校区党委书记",
+      "role_date": null,
+      "role_date_type": "官方现任领导名录，起始日期未核",
+      "role_source": {
+        "title": "北京师范大学现任领导：孙红培",
+        "url": "https://www.bnu.edu.cn/xxgk/xrld/dwcw/128003.htm"
+      },
+      "education": [
+        {
+          "stage": "毕业（层次未披露）",
+          "institution": "中国人民大学",
+          "field": null,
+          "date": null
+        }
+      ],
+      "education_source": {
+        "title": "北京师范大学现任领导：孙红培",
+        "url": "https://www.bnu.edu.cn/xxgk/xrld/dwcw/128003.htm"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "校级页面列珠海校区党委书记；毕业层次未明。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "bnu-kang-zhen",
+      "school_id": "bnu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校级领导",
+      "name": "康震",
+      "role": "党委常委、副校长",
+      "role_date": null,
+      "role_date_type": "官方现任领导名录，起始日期未核",
+      "role_source": {
+        "title": "北京师范大学现任领导：康震",
+        "url": "https://www.bnu.edu.cn/xxgk/xrld/dwcw/128017.htm"
+      },
+      "education": [
+        {
+          "stage": "博士",
+          "institution": "陕西师范大学",
+          "field": "文学",
+          "date": "2000"
+        }
+      ],
+      "education_source": {
+        "title": "北京师范大学现任领导：康震",
+        "url": "https://www.bnu.edu.cn/xxgk/xrld/dwcw/128017.htm"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "未披露或未确认的经历留空。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "bnu-liu-changxu",
+      "school_id": "bnu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校级领导",
+      "name": "刘长旭",
+      "role": "党委常委、副校长",
+      "role_date": null,
+      "role_date_type": "官方现任领导名录，起始日期未核",
+      "role_source": {
+        "title": "北京师范大学现任领导：刘长旭",
+        "url": "https://www.bnu.edu.cn/xxgk/xrld/dwcw/d4ce1527c1404c049e8349776477d4ca.htm"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "曲阜师范大学",
+          "field": "历史学",
+          "date": "1996"
+        },
+        {
+          "stage": "硕士",
+          "institution": "南开大学",
+          "field": "历史学",
+          "date": "1999"
+        },
+        {
+          "stage": "博士",
+          "institution": "北京师范大学",
+          "field": "历史学",
+          "date": "2002"
+        }
+      ],
+      "education_source": {
+        "title": "北京师范大学现任领导：刘长旭",
+        "url": "https://www.bnu.edu.cn/xxgk/xrld/dwcw/d4ce1527c1404c049e8349776477d4ca.htm"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "未披露或未确认的经历留空。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "bnu-wang-ming",
+      "school_id": "bnu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校级领导",
+      "name": "汪明",
+      "role": "党委常委、副校长",
+      "role_date": "2023-06",
+      "role_date_type": "任命月份",
+      "role_source": {
+        "title": "北京师范大学现任领导：汪明",
+        "url": "https://www.bnu.edu.cn/xxgk/xrld/dwcw/f22544024a5b45aabc1263269d794177.htm"
+      },
+      "education": [
+        {
+          "stage": "学士",
+          "institution": "清华大学",
+          "field": "建筑结构工程",
+          "date": "2000"
+        },
+        {
+          "stage": "博士",
+          "institution": "美国马里兰大学",
+          "field": "结构工程",
+          "date": "2006"
+        }
+      ],
+      "education_source": {
+        "title": "北京师范大学现任领导：汪明",
+        "url": "https://www.bnu.edu.cn/xxgk/xrld/dwcw/f22544024a5b45aabc1263269d794177.htm"
+      },
+      "career": [],
+      "career_source": null,
+      "notes": "未披露或未确认的经历留空。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "bnu-wu-yujun",
+      "school_id": "bnu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校级领导",
+      "name": "吴玉军",
+      "role": "党委常委、统战部部长",
+      "role_date": null,
+      "role_date_type": "官方现任领导名录，起始日期未核",
+      "role_source": {
+        "title": "北京师范大学现任领导：吴玉军",
+        "url": "https://www.bnu.edu.cn/xxgk/xrld/dwcw/241ba8469b6f4f0e8d5a2e9c039157e3.htm"
+      },
+      "education": [],
+      "education_source": null,
+      "career": [],
+      "career_source": null,
+      "notes": "未披露或未确认的经历留空。",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "id": "bnu-chen-xing",
+      "school_id": "bnu",
+      "campus": "校级",
+      "category": "leadership",
+      "department": "校级领导",
+      "name": "陈兴",
+      "role": "副校长",
+      "role_date": "2024-01",
+      "role_date_type": "任命月份",
+      "role_source": {
+        "title": "北京师范大学现任领导：陈兴",
+        "url": "https://www.bnu.edu.cn/xxgk/xrld/fxz/77fbe1579f694e18aeecf52ae94cd85a.htm"
+      },
+      "education": [
+        {
+          "stage": "本科毕业",
+          "institution": "清华大学",
+          "field": "化学",
+          "date": "2002"
+        },
+        {
+          "stage": "博士",
+          "institution": "加州大学伯克利分校",
+          "field": "化学",
+          "date": "2007"
+        }
+      ],
+      "education_source": {
+        "title": "北京师范大学现任领导：陈兴",
+        "url": "https://www.bnu.edu.cn/xxgk/xrld/fxz/77fbe1579f694e18aeecf52ae94cd85a.htm"
+      },
+      "career": [
+        {
+          "date": "2016–2024",
+          "text": "先后任北京大学化学与分子工程学院副院长、院长"
+        }
+      ],
+      "career_source": {
+        "title": "北京师范大学现任领导：陈兴",
+        "url": "https://www.bnu.edu.cn/xxgk/xrld/fxz/77fbe1579f694e18aeecf52ae94cd85a.htm"
+      },
+      "notes": "未披露或未确认的经历留空。",
+      "retrieved_at": "2026-12-27"
     }
   ]
 }
